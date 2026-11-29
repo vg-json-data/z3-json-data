@@ -289,9 +289,7 @@
           "name": "canCollectItemsPearlless",
           "techRequires": [],
           "otherRequires": [],
-          "note": [
-            "Collect an item in the Dark World without having the Moon Pearl."
-          ],
+          "note": ["Collect an item in the Dark World without having the Moon Pearl."],
           "devNote": [
             "This tech is checked implicitly when collecting an item in the Dark World without the Moon Pearl."
           ]
