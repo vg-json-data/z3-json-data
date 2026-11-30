@@ -327,6 +327,10 @@
           "locationName": {
             "type": "string"
           },
+          "shortName": {
+            "type": "string",
+            "maxLength": 19
+          },
           "world": {
             "type": "string",
             "enum": ["light", "dark"]

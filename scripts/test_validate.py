@@ -9,6 +9,23 @@ from jsonschema import validators
 from validate import ROOT, collect_references, registry_for, validate_requirements, validate_room
 
 
+class LockedDoorShortNameTests(unittest.TestCase):
+    def test_short_name_length_limit(self):
+        schema = json.loads((ROOT / "schema/z3-room.schema.json").read_text(encoding="utf-8"))
+        door_schema = schema["properties"]["lockedDoors"]["items"]
+        validator = validators.validator_for(schema)(door_schema)
+        door = {
+            "id": 1, "locationName": "A longer door location name",
+            "doorPosition": "north", "doorLocation": 1, "keyType": "small",
+        }
+
+        self.assertTrue(validator.is_valid({**door, "shortName": "x" * 19}))
+        errors = list(validator.iter_errors({**door, "shortName": "x" * 20}))
+        self.assertEqual([(list(error.path), error.validator) for error in errors],
+                         [(["shortName"], "maxLength")])
+        self.assertFalse(validator.is_valid({**door, "shortName": 1}))
+
+
 class FormChangeRequirementTests(unittest.TestCase):
     def test_form_changes_are_recognized_without_named_definitions(self):
         requirements = [

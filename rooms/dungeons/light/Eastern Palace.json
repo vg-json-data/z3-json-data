@@ -159,7 +159,8 @@
     {
       "id": 1,
       "subArea": "Eastern Palace 1F",
-      "locationName": "Dark Room",
+      "locationName": "Dark Circular Room",
+      "shortName": "Dark Circular Room",
       "doorPosition": "west",
       "doorLocation": 5,
       "keyType": "small",
@@ -202,6 +203,7 @@
       "id": 4,
       "subArea": "Eastern Palace 1F",
       "locationName": "Dark Eyegore Room",
+      "shortName": "Dark Eyegore Room",
       "doorPosition": "north",
       "doorLocation": 8,
       "keyType": "small",

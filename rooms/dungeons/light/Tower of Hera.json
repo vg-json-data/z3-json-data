@@ -155,6 +155,7 @@
       "id": 1,
       "subArea": "Tower of Hera (Lower)",
       "locationName": "Top Left 1F-2F Staircase",
+      "shortName": "Basement Staircase",
       "doorPosition": "north",
       "doorLocation": 3,
       "keyType": "small",
