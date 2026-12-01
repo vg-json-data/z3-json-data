@@ -26,170 +26,170 @@
     {
       "id": 1,
       "name": "Main Entrance",
-      "subArea": "Ice Palace (Upper Floors)",
+      "subArea": "Entrance",
       "nodeType": "door"
     },
     {
       "id": 2,
       "name": "Blue Bari Room",
-      "subArea": "Ice Palace (Upper Floors)",
+      "subArea": "Entrance",
       "nodeType": "junction"
     },
     {
       "id": 3,
       "name": "1F-B1 Staircase",
-      "subArea": "Ice Palace (Upper Floors)",
+      "subArea": "Entrance",
       "nodeType": "junction"
     },
     {
       "id": 4,
       "name": "Pengator Compass Chest Room",
-      "subArea": "Ice Palace (Upper Floors)",
+      "subArea": "Entrance",
       "nodeType": "junction"
     },
     {
       "id": 5,
       "name": "Pengator Switch Room",
-      "subArea": "Ice Palace (Upper Floors)",
+      "subArea": "Entrance",
       "nodeType": "junction"
     },
     {
       "id": 6,
       "name": "B1 Orange Blue Switch Room",
-      "subArea": "Ice Palace (Upper Floors)",
+      "subArea": "Mid-Upper Descent",
       "nodeType": "junction"
     },
     {
       "id": 7,
       "name": "B1-B2 Bombable Floor",
-      "subArea": "Ice Palace (Upper Floors)",
+      "subArea": "Mid-Upper Descent",
       "nodeType": "junction"
     },
     {
       "id": 8,
       "name": "Spiky Conveyor Room",
-      "subArea": "Ice Palace (Mid-Upper Floors)",
+      "subArea": "Mid-Upper Descent",
       "nodeType": "junction"
     },
     {
       "id": 9,
       "name": "Orange Peg Bridge Room",
-      "subArea": "Ice Palace (Mid-Upper Floors)",
+      "subArea": "Mid-Upper Descent",
       "nodeType": "junction"
     },
     {
       "id": 10,
       "name": "Pengator Line Staircase Room",
-      "subArea": "Ice Palace (Mid-Upper Floors)",
+      "subArea": "Mid-Upper Descent",
       "nodeType": "junction"
     },
     {
       "id": 11,
       "name": "Giant Spike Plus Room",
-      "subArea": "Ice Palace (Mid-Upper Floors)",
+      "subArea": "Mid-Upper Descent",
       "nodeType": "junction"
     },
     {
       "id": 12,
       "name": "Staircase Above Big Chest",
-      "subArea": "Ice Palace (Mid-Upper Floors)",
+      "subArea": "Mid-Upper Descent",
       "nodeType": "junction"
     },
     {
       "id": 13,
       "name": "Falling Tile Donut Room",
-      "subArea": "Ice Palace (Mid-Upper Floors)",
+      "subArea": "Mid-Upper Descent",
       "nodeType": "junction"
     },
     {
       "id": 14,
       "name": "Big Chest",
-      "subArea": "Ice Palace (Mid-Lower Floors)",
+      "subArea": "Big Chest Section",
       "nodeType": "junction"
     },
     {
       "id": 15,
       "name": "Big Chest Room - Inacessible Side",
-      "subArea": "Ice Palace (Mid-Lower Floors)",
+      "subArea": "Big Chest Section",
       "nodeType": "junction"
     },
     {
       "id": 16,
       "name": "Iced T Room",
-      "subArea": "Ice Palace (Mid-Lower Floors)",
+      "subArea": "Lower Ascent",
       "nodeType": "junction"
     },
     {
       "id": 17,
       "name": "Hookshot Bridge (East)",
-      "subArea": "Ice Palace (Mid-Lower Floors)",
+      "subArea": "Upper Right Side Ascent",
       "nodeType": "junction"
     },
     {
       "id": 18,
       "name": "Giant Spike Block Hellway (Staircase)",
-      "subArea": "Ice Palace (Mid-Lower Floors)",
+      "subArea": "Upper Right Side Ascent",
       "nodeType": "junction"
     },
     {
       "id": 19,
       "name": "Spike U Room (East)",
-      "subArea": "Ice Palace (Mid-Upper Floors)",
+      "subArea": "Upper Right Side Ascent",
       "nodeType": "junction"
     },
     {
       "id": 20,
       "name": "Big Key Chest Room",
-      "subArea": "Ice Palace (Upper Floors)",
+      "subArea": "Upper Right Side Ascent",
       "nodeType": "junction"
     },
     {
       "id": 21,
       "name": "Slippery Pot Room",
-      "subArea": "Ice Palace (Mid-Lower Floors)",
+      "subArea": "Lower Ascent",
       "nodeType": "junction"
     },
     {
       "id": 22,
       "name": "Pushblock Hole Room",
-      "subArea": "Ice Palace (Mid-Lower Floors)",
+      "subArea": "Big Chest Section",
       "nodeType": "junction"
     },
     {
       "id": 23,
       "name": "Pot Drop Room",
-      "subArea": "Ice Palace (Mid-Lower Floors)",
+      "subArea": "Final Section",
       "nodeType": "junction"
     },
     {
       "id": 24,
       "name": "Pot Drop Fairies",
-      "subArea": "Ice Palace (Lower Floors)",
+      "subArea": "Final Section",
       "nodeType": "junction"
     },
     {
       "id": 25,
       "name": "Final Locked Blue Orange Switch",
-      "subArea": "Ice Palace (Lower Floors)",
+      "subArea": "Final Section",
       "nodeType": "junction"
     },
     {
       "id": 26,
       "name": "Kholdstare Drop Room",
-      "subArea": "Ice Palace (Lower Floors)",
+      "subArea": "Final Section",
       "nodeType": "junction"
     },
     {
       "id": 27,
       "name": "Frozen Kholdstare Block",
-      "subArea": "Ice Palace (Lower Floors)",
+      "subArea": "Final Section",
       "nodeType": "pre-boss",
       "note": ["Represents breaking Kholdstare's Ice Block."]
     },
     {
       "id": 28,
       "name": "Kholdstare (Thawed)",
-      "subArea": "Ice Palace (Lower Floors)",
+      "subArea": "Final Section",
       "nodeType": "boss",
       "killExitNode": 1
     }
@@ -197,7 +197,7 @@
   "items": [
     {
       "id": 1,
-      "subArea": "Ice Palace (Upper Floors)",
+      "subArea": "Entrance",
       "locationName": "Entrance - Blue Bari Key Drop",
       "itemLocation": 2,
       "supertile": "0x0E",
@@ -205,7 +205,7 @@
     },
     {
       "id": 2,
-      "subArea": "Ice Palace (Upper Floors)",
+      "subArea": "Entrance",
       "locationName": "Pengator Compass Chest",
       "itemLocation": 4,
       "supertile": "0x2E",
@@ -214,7 +214,7 @@
     },
     {
       "id": 3,
-      "subArea": "Ice Palace (Mid-Upper Floors)",
+      "subArea": "Mid-Upper Descent",
       "locationName": "Spiky Conveyor - Blue Bari Key Drop",
       "itemLocation": 8,
       "supertile": "0x3E",
@@ -222,7 +222,7 @@
     },
     {
       "id": 4,
-      "subArea": "Ice Palace (Mid-Lower Floors)",
+      "subArea": "Big Chest Section",
       "locationName": "Freezor Chest",
       "itemLocation": 12,
       "supertile": "0x7E",
@@ -231,7 +231,7 @@
     },
     {
       "id": 5,
-      "subArea": "Ice Palace (Mid-Lower Floors)",
+      "subArea": "Big Chest Section",
       "locationName": "Big Chest",
       "itemLocation": 14,
       "supertile": "0x9E",
@@ -240,7 +240,7 @@
     },
     {
       "id": 6,
-      "subArea": "Ice Palace (Mid-Upper Floors)",
+      "subArea": "Upper Right Side Ascent",
       "locationName": "Spike U Room Chest",
       "itemLocation": 18,
       "supertile": "0x5F",
@@ -249,7 +249,7 @@
     },
     {
       "id": 7,
-      "subArea": "Ice Palace (Mid-Upper Floors)",
+      "subArea": "Upper Right Side Ascent",
       "locationName": "Map Chest Block Key",
       "itemLocation": 19,
       "supertile": "0x3F",
@@ -257,7 +257,7 @@
     },
     {
       "id": 8,
-      "subArea": "Ice Palace (Mid-Upper Floors)",
+      "subArea": "Upper Right Side Ascent",
       "locationName": "Map Chest",
       "itemLocation": 19,
       "supertile": "0x3F",
@@ -266,7 +266,7 @@
     },
     {
       "id": 9,
-      "subArea": "Ice Palace (Upper Floors)",
+      "subArea": "Upper Right Side Ascent",
       "locationName": "Big Key Chest",
       "itemLocation": 20,
       "supertile": "0x1F",
@@ -275,7 +275,7 @@
     },
     {
       "id": 10,
-      "subArea": "Ice Palace (Mid-Lower Floors)",
+      "subArea": "Lower Ascent",
       "locationName": "Iced T Chest",
       "itemLocation": 16,
       "supertile": "0xAE",
@@ -284,7 +284,7 @@
     },
     {
       "id": 11,
-      "subArea": "Ice Palace (Mid-Lower Floors)",
+      "subArea": "Lower Ascent",
       "locationName": "Slippery Pot Room - Pot Key",
       "itemLocation": 21,
       "supertile": "0x9F",
@@ -292,7 +292,7 @@
     },
     {
       "id": 12,
-      "subArea": "Ice Palace (Lower Floors)",
+      "subArea": "Final Section",
       "locationName": "Kholdstare - Boss Drop",
       "itemLocation": 28,
       "supertile": "0xDE",
@@ -301,7 +301,7 @@
     },
     {
       "id": 13,
-      "subArea": "Ice Palace (Lower Floors)",
+      "subArea": "Final Section",
       "locationName": "Dungeon Prize",
       "itemLocation": 28,
       "supertile": "0xDE",
@@ -311,7 +311,7 @@
   "lockedDoors": [
     {
       "id": 1,
-      "subArea": "Ice Palace (Upper Floors)",
+      "subArea": "Entrance",
       "locationName": "Top Left 1F-2F Staircase",
       "shortName": "Entrance Staircase",
       "doorPosition": "north",
@@ -321,7 +321,7 @@
     },
     {
       "id": 2,
-      "subArea": "Ice Palace (Mid-Upper Floors)",
+      "subArea": "Mid-Upper Descent",
       "locationName": "Spiky Conveyor South Door",
       "shortName": "Spiky Conveyor Exit",
       "doorPosition": "south",
@@ -334,7 +334,7 @@
     },
     {
       "id": 3,
-      "subArea": "Ice Palace (Mid-Lower Floors)",
+      "subArea": "Lower Ascent",
       "locationName": "Long Fire and Ice Room",
       "shortName": "Fire and Ice Hall",
       "doorPosition": "south",
@@ -347,7 +347,7 @@
     },
     {
       "id": 4,
-      "subArea": "Ice Palace (Mid-Upper Floors)",
+      "subArea": "Upper Right Side Ascent",
       "locationName": "Spike U Room West Door",
       "shortName": "Spike U West Door",
       "doorPosition": "west",
@@ -360,7 +360,7 @@
     },
     {
       "id": 5,
-      "subArea": "Ice Palace (Mid-Lower Floors)",
+      "subArea": "Final Section",
       "locationName": "Pushblock Hole North Door",
       "doorPosition": "north",
       "doorLocation": 22,
@@ -369,7 +369,7 @@
     },
     {
       "id": 6,
-      "subArea": "Ice Palace (Mid-Lower Floors)",
+      "subArea": "Final Section",
       "locationName": "Pot Drop Room North Door",
       "shortName": "Lower Pot Drop Room",
       "doorPosition": "north",
@@ -379,7 +379,7 @@
     },
     {
       "id": 7,
-      "subArea": "Ice Palace (Lower Floors)",
+      "subArea": "Final Section",
       "locationName": "Door to Final Blue Orange Switch Door",
       "shortName": "Last Crystal Switch",
       "doorPosition": "east",
