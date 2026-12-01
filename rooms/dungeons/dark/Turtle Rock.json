@@ -31,236 +31,236 @@
     {
       "id": 1,
       "name": "Main Entrance",
-      "subArea": "Turtle Rock 1F",
+      "subArea": "Main Entrance",
       "nodeType": "door"
     },
     {
       "id": 2,
       "name": "Entrance Open Room (Southeast)",
-      "subArea": "Turtle Rock 1F",
+      "subArea": "Main Entrance",
       "nodeType": "junction"
     },
     {
       "id": 3,
       "name": "Entrance Open Room (Southwest)",
-      "subArea": "Turtle Rock 1F",
+      "subArea": "Main Entrance",
       "nodeType": "junction"
     },
     {
       "id": 4,
       "name": "Entrance Open Room (East)",
-      "subArea": "Turtle Rock 1F",
+      "subArea": "Main Entrance",
       "nodeType": "junction"
     },
     {
       "id": 5,
       "name": "Entrance Open Room (NorthEast)",
-      "subArea": "Turtle Rock 1F",
+      "subArea": "Main Entrance",
       "nodeType": "junction"
     },
     {
       "id": 6,
       "name": "Entrance Open Room (NorthWest)",
-      "subArea": "Turtle Rock 1F",
+      "subArea": "Main Entrance",
       "nodeType": "junction"
     },
     {
       "id": 7,
       "name": "Entrance Open Room (On a Red Cane Block)",
-      "subArea": "Turtle Rock 1F",
+      "subArea": "Main Entrance",
       "nodeType": "junction"
     },
     {
       "id": 8,
       "name": "Floating Torches Locked Roller Room",
-      "subArea": "Turtle Rock 1F",
+      "subArea": "Main Entrance",
       "nodeType": "junction"
     },
     {
       "id": 9,
       "name": "First Pokey Hallway",
-      "subArea": "Turtle Rock 1F",
+      "subArea": "First Pokey Hallway",
       "nodeType": "junction"
     },
     {
       "id": 10,
       "name": "Chain Chomp Room",
-      "subArea": "Turtle Rock 1F",
+      "subArea": "Chain Chomp Room",
       "nodeType": "junction"
     },
     {
       "id": 11,
       "name": "Chain Chomp Staircase",
-      "subArea": "Turtle Rock 1F",
+      "subArea": "Chain Chomp Room",
       "nodeType": "junction"
     },
     {
       "id": 12,
       "name": "Lava Tube Entrance",
-      "subArea": "Turtle Rock B1",
+      "subArea": "Lava Tubes",
       "nodeType": "junction"
     },
     {
       "id": 13,
       "name": "Pokey and Bubble Room",
-      "subArea": "Turtle Rock B1",
+      "subArea": "Lava Tubes",
       "nodeType": "junction"
     },
     {
       "id": 14,
       "name": "Double Pokey Room",
-      "subArea": "Turtle Rock B1",
+      "subArea": "Lava Tubes",
       "nodeType": "junction"
     },
     {
       "id": 15,
       "name": "Center of Lava Tube Room",
-      "subArea": "Turtle Rock B1",
+      "subArea": "Lava Tubes",
       "nodeType": "junction"
     },
     {
       "id": 16,
       "name": "Lava Tube East Return",
-      "subArea": "Turtle Rock B1",
+      "subArea": "Lava Tubes",
       "nodeType": "junction"
     },
     {
       "id": 17,
       "name": "Double Pokey Room (Hokkubokkus Alive)",
-      "subArea": "Turtle Rock B1",
+      "subArea": "Lava Tubes",
       "nodeType": "junction"
     },
     {
       "id": 18,
       "name": "Double Pokey Room (Hokkubokkus Dead)",
-      "subArea": "Turtle Rock B1",
+      "subArea": "Lava Tubes",
       "nodeType": "junction"
     },
     {
       "id": 19,
       "name": "West Ledge Exit",
-      "subArea": "Turtle Rock B1",
+      "subArea": "Lava Tubes",
       "nodeType": "door"
     },
     {
       "id": 20,
       "name": "East Ledge Exit",
-      "subArea": "Turtle Rock B1",
+      "subArea": "Lava Tubes",
       "nodeType": "door"
     },
     {
       "id": 21,
       "name": "Big Chest",
-      "subArea": "Turtle Rock B1",
+      "subArea": "Lava Tubes",
       "nodeType": "junction"
     },
     {
       "id": 22,
       "name": "Big Key Door to Lava Tube Room",
-      "subArea": "Turtle Rock B1",
+      "subArea": "Lava Tubes",
       "nodeType": "junction"
     },
     {
       "id": 23,
       "name": "Lava Tube Room After Big Key Door",
-      "subArea": "Turtle Rock B1",
+      "subArea": "Lava Tubes",
       "nodeType": "junction"
     },
     {
       "id": 24,
       "name": "Pokey and Empty Pot Room",
-      "subArea": "Turtle Rock B1",
+      "subArea": "Lava Tubes",
       "nodeType": "junction"
     },
     {
       "id": 25,
       "name": "Crystaroller Room (South)",
-      "subArea": "Turtle Rock B1",
+      "subArea": "Crystaroller Room",
       "nodeType": "junction"
     },
     {
       "id": 26,
       "name": "Dark Room Staircase",
-      "subArea": "Turtle Rock B2",
+      "subArea": "Dark Room and Bridges",
       "nodeType": "junction"
     },
     {
       "id": 27,
       "name": "Crystaroller Chest",
-      "subArea": "Turtle Rock B1",
+      "subArea": "Crystaroller Room",
       "nodeType": "junction"
     },
     {
       "id": 28,
       "name": "Dark Room South Exit",
-      "subArea": "Turtle Rock B2",
+      "subArea": "Dark Room and Bridges",
       "nodeType": "junction"
     },
     {
       "id": 29,
       "name": "South of Helmasaur's Laser Bridge",
-      "subArea": "Turtle Rock B2",
+      "subArea": "Dark Room and Bridges",
       "nodeType": "junction"
     },
     {
       "id": 30,
       "name": "Chest Laser Bridge Exit",
-      "subArea": "Turtle Rock B2",
+      "subArea": "Dark Room and Bridges",
       "nodeType": "junction"
     },
     {
       "id": 31,
       "name": "Laser Bridge Top Right Chest",
-      "subArea": "Turtle Rock B2",
+      "subArea": "Dark Room and Bridges",
       "nodeType": "junction"
     },
     {
       "id": 32,
       "name": "Laser Bridge Top Left Chest",
-      "subArea": "Turtle Rock B2",
+      "subArea": "Dark Room and Bridges",
       "nodeType": "junction"
     },
     {
       "id": 33,
       "name": "Laser Bridge Bottom Right Chest",
-      "subArea": "Turtle Rock B2",
+      "subArea": "Dark Room and Bridges",
       "nodeType": "junction"
     },
     {
       "id": 34,
       "name": "Laser Bridge Bottom Left Chest",
-      "subArea": "Turtle Rock B2",
+      "subArea": "Dark Room and Bridges",
       "nodeType": "junction"
     },
     {
       "id": 35,
       "name": "Outdoor Isolated Ledge",
-      "subArea": "Turtle Rock B2",
+      "subArea": "Dark Room and Bridges",
       "nodeType": "door"
     },
     {
       "id": 36,
       "name": "Final Staircase",
-      "subArea": "Turtle Rock B3",
+      "subArea": "Final Section",
       "nodeType": "junction"
     },
     {
       "id": 37,
       "name": "Boss Entrance",
-      "subArea": "Turtle Rock B3",
+      "subArea": "Final Section",
       "nodeType": "junction"
     },
     {
       "id": 38,
       "name": "Trinexx Fire and Ice Heads",
-      "subArea": "Turtle Rock B3",
+      "subArea": "Final Section",
       "nodeType": "pre-boss",
       "note": ["Represents killing Trinexx's Fire and Ice Heads."]
     },
     {
       "id": 39,
       "name": "Trinexx Final Phase",
-      "subArea": "Turtle Rock B3",
+      "subArea": "Final Section",
       "nodeType": "boss",
       "killExitNode": 1
     }
@@ -268,7 +268,7 @@
   "items": [
     {
       "id": 1,
-      "subArea": "Turtle Rock 1F",
+      "subArea": "Main Entrance",
       "locationName": "Compass Chest",
       "itemLocation": 3,
       "supertile": "0xD6",
@@ -277,7 +277,7 @@
     },
     {
       "id": 2,
-      "subArea": "Turtle Rock 1F",
+      "subArea": "Main Entrance",
       "locationName": "Map Chest",
       "itemLocation": 8,
       "supertile": "0xB7",
@@ -286,7 +286,7 @@
     },
     {
       "id": 3,
-      "subArea": "Turtle Rock 1F",
+      "subArea": "Main Entrance",
       "locationName": "Roller Room - Right Chest",
       "itemLocation": 8,
       "supertile": "0xB7",
@@ -295,7 +295,7 @@
     },
     {
       "id": 4,
-      "subArea": "Turtle Rock 1F",
+      "subArea": "First Pokey Hallway",
       "locationName": "Pokey Room - Hokkubokku Key",
       "itemLocation": 9,
       "supertile": "0xB6",
@@ -303,7 +303,7 @@
     },
     {
       "id": 5,
-      "subArea": "Turtle Rock 1F",
+      "subArea": "Chain Chomp Room",
       "locationName": "Chain Chomp Chest",
       "itemLocation": 10,
       "supertile": "0xB6",
@@ -312,7 +312,7 @@
     },
     {
       "id": 6,
-      "subArea": "Turtle Rock B1",
+      "subArea": "Lava Tubes",
       "locationName": "Pokey Bubble Key",
       "itemLocation": 13,
       "supertile": "0x13",
@@ -320,7 +320,7 @@
     },
     {
       "id": 7,
-      "subArea": "Turtle Rock B1",
+      "subArea": "Lava Tubes",
       "locationName": "Lava Tube Chest",
       "itemLocation": 15,
       "supertile": "0x14",
@@ -329,7 +329,7 @@
     },
     {
       "id": 8,
-      "subArea": "Turtle Rock B1",
+      "subArea": "Lava Tubes",
       "locationName": "Big Chest",
       "itemLocation": 21,
       "supertile": "0x24",
@@ -338,7 +338,7 @@
     },
     {
       "id": 9,
-      "subArea": "Turtle Rock B1",
+      "subArea": "Crystaroller Room",
       "locationName": "Crystaroller Chest",
       "itemLocation": 25,
       "supertile": "0x04",
@@ -347,7 +347,7 @@
     },
     {
       "id": 10,
-      "subArea": "Turtle Rock B2",
+      "subArea": "Dark Room and Bridges",
       "locationName": "Laser Bridge Top Right Chest",
       "itemLocation": 31,
       "supertile": "0xD5",
@@ -356,7 +356,7 @@
     },
     {
       "id": 11,
-      "subArea": "Turtle Rock B2",
+      "subArea": "Dark Room and Bridges",
       "locationName": "Laser Bridge Top Left Chest",
       "itemLocation": 32,
       "supertile": "0xD5",
@@ -365,7 +365,7 @@
     },
     {
       "id": 12,
-      "subArea": "Turtle Rock B2",
+      "subArea": "Dark Room and Bridges",
       "locationName": "Laser Bridge Bottom Right Chest",
       "itemLocation": 33,
       "supertile": "0xD5",
@@ -374,7 +374,7 @@
     },
     {
       "id": 13,
-      "subArea": "Turtle Rock B2",
+      "subArea": "Dark Room and Bridges",
       "locationName": "Laser Bridge Bottom Left Chest",
       "itemLocation": 34,
       "supertile": "0xD5",
@@ -383,7 +383,7 @@
     },
     {
       "id": 14,
-      "subArea": "Palace of Darkness B1",
+      "subArea": "Final Section",
       "locationName": "Trinexx - Boss Drop",
       "itemLocation": 39,
       "supertile": "0xA4",
@@ -392,7 +392,7 @@
     },
     {
       "id": 15,
-      "subArea": "Palace of Darkness B1",
+      "subArea": "Final Section",
       "locationName": "Dungeon Prize",
       "itemLocation": 39,
       "supertile": "0xA4",
@@ -402,7 +402,7 @@
   "lockedDoors": [
     {
       "id": 1,
-      "subArea": "Turtle Rock 1F",
+      "subArea": "Main Entrance",
       "locationName": "Entrance Open Room Northwest Door",
       "shortName": "Entry Hub Northwest",
       "doorPosition": "north",
@@ -415,7 +415,7 @@
     },
     {
       "id": 2,
-      "subArea": "Turtle Rock 1F",
+      "subArea": "First Pokey Hallway",
       "locationName": "Chain Chomp South Door",
       "shortName": "First Pokey Hallway",
       "doorPosition": "north",
@@ -425,7 +425,7 @@
     },
     {
       "id": 3,
-      "subArea": "Turtle Rock 1F",
+      "subArea": "Chain Chomp Room",
       "locationName": "Chain Chomp North Door",
       "shortName": "Chain Chomp North",
       "doorPosition": "north",
@@ -435,7 +435,7 @@
     },
     {
       "id": 4,
-      "subArea": "Turtle Rock B1",
+      "subArea": "Lava Tubes",
       "locationName": "Door to Lava Tube Center",
       "shortName": "Lava Tube C-Room",
       "doorPosition": "east",
@@ -448,7 +448,7 @@
     },
     {
       "id": 5,
-      "subArea": "Turtle Rock B1",
+      "subArea": "Lava Tubes",
       "locationName": "West Ledge Exit - Bombable Wall",
       "doorPosition": "south",
       "doorLocation": 18,
@@ -457,7 +457,7 @@
     },
     {
       "id": 6,
-      "subArea": "Turtle Rock B1",
+      "subArea": "Lava Tubes",
       "locationName": "Big Key Door to Lava Tube Room",
       "doorPosition": "north",
       "doorLocation": 22,
@@ -472,7 +472,7 @@
     },
     {
       "id": 7,
-      "subArea": "Turtle Rock B1",
+      "subArea": "Lava Tubes",
       "locationName": "Pokey and Empty Pots North Door",
       "doorPosition": "north",
       "doorLocation": 24,
@@ -481,7 +481,7 @@
     },
     {
       "id": 8,
-      "subArea": "Turtle Rock B1",
+      "subArea": "Lava Tubes",
       "locationName": "Pokey and Empty Pots East Door",
       "doorPosition": "east",
       "doorLocation": 24,
@@ -490,7 +490,7 @@
     },
     {
       "id": 9,
-      "subArea": "Turtle Rock B1",
+      "subArea": "Crystaroller Room",
       "locationName": "Crystaroller North Door",
       "shortName": "Crystaroller Stairs",
       "doorPosition": "north",
@@ -500,7 +500,7 @@
     },
     {
       "id": 10,
-      "subArea": "Turtle Rock B2",
+      "subArea": "Dark Room and Bridges",
       "locationName": "Door to Outside Isolated Ledge",
       "doorPosition": "south",
       "doorLocation": 30,
@@ -509,7 +509,7 @@
     },
     {
       "id": 11,
-      "subArea": "Turtle Rock B2",
+      "subArea": "Final Section",
       "locationName": "Entrance to Blue Orange Peg Maze",
       "shortName": "Laser Bridge Room",
       "doorPosition": "west",
@@ -522,7 +522,7 @@
     },
     {
       "id": 12,
-      "subArea": "Turtle Rock B2",
+      "subArea": "Final Section",
       "locationName": "Boss Entrance",
       "doorPosition": "north",
       "doorLocation": 37,
