@@ -34,140 +34,140 @@
     {
       "id": 1,
       "name": "Main Entrance",
-      "subArea": "Misery Mire (Upper Floor)",
+      "subArea": "Entrance",
       "nodeType": "door"
     },
     {
       "id": 2,
       "name": "Entrance Staircase",
-      "subArea": "Misery Mire (Upper Floor)",
+      "subArea": "Entrance",
       "nodeType": "junction"
     },
     {
       "id": 3,
       "name": "Main Lobby",
-      "subArea": "Misery Mire (Main Floor)",
+      "subArea": "Main Lobby",
       "nodeType": "junction"
     },
     {
       "id": 4,
       "name": "Bridge Chest",
-      "subArea": "Misery Mire (Main Floor)",
+      "subArea": "Main Lobby",
       "nodeType": "junction"
     },
     {
       "id": 5,
       "name": "Spike Chest Room",
-      "subArea": "Misery Mire (Main Floor)",
+      "subArea": "Main Lobby",
       "nodeType": "junction"
     },
     {
       "id": 6,
       "name": "Northeast L Bridge",
-      "subArea": "Misery Mire (Main Floor)",
+      "subArea": "Main Lobby",
       "nodeType": "junction"
     },
     {
       "id": 7,
       "name": "Northwest Blue Oange Switch Room",
-      "subArea": "Misery Mire (Main Floor)",
+      "subArea": "Main Lobby",
       "nodeType": "junction"
     },
     {
       "id": 8,
       "name": "Map Chest",
-      "subArea": "Misery Mire (Main Floor)",
+      "subArea": "Main Lobby",
       "nodeType": "junction"
     },
     {
       "id": 9,
       "name": "Spiral Conveyor - Blue Orange Switch Room",
-      "subArea": "Misery Mire (Main Floor)",
+      "subArea": "Main Lobby",
       "nodeType": "junction"
     },
     {
       "id": 10,
       "name": "Torches and Tiles Room",
-      "subArea": "Misery Mire (Main Floor)",
+      "subArea": "Main Lobby",
       "nodeType": "junction"
     },
     {
       "id": 11,
       "name": "Attic",
-      "subArea": "Misery Mire (Upper Floor)",
+      "subArea": "Big Key Path",
       "nodeType": "junction"
     },
     {
       "id": 12,
       "name": "Attic Drop",
-      "subArea": "Misery Mire (Upper Floor)",
+      "subArea": "Big Key Path",
       "nodeType": "junction"
     },
     {
       "id": 13,
       "name": "Teleporter",
-      "subArea": "Misery Mire (Main Floor)",
+      "subArea": "Big Key Path",
       "nodeType": "junction"
     },
     {
       "id": 14,
       "name": "Big Key Door to Basement",
-      "subArea": "Misery Mire (Main Floor)",
+      "subArea": "Big Key Path",
       "nodeType": "junction"
     },
     {
       "id": 15,
       "name": "Big Chest Room",
-      "subArea": "Misery Mire (Main Floor)",
+      "subArea": "Main Lobby",
       "nodeType": "junction"
     },
     {
       "id": 16,
       "name": "Basement Entrance",
-      "subArea": "Misery Mire (Final Section)",
+      "subArea": "Basement",
       "nodeType": "junction"
     },
     {
       "id": 17,
       "name": "Basement Big Block Room",
-      "subArea": "Misery Mire (Final Section)",
+      "subArea": "Basement",
       "nodeType": "junction"
     },
     {
       "id": 18,
       "name": "Basement Dark Conveyor West Side",
-      "subArea": "Misery Mire (Final Section)",
+      "subArea": "Basement",
       "nodeType": "junction"
     },
     {
       "id": 19,
       "name": "Blue Orange Peg Prison",
-      "subArea": "Misery Mire (Final Section)",
+      "subArea": "Basement",
       "nodeType": "junction"
     },
     {
       "id": 20,
       "name": "Falling Slime Room",
-      "subArea": "Misery Mire (Final Section)",
+      "subArea": "Basement",
       "nodeType": "junction"
     },
     {
       "id": 21,
       "name": "Final Staircase",
-      "subArea": "Misery Mire (Final Section)",
+      "subArea": "Final Section",
       "nodeType": "junction"
     },
     {
       "id": 22,
       "name": "Vitreous Small Eyes",
-      "subArea": "Misery Mire (Final Section)",
+      "subArea": "Final Section",
       "nodeType": "pre-boss",
       "note": ["Represents killing Vitreous's Small Eyes."]
     },
     {
       "id": 23,
       "name": "Vitreous (Small Eyes Killed)",
-      "subArea": "Misery Mire (Final Section)",
+      "subArea": "Final Section",
       "nodeType": "boss",
       "killExitNode": 1
     }
@@ -175,7 +175,7 @@
   "items": [
     {
       "id": 1,
-      "subArea": "Misery Mire (Main Floor)",
+      "subArea": "Main Lobby",
       "locationName": "Bridge Chest",
       "itemLocation": 4,
       "supertile": "0xA2",
@@ -184,7 +184,7 @@
     },
     {
       "id": 2,
-      "subArea": "Misery Mire (Main Floor)",
+      "subArea": "Main Lobby",
       "locationName": "Spike Chest",
       "itemLocation": 5,
       "supertile": "0xB3",
@@ -193,7 +193,7 @@
     },
     {
       "id": 3,
-      "subArea": "Misery Mire (Main Floor)",
+      "subArea": "Main Lobby",
       "locationName": "Spike Chest Room Pot Key",
       "itemLocation": 5,
       "supertile": "0xB3",
@@ -201,7 +201,7 @@
     },
     {
       "id": 4,
-      "subArea": "Misery Mire (Main Floor)",
+      "subArea": "Main Lobby",
       "locationName": "Northwest Blue Orange Switch Room - Pot Key",
       "itemLocation": 7,
       "supertile": "0xA1",
@@ -209,7 +209,7 @@
     },
     {
       "id": 5,
-      "subArea": "Misery Mire (Main Floor)",
+      "subArea": "Main Lobby",
       "locationName": "Map Chest",
       "itemLocation": 8,
       "supertile": "0xC3",
@@ -218,7 +218,7 @@
     },
     {
       "id": 6,
-      "subArea": "Misery Mire (Main Floor)",
+      "subArea": "Main Lobby",
       "locationName": "Main Lobby Blue Peg Blocked Chest",
       "itemLocation": 3,
       "supertile": "0xC2",
@@ -227,7 +227,7 @@
     },
     {
       "id": 7,
-      "subArea": "Misery Mire (Main Floor)",
+      "subArea": "Main Lobby",
       "locationName": "Spiral Conveyor Blue Bari Key",
       "itemLocation": 9,
       "supertile": "0xC1",
@@ -235,7 +235,7 @@
     },
     {
       "id": 8,
-      "subArea": "Misery Mire (Main Floor)",
+      "subArea": "Main Lobby",
       "locationName": "Blue Peg Blocked Chest",
       "itemLocation": 10,
       "supertile": "0xC1",
@@ -244,7 +244,7 @@
     },
     {
       "id": 9,
-      "subArea": "Misery Mire (Main Floor)",
+      "subArea": "Big Key Path",
       "locationName": "Attic Drop Chest",
       "itemLocation": 12,
       "supertile": "0xD1",
@@ -253,7 +253,7 @@
     },
     {
       "id": 10,
-      "subArea": "Misery Mire (Main Floor)",
+      "subArea": "Main Lobby",
       "locationName": "Big Chest",
       "itemLocation": 15,
       "supertile": "0xC3",
@@ -262,7 +262,7 @@
     },
     {
       "id": 11,
-      "subArea": "Misery Mire (Final Section)",
+      "subArea": "Final Section",
       "locationName": "Vitreous - Boss Drop",
       "itemLocation": 23,
       "supertile": "0x90",
@@ -271,7 +271,7 @@
     },
     {
       "id": 12,
-      "subArea": "Misery Mire (Final Section)",
+      "subArea": "Final Section",
       "locationName": "Dungeon Prize",
       "itemLocation": 23,
       "supertile": "0x90",
@@ -281,7 +281,7 @@
   "lockedDoors": [
     {
       "id": 1,
-      "subArea": "Misery Mire (Main Floor)",
+      "subArea": "Main Lobby",
       "locationName": "Spike Chest North Door",
       "shortName": "Spike Chest North",
       "doorPosition": "north",
@@ -291,7 +291,7 @@
     },
     {
       "id": 2,
-      "subArea": "Misery Mire (Main Floor)",
+      "subArea": "Main Lobby",
       "locationName": "Spike Hallway North Door",
       "shortName": "Spike Hallway Door",
       "doorPosition": "north",
@@ -304,7 +304,7 @@
     },
     {
       "id": 3,
-      "subArea": "Misery Mire (Main Floor)",
+      "subArea": "Main Lobby",
       "locationName": "Main Lobby Northeast Door",
       "shortName": "Lobby Northeast",
       "doorPosition": "east",
@@ -317,7 +317,7 @@
     },
     {
       "id": 4,
-      "subArea": "Misery Mire (Main Floor)",
+      "subArea": "Main Lobby",
       "locationName": "Main Lobby Southwest Door",
       "shortName": "Lobby Southwest",
       "doorPosition": "west",
@@ -330,7 +330,7 @@
     },
     {
       "id": 5,
-      "subArea": "Misery Mire (Main Floor)",
+      "subArea": "Main Lobby",
       "locationName": "Torches and Tiles Room",
       "shortName": "Attic Access",
       "doorPosition": "west",
@@ -340,7 +340,7 @@
     },
     {
       "id": 6,
-      "subArea": "Misery Mire (Main Floor)",
+      "subArea": "Big Key Path",
       "locationName": "Big Key Door Between Teleporters",
       "doorPosition": "north",
       "doorLocation": 13,
@@ -349,7 +349,7 @@
     },
     {
       "id": 7,
-      "subArea": "Misery Mire (Main Floor)",
+      "subArea": "Big Key Path",
       "locationName": "Big Key Door to Basement",
       "doorPosition": "north",
       "doorLocation": 14,
@@ -364,7 +364,7 @@
     },
     {
       "id": 8,
-      "subArea": "Misery Mire (Final Section)",
+      "subArea": "Basement",
       "locationName": "Basement Locked Mini-Cache",
       "shortName": "Dark Rupee Cache",
       "doorPosition": "south",
@@ -374,7 +374,7 @@
     },
     {
       "id": 9,
-      "subArea": "Misery Mire (Final Section)",
+      "subArea": "Basement",
       "locationName": "Basement Cache - Bombable Wall",
       "doorPosition": "west",
       "doorLocation": 18,
@@ -383,7 +383,7 @@
     },
     {
       "id": 10,
-      "subArea": "Misery Mire (Final Section)",
+      "subArea": "Basement",
       "locationName": "Basement Blue Orange Peg Prison - Bombable Wall",
       "doorPosition": "north",
       "doorLocation": 19,
@@ -392,7 +392,7 @@
     },
     {
       "id": 11,
-      "subArea": "Misery Mire (Final Section)",
+      "subArea": "Final Section",
       "locationName": "Boss Door",
       "doorPosition": "north",
       "doorLocation": 22,
