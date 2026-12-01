@@ -21,67 +21,67 @@
     {
       "id": 1,
       "name": "Main Entrance",
-      "subArea": "Tower of Hera (Lower)",
+      "subArea": "Lower Section",
       "nodeType": "door"
     },
     {
       "id": 2,
       "name": "Bottom Left 1F-2F Staircase",
-      "subArea": "Tower of Hera (Lower)",
+      "subArea": "Lower Section",
       "nodeType": "junction"
     },
     {
       "id": 3,
       "name": "Top Left 1F-2F Staircase",
-      "subArea": "Tower of Hera (Lower)",
+      "subArea": "Lower Section",
       "nodeType": "junction"
     },
     {
       "id": 4,
       "name": "Chest with Big Key",
-      "subArea": "Tower of Hera (Lower)",
+      "subArea": "Lower Section",
       "nodeType": "junction"
     },
     {
       "id": 5,
       "name": "Bottom Right 2F-3F Staircase",
-      "subArea": "Tower of Hera (Lower)",
+      "subArea": "Lower Section",
       "nodeType": "junction"
     },
     {
       "id": 6,
       "name": "Bottom Left 3F",
-      "subArea": "Tower of Hera (Lower)",
+      "subArea": "Lower Section",
       "nodeType": "junction"
     },
     {
       "id": 7,
       "name": "Top Right 3F-4F Staircase",
-      "subArea": "Tower of Hera (Lower)",
+      "subArea": "Lower Section",
       "nodeType": "junction"
     },
     {
       "id": 8,
       "name": "Top Left 4F-5F Staircase",
-      "subArea": "Tower of Hera (Upper)",
+      "subArea": "Upper Section",
       "nodeType": "junction"
     },
     {
       "id": 9,
       "name": "Big Chest, 5F Fall Pit",
-      "subArea": "Tower of Hera (Upper)",
+      "subArea": "Upper Section",
       "nodeType": "junction"
     },
     {
       "id": 10,
       "name": "Top Right 5F-6F Staircase",
-      "subArea": "Tower of Hera (Upper)",
+      "subArea": "Upper Section",
       "nodeType": "junction"
     },
     {
       "id": 11,
       "name": "Moldorm Boss",
-      "subArea": "Tower of Hera (Upper)",
+      "subArea": "Upper Section",
       "nodeType": "boss",
       "killExitNode": 1
     }
@@ -89,7 +89,7 @@
   "items": [
     {
       "id": 1,
-      "subArea": "Tower of Hera (Lower)",
+      "subArea": "Lower Section",
       "locationName": "Map Chest",
       "itemLocation": 3,
       "supertile": "0x77",
@@ -98,7 +98,7 @@
     },
     {
       "id": 2,
-      "subArea": "Tower of Hera (Lower)",
+      "subArea": "Lower Section",
       "locationName": "Basement Cage",
       "itemLocation": 2,
       "supertile": "0x87",
@@ -107,7 +107,7 @@
     },
     {
       "id": 3,
-      "subArea": "Tower of Hera (Lower)",
+      "subArea": "Lower Section",
       "locationName": "Chest with Big Key",
       "itemLocation": 4,
       "supertile": "0x87",
@@ -116,7 +116,7 @@
     },
     {
       "id": 4,
-      "subArea": "Tower of Hera (Upper)",
+      "subArea": "Upper Section",
       "locationName": "Compass Chest",
       "itemLocation": 8,
       "supertile": "0x27",
@@ -125,7 +125,7 @@
     },
     {
       "id": 5,
-      "subArea": "Tower of Hera (Upper)",
+      "subArea": "Upper Section",
       "locationName": "Big Chest",
       "itemLocation": 9,
       "supertile": "0x27",
@@ -134,7 +134,7 @@
     },
     {
       "id": 6,
-      "subArea": "Tower of Hera (Upper)",
+      "subArea": "Upper Section",
       "locationName": "Moldorm - Boss Drop",
       "itemLocation": 11,
       "supertile": "0x07",
@@ -143,7 +143,7 @@
     },
     {
       "id": 7,
-      "subArea": "Tower of Hera (Upper)",
+      "subArea": "Upper Section",
       "locationName": "Dungeon Prize",
       "itemLocation": 11,
       "supertile": "0x07",
@@ -153,7 +153,7 @@
   "lockedDoors": [
     {
       "id": 1,
-      "subArea": "Tower of Hera (Lower)",
+      "subArea": "Lower Section",
       "locationName": "Top Left 1F-2F Staircase",
       "shortName": "Basement Staircase",
       "doorPosition": "north",
@@ -163,7 +163,7 @@
     },
     {
       "id": 2,
-      "subArea": "Tower of Hera (Lower)",
+      "subArea": "Lower Section",
       "locationName": "Top Left 3F Big Key Door",
       "doorPosition": "north",
       "doorLocation": 6,
