@@ -19,81 +19,81 @@
     {
       "id": 1,
       "name": "Main Entrance",
-      "subArea": "Agahnim's Tower (Lower)",
+      "subArea": "Lower Section",
       "nodeType": "door",
       "note": ["Note that this dungeon's entrance is on floor 2F"]
     },
     {
       "id": 2,
       "name": "Room 03",
-      "subArea": "Agahnim's Tower (Lower)",
+      "subArea": "Lower Section",
       "nodeType": "junction"
     },
     {
       "id": 3,
       "name": "Top Right 2F-3F Staircase",
-      "subArea": "Agahnim's Tower (Lower)",
+      "subArea": "Lower Section",
       "nodeType": "junction"
     },
     {
       "id": 4,
       "name": "End of Dark Maze",
-      "subArea": "Agahnim's Tower (Lower)",
+      "subArea": "Lower Section",
       "nodeType": "junction"
     },
     {
       "id": 5,
       "name": "Bottom Right 3F-4F Staircase",
-      "subArea": "Agahnim's Tower (Lower)",
+      "subArea": "Lower Section",
       "nodeType": "junction"
     },
     {
       "id": 6,
       "name": "End of Dark Bridge Pit Room",
-      "subArea": "Agahnim's Tower (Lower)",
+      "subArea": "Lower Section",
       "nodeType": "junction"
     },
     {
       "id": 7,
       "name": "Top Right 4F-5F Staircase",
-      "subArea": "Agahnim's Tower (Upper)",
+      "subArea": "Upper Section",
       "nodeType": "junction"
     },
     {
       "id": 8,
       "name": "Guarded Pot Room",
-      "subArea": "Agahnim's Tower (Upper)",
+      "subArea": "Upper Section",
       "nodeType": "junction"
     },
     {
       "id": 9,
       "name": "Bottom Right 5F-6F Staircase",
-      "subArea": "Agahnim's Tower (Upper)",
+      "subArea": "Upper Section",
       "nodeType": "junction"
     },
     {
       "id": 10,
       "name": "Agahnim 1",
-      "subArea": "Agahnim's Tower (Upper)",
+      "subArea": "Upper Section",
       "nodeType": "boss"
     },
     {
       "id": 11,
       "name": "Event GateKeep",
-      "subArea": "Agahnim's Tower (Upper)",
+      "subArea": "Upper Section",
       "nodeType": "junction"
     },
     {
       "id": 12,
       "name": "One Time Teleport to Pyramid",
-      "subArea": "Agahnim's Tower (Upper)",
+      "subArea": "Upper Section",
       "nodeType": "event"
     }
   ],
   "items": [
     {
       "id": 1,
-      "subArea": "Agahnim's Tower (Lower)",
+      "subArea": "Lower Section",
       "locationName": "Room 03 Chest",
       "itemLocation": 2,
       "supertile": "0xE0",
@@ -102,7 +102,7 @@
     },
     {
       "id": 2,
-      "subArea": "Agahnim's Tower (Lower)",
+      "subArea": "Lower Section",
       "locationName": "Dark Maze Chest",
       "itemLocation": 3,
       "supertile": "0xD0",
@@ -111,7 +111,7 @@
     },
     {
       "id": 3,
-      "subArea": "Agahnim's Tower (Lower)",
+      "subArea": "Lower Section",
       "locationName": "Dark Guard Key",
       "itemLocation": 6,
       "supertile": "0xC0",
@@ -119,7 +119,7 @@
     },
     {
       "id": 4,
-      "subArea": "Agahnim's Tower (Upper)",
+      "subArea": "Upper Section",
       "locationName": "Guarded Pot Room Key",
       "itemLocation": 8,
       "supertile": "0xB0",
@@ -129,7 +129,7 @@
   "lockedDoors": [
     {
       "id": 1,
-      "subArea": "Agahnim's Tower (Lower)",
+      "subArea": "Lower Section",
       "locationName": "Top Right 2F-3F Staircase",
       "shortName": "Lower Staircase",
       "doorPosition": "north",
@@ -139,7 +139,7 @@
     },
     {
       "id": 2,
-      "subArea": "Agahnim's Tower (Lower)",
+      "subArea": "Lower Section",
       "locationName": "Dark Maze Room Lower Door",
       "shortName": "Dark Maze South",
       "doorPosition": "east",
@@ -149,7 +149,7 @@
     },
     {
       "id": 3,
-      "subArea": "Agahnim's Tower (Upper)",
+      "subArea": "Upper Section",
       "locationName": "Top Right 4F-5F Staircase",
       "shortName": "Dark Exit Staircase",
       "doorPosition": "north",
@@ -159,7 +159,7 @@
     },
     {
       "id": 4,
-      "subArea": "Agahnim's Tower (Upper)",
+      "subArea": "Upper Section",
       "locationName": "Guarded Pot Room",
       "shortName": "Guarded Pot Room",
       "doorPosition": "east",

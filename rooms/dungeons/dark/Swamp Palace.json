@@ -26,134 +26,134 @@
     {
       "id": 1,
       "name": "Main Entrance",
-      "subArea": "Swamp Palace 1F",
+      "subArea": "Entrance",
       "nodeType": "door"
     },
     {
       "id": 2,
       "name": "Across the Entrance Moat",
-      "subArea": "Swamp Palace 1F",
+      "subArea": "Entrance",
       "nodeType": "junction"
     },
     {
       "id": 3,
       "name": "Middle Floor Eastern Room - Northern Staircase",
-      "subArea": "Swamp Palace B1",
+      "subArea": "Entrance",
       "nodeType": "junction"
     },
     {
       "id": 4,
       "name": "Middle Floor Eastern Room - Southwest Door",
-      "subArea": "Swamp Palace B1",
+      "subArea": "East Section",
       "nodeType": "junction"
     },
     {
       "id": 5,
       "name": "Eastern Floodable Channel",
-      "subArea": "Swamp Palace B1",
+      "subArea": "East Section",
       "nodeType": "junction"
     },
     {
       "id": 6,
       "name": "Eastern Floodgate Switch Room",
-      "subArea": "Swamp Palace B1",
+      "subArea": "East Section",
       "nodeType": "junction"
     },
     {
       "id": 7,
       "name": "Big Chest Room",
-      "subArea": "Swamp Palace B1",
+      "subArea": "Big Chest Section",
       "nodeType": "junction"
     },
     {
       "id": 8,
       "name": "Western Floodable Channel",
-      "subArea": "Swamp Palace B1",
+      "subArea": "West Section",
       "nodeType": "junction"
     },
     {
       "id": 9,
       "name": "Western Floodgate Switch Room (With Blue Pegs Up)",
-      "subArea": "Swamp Palace B1",
+      "subArea": "West Section",
       "nodeType": "junction"
     },
     {
       "id": 10,
       "name": "At the Western Floodgate Switch",
-      "subArea": "Swamp Palace B1",
+      "subArea": "West Section",
       "nodeType": "junction"
     },
     {
       "id": 11,
       "name": "Far West Staircase",
-      "subArea": "Swamp Palace 1F",
+      "subArea": "West Section",
       "nodeType": "junction"
     },
     {
       "id": 12,
       "name": "Far West - Left Drop Ledge",
-      "subArea": "Swamp Palace 1F",
+      "subArea": "West Section",
       "nodeType": "junction"
     },
     {
       "id": 13,
       "name": "Far West - Right Drop Ledge",
-      "subArea": "Swamp Palace 1F",
+      "subArea": "West Section",
       "nodeType": "junction"
     },
     {
       "id": 14,
       "name": "Behind the Orange Pegs",
-      "subArea": "Swamp Palace B1",
+      "subArea": "West Section",
       "nodeType": "junction"
     },
     {
       "id": 15,
       "name": "Push Statue Room",
-      "subArea": "Swamp Palace B1",
+      "subArea": "Big Chest Section",
       "nodeType": "junction"
     },
     {
       "id": 16,
       "name": "Basement North Flooded Room - Right Staircase",
-      "subArea": "Swamp Palace B2",
+      "subArea": "Basement",
       "nodeType": "junction"
     },
     {
       "id": 17,
       "name": "Basement South Flooded Room",
-      "subArea": "Swamp Palace B2",
+      "subArea": "Basement",
       "nodeType": "junction"
     },
     {
       "id": 18,
       "name": "Waterfall Room",
-      "subArea": "Swamp Palace B2",
+      "subArea": "Basement",
       "nodeType": "junction"
     },
     {
       "id": 19,
       "name": "Behind the Fake Waterfall",
-      "subArea": "Swamp Palace B2",
+      "subArea": "Final Section",
       "nodeType": "junction"
     },
     {
       "id": 20,
       "name": "Fast River Room Entrance",
-      "subArea": "Swamp Palace B1",
+      "subArea": "Final Section",
       "nodeType": "junction"
     },
     {
       "id": 21,
       "name": "Arrghus Fuzz",
-      "subArea": "Swamp Palace B1",
+      "subArea": "Final Section",
       "nodeType": "pre-boss",
       "note": ["Represents killing the 13 Fuzz surrounding Arrghus."]
     },
     {
       "id": 22,
       "name": "Arrghus (Fuzz Killed)",
-      "subArea": "Swamp Palace B1",
+      "subArea": "Final Section",
       "nodeType": "boss",
       "killExitNode": 1
     }
@@ -161,7 +161,7 @@
   "items": [
     {
       "id": 1,
-      "subArea": "Swamp Palace 1F",
+      "subArea": "Entrance",
       "locationName": "Entrance Room Chest",
       "itemLocation": 2,
       "supertile": "0x28",
@@ -170,7 +170,7 @@
     },
     {
       "id": 2,
-      "subArea": "Swamp Palace B1",
+      "subArea": "East Section",
       "locationName": "Map Chest",
       "itemLocation": 3,
       "supertile": "0x37",
@@ -179,7 +179,7 @@
     },
     {
       "id": 3,
-      "subArea": "Swamp Palace B1",
+      "subArea": "East Section",
       "locationName": "Middle Floor Eastern Room Pot Key",
       "itemLocation": 4,
       "supertile": "0x38",
@@ -187,7 +187,7 @@
     },
     {
       "id": 4,
-      "subArea": "Swamp Palace B1",
+      "subArea": "East Section",
       "locationName": "Eastern Floodable Pot Key",
       "itemLocation": 5,
       "supertile": "0x37",
@@ -195,7 +195,7 @@
     },
     {
       "id": 5,
-      "subArea": "Swamp Palace B1",
+      "subArea": "Big Chest Section",
       "locationName": "Compass Chest",
       "itemLocation": 7,
       "supertile": "0x46",
@@ -204,7 +204,7 @@
     },
     {
       "id": 6,
-      "subArea": "Swamp Palace B1",
+      "subArea": "Big Chest Section",
       "locationName": "Big Chest",
       "itemLocation": 7,
       "supertile": "0x36",
@@ -213,7 +213,7 @@
     },
     {
       "id": 7,
-      "subArea": "Swamp Palace B1",
+      "subArea": "Big Chest Section",
       "locationName": "Hookshot Pot Key",
       "itemLocation": 7,
       "supertile": "0x36",
@@ -221,7 +221,7 @@
     },
     {
       "id": 8,
-      "subArea": "Swamp Palace B1",
+      "subArea": "West Section",
       "locationName": "Western Floodable Pot Key",
       "itemLocation": 8,
       "supertile": "0x35",
@@ -229,7 +229,7 @@
     },
     {
       "id": 9,
-      "subArea": "Swamp Palace B1",
+      "subArea": "West Section",
       "locationName": "West Chest",
       "itemLocation": 12,
       "supertile": "0x34",
@@ -238,7 +238,7 @@
     },
     {
       "id": 10,
-      "subArea": "Swamp Palace B1",
+      "subArea": "West Section",
       "locationName": "Chest with Big Key",
       "itemLocation": 14,
       "supertile": "0x35",
@@ -247,7 +247,7 @@
     },
     {
       "id": 11,
-      "subArea": "Swamp Palace B2",
+      "subArea": "Basement",
       "locationName": "Flooded Room Left Chest",
       "itemLocation": 17,
       "supertile": "0x76",
@@ -256,7 +256,7 @@
     },
     {
       "id": 12,
-      "subArea": "Swamp Palace B2",
+      "subArea": "Basement",
       "locationName": "Flooded Room Right Chest",
       "itemLocation": 17,
       "supertile": "0x76",
@@ -265,7 +265,7 @@
     },
     {
       "id": 13,
-      "subArea": "Swamp Palace B2",
+      "subArea": "Basement",
       "locationName": "Waterfall Room Chest",
       "itemLocation": 18,
       "supertile": "0x66",
@@ -274,7 +274,7 @@
     },
     {
       "id": 14,
-      "subArea": "Swamp Palace B1",
+      "subArea": "Final Section",
       "locationName": "Fast River Room Pot Key",
       "itemLocation": 20,
       "supertile": "0x16",
@@ -282,7 +282,7 @@
     },
     {
       "id": 15,
-      "subArea": "Swamp Palace B1",
+      "subArea": "Final Section",
       "locationName": "Arrghus - Boss Drop",
       "itemLocation": 22,
       "supertile": "0x06",
@@ -291,7 +291,7 @@
     },
     {
       "id": 16,
-      "subArea": "Swamp Palace B1",
+      "subArea": "Final Section",
       "locationName": "Dungeon Prize",
       "itemLocation": 22,
       "supertile": "0x06",
@@ -301,7 +301,7 @@
   "lockedDoors": [
     {
       "id": 1,
-      "subArea": "Swamp Palace 1F",
+      "subArea": "Entrance",
       "locationName": "Entrance Room North Door",
       "shortName": "Entrance Staircase",
       "doorPosition": "north",
@@ -311,7 +311,7 @@
     },
     {
       "id": 2,
-      "subArea": "Swamp Palace B1",
+      "subArea": "East Section",
       "locationName": "Middle Floor Eastern Room - Bombable Wall",
       "doorPosition": "west",
       "doorLocation": 3,
@@ -323,7 +323,7 @@
     },
     {
       "id": 3,
-      "subArea": "Swamp Palace B1",
+      "subArea": "East Section",
       "locationName": "Middle Floor Eastern Room - Locked Door",
       "shortName": "East Wing Entrance",
       "doorPosition": "west",
@@ -336,7 +336,7 @@
     },
     {
       "id": 4,
-      "subArea": "Swamp Palace B1",
+      "subArea": "East Section",
       "locationName": "Eastern Floodable Channel - North Door",
       "shortName": "East Floodgate Door",
       "doorPosition": "north",
@@ -346,7 +346,7 @@
     },
     {
       "id": 5,
-      "subArea": "Swamp Palace B1",
+      "subArea": "East Section",
       "locationName": "Eastern Floodgate Switch Room - Bombable Wall",
       "doorPosition": "west",
       "doorLocation": 6,
@@ -358,7 +358,7 @@
     },
     {
       "id": 6,
-      "subArea": "Swamp Palace B1",
+      "subArea": "Big Chest Section",
       "locationName": "Big Chest Room - Northwest Door",
       "shortName": "Big Chest Northwest",
       "doorPosition": "west",
@@ -371,7 +371,7 @@
     },
     {
       "id": 7,
-      "subArea": "Swamp Palace B1",
+      "subArea": "Big Chest Section",
       "locationName": "Big Chest Room - North Door",
       "shortName": "Big Chest North",
       "doorPosition": "north",
@@ -384,7 +384,7 @@
     },
     {
       "id": 8,
-      "subArea": "Swamp Palace B2",
+      "subArea": "Final Section",
       "locationName": "Fast River Room - Bombable Wall",
       "doorPosition": "north",
       "doorLocation": 20,
@@ -393,7 +393,7 @@
     },
     {
       "id": 9,
-      "subArea": "Swamp Palace B2",
+      "subArea": "Final Section",
       "locationName": "Fast River Room - Northwest Door",
       "shortName": "Fast River Room",
       "doorPosition": "north",

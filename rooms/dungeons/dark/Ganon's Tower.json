@@ -46,375 +46,375 @@
     {
       "id": 1,
       "name": "Main Entrance",
-      "subArea": "Ganon's Tower (Entrance)",
+      "subArea": "Entrance",
       "nodeType": "door"
     },
     {
       "id": 2,
       "name": "Entrance Left Staircase",
-      "subArea": "Ganon's Tower (Entrance)",
+      "subArea": "Entrance",
       "nodeType": "junction"
     },
     {
       "id": 3,
       "name": "Entrance Right Staircase",
-      "subArea": "Ganon's Tower (Entrance)",
+      "subArea": "Entrance",
       "nodeType": "junction"
     },
     {
       "id": 4,
       "name": "Entrance Staircase Going Up",
-      "subArea": "Ganon's Tower (Entrance)",
+      "subArea": "Entrance",
       "nodeType": "junction"
     },
     {
       "id": 5,
       "name": "Hookshot Room - Northeast",
-      "subArea": "Ganon's Tower (Basement Left)",
+      "subArea": "Basement Left",
       "nodeType": "junction"
     },
     {
       "id": 6,
       "name": "Hookshot Room - North",
-      "subArea": "Ganon's Tower (Basement Left)",
+      "subArea": "Basement Left",
       "nodeType": "junction"
     },
     {
       "id": 7,
       "name": "DMs Room",
-      "subArea": "Ganon's Tower (Basement Left)",
+      "subArea": "Basement Left",
       "nodeType": "junction"
     },
     {
       "id": 8,
       "name": "Hookshot Room - South",
-      "subArea": "Ganon's Tower (Basement Left)",
+      "subArea": "Basement Left",
       "nodeType": "junction",
       "note": ["This is just north of the blue pegs."]
     },
     {
       "id": 9,
       "name": "Map Room",
-      "subArea": "Ganon's Tower (Basement Left)",
+      "subArea": "Basement Left",
       "nodeType": "junction"
     },
     {
       "id": 10,
       "name": "Double Switch Room",
-      "subArea": "Ganon's Tower (Basement Left)",
+      "subArea": "Basement Left",
       "nodeType": "junction"
     },
     {
       "id": 11,
       "name": "Portal to Firesnake Room",
-      "subArea": "Ganon's Tower (Basement Left)",
+      "subArea": "Basement Left",
       "nodeType": "junction"
     },
     {
       "id": 12,
       "name": "Firesnake Room Chest",
-      "subArea": "Ganon's Tower (Basement Left)",
+      "subArea": "Basement Left",
       "nodeType": "junction"
     },
     {
       "id": 13,
       "name": "Randomizer Room",
-      "subArea": "Ganon's Tower (Basement Left)",
+      "subArea": "Basement Left",
       "nodeType": "junction"
     },
     {
       "id": 14,
       "name": "Teleport Room",
-      "subArea": "Ganon's Tower (Basement Left)",
+      "subArea": "Basement Left",
       "nodeType": "junction"
     },
     {
       "id": 15,
       "name": "Basement Convergence Room",
-      "subArea": "Ganon's Tower (Basement Finale)",
+      "subArea": "Basement Finale",
       "nodeType": "junction"
     },
     {
       "id": 16,
       "name": "Tile Room Room",
-      "subArea": "Ganon's Tower (Basement Right)",
+      "subArea": "Basement Right",
       "nodeType": "junction"
     },
     {
       "id": 17,
       "name": "Torches and Treadmills Room",
-      "subArea": "Ganon's Tower (Basement Right)",
+      "subArea": "Basement Right",
       "nodeType": "junction"
     },
     {
       "id": 18,
       "name": "Enemy Jail (Enemies Alive)",
-      "subArea": "Ganon's Tower (Basement Right)",
+      "subArea": "Basement Right",
       "nodeType": "junction"
     },
     {
       "id": 19,
       "name": "Enemy Jail (Enemies Killed)",
-      "subArea": "Ganon's Tower (Basement Right)",
+      "subArea": "Basement Right",
       "nodeType": "junction"
     },
     {
       "id": 20,
       "name": "Conveyor To Blue Orange Switch Room",
-      "subArea": "Ganon's Tower (Basement Right)",
+      "subArea": "Basement Right",
       "nodeType": "junction"
     },
     {
       "id": 21,
       "name": "Compass Chest Room",
-      "subArea": "Ganon's Tower (Basement Right)",
+      "subArea": "Basement Right",
       "nodeType": "junction"
     },
     {
       "id": 22,
       "name": "Conveyor Pit Room",
-      "subArea": "Ganon's Tower (Basement Right)",
+      "subArea": "Basement Right",
       "nodeType": "junction"
     },
     {
       "id": 23,
       "name": "Basement Crumble Bridge",
-      "subArea": "Ganon's Tower (Basement Right)",
+      "subArea": "Basement Right",
       "nodeType": "junction"
     },
     {
       "id": 24,
       "name": "Right Side Final Teleport",
-      "subArea": "Ganon's Tower (Basement Right)",
+      "subArea": "Basement Right",
       "nodeType": "junction"
     },
     {
       "id": 25,
       "name": "Big Chest Room",
-      "subArea": "Ganon's Tower (Basement Finale)",
+      "subArea": "Basement Finale",
       "nodeType": "junction"
     },
     {
       "id": 26,
       "name": "Bob's Chest Room",
-      "subArea": "Ganon's Tower (Basement Finale)",
+      "subArea": "Basement Finale",
       "nodeType": "junction"
     },
     {
       "id": 27,
       "name": "Icy Armos Knights Drop Point",
-      "subArea": "Ganon's Tower (Basement Finale)",
+      "subArea": "Basement Finale",
       "nodeType": "junction"
     },
     {
       "id": 28,
       "name": "Big Key Chest Room",
-      "subArea": "Ganon's Tower (Basement Finale)",
+      "subArea": "Basement Finale",
       "nodeType": "junction"
     },
     {
       "id": 29,
       "name": "Room After Icy Armos Knights",
-      "subArea": "Ganon's Tower (Basement Finale)",
+      "subArea": "Basement Finale",
       "nodeType": "junction"
     },
     {
       "id": 30,
       "name": "Staircase to Big Chest",
-      "subArea": "Ganon's Tower (Basement Finale)",
+      "subArea": "Basement Finale",
       "nodeType": "junction"
     },
     {
       "id": 31,
       "name": "Dots and Boxes South Door",
-      "subArea": "Ganon's Tower (3F)",
+      "subArea": "Going Up - Bottom of Tower",
       "nodeType": "junction"
     },
     {
       "id": 32,
       "name": "Beamos and Goriya Room",
-      "subArea": "Ganon's Tower (3F)",
+      "subArea": "Going Up - Bottom of Tower",
       "nodeType": "junction"
     },
     {
       "id": 33,
       "name": "Big Key Door Room",
-      "subArea": "Ganon's Tower (3F)",
+      "subArea": "Going Up - Bottom of Tower",
       "nodeType": "junction"
     },
     {
       "id": 34,
       "name": "Peg Wall Spike Hallway",
-      "subArea": "Ganon's Tower (3F)",
+      "subArea": "Going Up - Bottom of Tower",
       "nodeType": "junction"
     },
     {
       "id": 35,
       "name": "Cannon Bridge",
-      "subArea": "Ganon's Tower (3F)",
+      "subArea": "Going Up - Bottom of Tower",
       "nodeType": "junction"
     },
     {
       "id": 36,
       "name": "3F-4F Staircase",
-      "subArea": "Ganon's Tower (3F)",
+      "subArea": "Going Up - Bottom of Tower",
       "nodeType": "junction"
     },
     {
       "id": 37,
       "name": "Mid Tower Fairies",
-      "subArea": "Ganon's Tower (3F)",
+      "subArea": "Going Up - Bottom of Tower",
       "nodeType": "junction"
     },
     {
       "id": 38,
       "name": "First Spinning Beamos Room",
-      "subArea": "Ganon's Tower (4F)",
+      "subArea": "Going Up - Bottom of Tower",
       "nodeType": "junction"
     },
     {
       "id": 39,
       "name": "Second Spinning Beamos Room",
-      "subArea": "Ganon's Tower (4F)",
+      "subArea": "Going Up - Bottom of Tower",
       "nodeType": "junction"
     },
     {
       "id": 40,
       "name": "Icy Spinning Beamos Room",
-      "subArea": "Ganon's Tower (4F)",
+      "subArea": "Going Up - Bottom of Tower",
       "nodeType": "junction"
     },
     {
       "id": 41,
       "name": "Icy Beamos and Medusa Room",
-      "subArea": "Ganon's Tower (4F)",
+      "subArea": "Going Up - Bottom of Tower",
       "nodeType": "junction"
     },
     {
       "id": 42,
       "name": "Pre-Lanmolas Room",
-      "subArea": "Ganon's Tower (4F)",
+      "subArea": "Going Up - Bottom of Tower",
       "nodeType": "junction"
     },
     {
       "id": 43,
       "name": "Lanmolas Room",
-      "subArea": "Ganon's Tower (4F)",
+      "subArea": "Going Up - Bottom of Tower",
       "nodeType": "junction"
     },
     {
       "id": 44,
       "name": "Post-Lanmolas Room",
-      "subArea": "Ganon's Tower (4F)",
+      "subArea": "Going Up - Bottom of Tower",
       "nodeType": "junction"
     },
     {
       "id": 45,
       "name": "4F-5F Staircase",
-      "subArea": "Ganon's Tower (4F)",
+      "subArea": "Going Up - Bottom of Tower",
       "nodeType": "junction"
     },
     {
       "id": 46,
       "name": "Horizontal Bridge",
-      "subArea": "Ganon's Tower (5F)",
+      "subArea": "Going Up - Bottom of Tower",
       "nodeType": "junction"
     },
     {
       "id": 47,
       "name": "Four Wizzrobes on Conveyors",
-      "subArea": "Ganon's Tower (5F)",
+      "subArea": "Going Up - Bottom of Tower",
       "nodeType": "junction"
     },
     {
       "id": 48,
       "name": "Crumble Conveyor Bridge",
-      "subArea": "Ganon's Tower (5F)",
+      "subArea": "Going Up - Bottom of Tower",
       "nodeType": "junction"
     },
     {
       "id": 49,
       "name": "Torch Room",
-      "subArea": "Ganon's Tower (5F)",
+      "subArea": "Going Up - Bottom of Tower",
       "nodeType": "junction"
     },
     {
       "id": 50,
       "name": "Laser Staircase to 6F",
-      "subArea": "Ganon's Tower (5F)",
+      "subArea": "Top of Tower",
       "nodeType": "junction"
     },
     {
       "id": 51,
       "name": "Mini Helmasaur Room",
-      "subArea": "Ganon's Tower (Top)",
+      "subArea": "Top of Tower",
       "nodeType": "junction"
     },
     {
       "id": 52,
       "name": "Pre-Moldorm Bombable Wall",
-      "subArea": "Ganon's Tower (Top)",
+      "subArea": "Top of Tower",
       "nodeType": "junction"
     },
     {
       "id": 53,
       "name": "Pre-Moldorm Switch Room",
-      "subArea": "Ganon's Tower (Top)",
+      "subArea": "Top of Tower",
       "nodeType": "junction"
     },
     {
       "id": 54,
       "name": "Moldorm's Arena",
-      "subArea": "Ganon's Tower (Top)",
+      "subArea": "Top of Tower",
       "nodeType": "junction"
     },
     {
       "id": 55,
       "name": "Moldorm Defeated",
-      "subArea": "Ganon's Tower (Top)",
+      "subArea": "Top of Tower",
       "nodeType": "junction"
     },
     {
       "id": 56,
       "name": "Moldorm's Validation Chest",
-      "subArea": "Ganon's Tower (Top)",
+      "subArea": "Top of Tower",
       "nodeType": "junction"
     },
     {
       "id": 57,
       "name": "Frozen Helmasaur Room - South",
-      "subArea": "Ganon's Tower (Top)",
+      "subArea": "Top of Tower",
       "nodeType": "junction"
     },
     {
       "id": 58,
       "name": "Final Staircase",
-      "subArea": "Ganon's Tower (Top)",
+      "subArea": "Top of Tower",
       "nodeType": "junction"
     },
     {
       "id": 59,
       "name": "Agahnim 2",
-      "subArea": "Ganon's Tower (Top)",
+      "subArea": "Top of Tower",
       "nodeType": "boss"
     },
     {
       "id": 60,
       "name": "Event GateKeep",
-      "subArea": "Ganon's Tower (Top)",
+      "subArea": "Top of Tower",
       "nodeType": "junction"
     },
     {
       "id": 61,
       "name": "One Time Teleport to Pyramid",
-      "subArea": "Ganon's Tower (Top)",
+      "subArea": "Top of Tower",
       "nodeType": "event"
     }
   ],
   "items": [
     {
       "id": 1,
-      "subArea": "Ganon's Tower (Basement Left)",
+      "subArea": "Entrance",
       "locationName": "Torch Bonk Key (Bob's Torch)",
       "itemLocation": 2,
       "supertile": "0x8C",
@@ -423,7 +423,7 @@
     },
     {
       "id": 30,
-      "subArea": "Ganon's Tower (Basement Left)",
+      "subArea": "Entrance",
       "locationName": "Basement First Left Room - Pot Key",
       "itemLocation": 2,
       "supertile": "0x8B",
@@ -431,7 +431,7 @@
     },
     {
       "id": 2,
-      "subArea": "Ganon's Tower (Basement Left)",
+      "subArea": "Basement Left",
       "locationName": "DMs Room - Top Left",
       "itemLocation": 7,
       "supertile": "0x7B",
@@ -440,7 +440,7 @@
     },
     {
       "id": 3,
-      "subArea": "Ganon's Tower (Basement Left)",
+      "subArea": "Basement Left",
       "locationName": "DMs Room - Top Right",
       "itemLocation": 7,
       "supertile": "0x7B",
@@ -449,7 +449,7 @@
     },
     {
       "id": 4,
-      "subArea": "Ganon's Tower (Basement Left)",
+      "subArea": "Basement Left",
       "locationName": "DMs Room - Bottom Left",
       "itemLocation": 7,
       "supertile": "0x7B",
@@ -458,7 +458,7 @@
     },
     {
       "id": 5,
-      "subArea": "Ganon's Tower (Basement Left)",
+      "subArea": "Basement Left",
       "locationName": "DMs Room - Bottom Right",
       "itemLocation": 7,
       "supertile": "0x7B",
@@ -467,7 +467,7 @@
     },
     {
       "id": 6,
-      "subArea": "Ganon's Tower (Basement Left)",
+      "subArea": "Basement Left",
       "locationName": "Map Chest",
       "itemLocation": 9,
       "supertile": "0x8B",
@@ -476,7 +476,7 @@
     },
     {
       "id": 31,
-      "subArea": "Ganon's Tower (Basement Left)",
+      "subArea": "Basement Left",
       "locationName": "Double Switch Room - Pot Key",
       "itemLocation": 10,
       "supertile": "0x9B",
@@ -484,7 +484,7 @@
     },
     {
       "id": 7,
-      "subArea": "Ganon's Tower (Basement Left)",
+      "subArea": "Basement Left",
       "locationName": "Firesnake Chest",
       "itemLocation": 12,
       "supertile": "0x7D",
@@ -493,7 +493,7 @@
     },
     {
       "id": 8,
-      "subArea": "Ganon's Tower (Basement Left)",
+      "subArea": "Basement Left",
       "locationName": "Randomizer Room - Top Left",
       "itemLocation": 13,
       "supertile": "0x7C",
@@ -502,7 +502,7 @@
     },
     {
       "id": 9,
-      "subArea": "Ganon's Tower (Basement Left)",
+      "subArea": "Basement Left",
       "locationName": "Randomizer Room - Top Right",
       "itemLocation": 13,
       "supertile": "0x7C",
@@ -511,7 +511,7 @@
     },
     {
       "id": 10,
-      "subArea": "Ganon's Tower (Basement Left)",
+      "subArea": "Basement Left",
       "locationName": "Randomizer Room - Bottom Left",
       "itemLocation": 13,
       "supertile": "0x7C",
@@ -520,7 +520,7 @@
     },
     {
       "id": 11,
-      "subArea": "Ganon's Tower (Basement Left)",
+      "subArea": "Basement Left",
       "locationName": "Randomizer Room - Bottom Right",
       "itemLocation": 13,
       "supertile": "0x7C",
@@ -529,7 +529,7 @@
     },
     {
       "id": 12,
-      "subArea": "Ganon's Tower (Basement Right)",
+      "subArea": "Entrance",
       "locationName": "Hope Room - Left",
       "itemLocation": 3,
       "supertile": "0x8C",
@@ -538,7 +538,7 @@
     },
     {
       "id": 13,
-      "subArea": "Ganon's Tower (Basement Right)",
+      "subArea": "Entrance",
       "locationName": "Hope Room - Right",
       "itemLocation": 3,
       "supertile": "0x8C",
@@ -547,7 +547,7 @@
     },
     {
       "id": 14,
-      "subArea": "Ganon's Tower (Basement Right)",
+      "subArea": "Basement Right",
       "locationName": "Tiles Room Chest",
       "itemLocation": 16,
       "supertile": "0x8D",
@@ -556,7 +556,7 @@
     },
     {
       "id": 15,
-      "subArea": "Ganon's Tower (Basement Right)",
+      "subArea": "Basement Right",
       "locationName": "Compass Chest Room - Top Left Chest",
       "itemLocation": 21,
       "supertile": "0x9D",
@@ -565,7 +565,7 @@
     },
     {
       "id": 16,
-      "subArea": "Ganon's Tower (Basement Right)",
+      "subArea": "Basement Right",
       "locationName": "Compass Chest Room - Top Right Chest",
       "itemLocation": 21,
       "supertile": "0x9D",
@@ -574,7 +574,7 @@
     },
     {
       "id": 17,
-      "subArea": "Ganon's Tower (Basement Right)",
+      "subArea": "Basement Right",
       "locationName": "Compass Chest Room - Bottom Left Chest",
       "itemLocation": 21,
       "supertile": "0x9D",
@@ -583,7 +583,7 @@
     },
     {
       "id": 18,
-      "subArea": "Ganon's Tower (Basement Right)",
+      "subArea": "Basement Right",
       "locationName": "Compass Chest Room - Bottom Right Chest",
       "itemLocation": 21,
       "supertile": "0x9D",
@@ -592,7 +592,7 @@
     },
     {
       "id": 19,
-      "subArea": "Ganon's Tower (Basement Right)",
+      "subArea": "Basement Right",
       "locationName": "Conveyor Pit Room - Pot Key",
       "itemLocation": 22,
       "supertile": "0x7B",
@@ -600,7 +600,7 @@
     },
     {
       "id": 20,
-      "subArea": "Ganon's Tower (Basement Finale)",
+      "subArea": "Basement Finale",
       "locationName": "Big Chest",
       "itemLocation": 25,
       "supertile": "0x8C",
@@ -609,7 +609,7 @@
     },
     {
       "id": 21,
-      "subArea": "Ganon's Tower (Basement Finale)",
+      "subArea": "Basement Finale",
       "locationName": "Bob's Chest",
       "itemLocation": 26,
       "supertile": "0x8C",
@@ -618,7 +618,7 @@
     },
     {
       "id": 22,
-      "subArea": "Ganon's Tower (Basement Finale)",
+      "subArea": "Basement Finale",
       "locationName": "Big Key Room - Left Chest",
       "itemLocation": 28,
       "supertile": "0x1C",
@@ -627,7 +627,7 @@
     },
     {
       "id": 23,
-      "subArea": "Ganon's Tower (Basement Finale)",
+      "subArea": "Basement Finale",
       "locationName": "Big Key Room - Right Chest",
       "itemLocation": 28,
       "supertile": "0x1C",
@@ -636,7 +636,7 @@
     },
     {
       "id": 24,
-      "subArea": "Ganon's Tower (Basement Finale)",
+      "subArea": "Basement Finale",
       "locationName": "Big Key Room - Big Key Chest",
       "itemLocation": 28,
       "supertile": "0x1C",
@@ -645,7 +645,7 @@
     },
     {
       "id": 25,
-      "subArea": "Ganon's Tower (Top)",
+      "subArea": "Top of Tower",
       "locationName": "Mini Helmasaur Room - Left Chest",
       "itemLocation": 51,
       "supertile": "0x3D",
@@ -654,7 +654,7 @@
     },
     {
       "id": 26,
-      "subArea": "Ganon's Tower (Top)",
+      "subArea": "Top of Tower",
       "locationName": "Mini Helmasaur Room - Right Chest",
       "itemLocation": 51,
       "supertile": "0x3D",
@@ -663,7 +663,7 @@
     },
     {
       "id": 27,
-      "subArea": "Ganon's Tower (Top)",
+      "subArea": "Top of Tower",
       "locationName": "Mini Helmasaur Room - Helmasaur Key Drop",
       "itemLocation": 51,
       "supertile": "0x3D",
@@ -671,7 +671,7 @@
     },
     {
       "id": 28,
-      "subArea": "Ganon's Tower (Top)",
+      "subArea": "Top of Tower",
       "locationName": "Pre-Moldorm Chest",
       "itemLocation": 53,
       "supertile": "0x3D",
@@ -680,7 +680,7 @@
     },
     {
       "id": 29,
-      "subArea": "Ganon's Tower (Top)",
+      "subArea": "Top of Tower",
       "locationName": "Moldorm's Validation Chest",
       "itemLocation": 55,
       "supertile": "0x4D",
@@ -691,7 +691,7 @@
   "lockedDoors": [
     {
       "id": 1,
-      "subArea": "Ganon's Tower (Basement Left)",
+      "subArea": "Entrance",
       "locationName": "Door Between Left and Right Entrances",
       "shortName": "Lobby Cross Door",
       "doorPosition": "east",
@@ -701,7 +701,7 @@
     },
     {
       "id": 2,
-      "subArea": "Ganon's Tower (Basement Left)",
+      "subArea": "Basement Left",
       "locationName": "Map Chest Entrance",
       "shortName": "Hookshot Hallway",
       "doorPosition": "east",
@@ -711,7 +711,7 @@
     },
     {
       "id": 3,
-      "subArea": "Ganon's Tower (Basement Left)",
+      "subArea": "Basement Left",
       "locationName": "Double Switch East Door",
       "shortName": "Double Switch Exit",
       "doorPosition": "east",
@@ -721,7 +721,7 @@
     },
     {
       "id": 4,
-      "subArea": "Ganon's Tower (Basement Left)",
+      "subArea": "Basement Left",
       "locationName": "Firesnake Room South Door",
       "shortName": "Firesnake Room Exit",
       "doorPosition": "south",
@@ -731,7 +731,7 @@
     },
     {
       "id": 5,
-      "subArea": "Ganon's Tower (Basement Left)",
+      "subArea": "Basement Left",
       "locationName": "Teleporter Room Bombable Wall",
       "doorPosition": "west",
       "doorLocation": 12,
@@ -743,7 +743,7 @@
     },
     {
       "id": 6,
-      "subArea": "Ganon's Tower (Basement Right)",
+      "subArea": "Basement Right",
       "locationName": "Tile Room Locked Door",
       "shortName": "East Tile Room Door",
       "doorPosition": "east",
@@ -753,7 +753,7 @@
     },
     {
       "id": 7,
-      "subArea": "Ganon's Tower (Basement Right)",
+      "subArea": "Basement Right",
       "locationName": "Door to Basement Crumble Bridge",
       "shortName": "Conveyor Pit Exit",
       "doorPosition": "east",
@@ -766,7 +766,7 @@
     },
     {
       "id": 8,
-      "subArea": "Ganon's Tower (Basement Left)",
+      "subArea": "Basement Left",
       "locationName": "Armos Knights' Fairies",
       "doorPosition": "north",
       "doorLocation": 29,
@@ -775,7 +775,7 @@
     },
     {
       "id": 9,
-      "subArea": "Ganon's Tower (3F)",
+      "subArea": "Going Up - Bottom of Tower",
       "locationName": "Big Key Door",
       "doorPosition": "north",
       "doorLocation": 33,
@@ -790,7 +790,7 @@
     },
     {
       "id": 10,
-      "subArea": "Ganon's Tower (3F)",
+      "subArea": "Going Up - Bottom of Tower",
       "locationName": "Mid Climb Fairies Bombable Wall",
       "doorPosition": "south",
       "doorLocation": 37,
@@ -799,7 +799,7 @@
     },
     {
       "id": 11,
-      "subArea": "Ganon's Tower (Top)",
+      "subArea": "Top of Tower",
       "locationName": "Mini Helmasaur Room",
       "shortName": "Top Helmasaur Room",
       "doorPosition": "west",
@@ -809,7 +809,7 @@
     },
     {
       "id": 12,
-      "subArea": "Ganon's Tower (Top)",
+      "subArea": "Top of Tower",
       "locationName": "Pre-Moldorm Bombable Wall",
       "doorPosition": "south",
       "doorLocation": 52,
@@ -818,7 +818,7 @@
     },
     {
       "id": 13,
-      "subArea": "Ganon's Tower (Top)",
+      "subArea": "Top of Tower",
       "locationName": "Pre-Moldorm Locked Door",
       "shortName": "Upper Pre-Moldorm",
       "doorPosition": "south",
@@ -831,7 +831,7 @@
     },
     {
       "id": 14,
-      "subArea": "Ganon's Tower (Top)",
+      "subArea": "Top of Tower",
       "locationName": "Agahnim's Door",
       "doorPosition": "north",
       "doorLocation": 58,

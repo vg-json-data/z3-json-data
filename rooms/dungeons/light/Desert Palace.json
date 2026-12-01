@@ -21,61 +21,61 @@
     {
       "id": 1,
       "name": "Main Entrance",
-      "subArea": "Desert Palace B1",
+      "subArea": "First Section",
       "nodeType": "door"
     },
     {
       "id": 2,
       "name": "West Exit",
-      "subArea": "Desert Palace B1",
+      "subArea": "First Section",
       "nodeType": "door"
     },
     {
       "id": 3,
       "name": "East Exit",
-      "subArea": "Desert Palace B1",
+      "subArea": "First Section",
       "nodeType": "door"
     },
     {
       "id": 4,
       "name": "East Wing",
-      "subArea": "Desert Palace B1",
+      "subArea": "First Section",
       "nodeType": "junction"
     },
     {
       "id": 5,
       "name": "Dungeon's Second Half Entrance",
-      "subArea": "Desert Palace 1F",
+      "subArea": "Second Section - First Floor",
       "nodeType": "door"
     },
     {
       "id": 6,
       "name": "Top Floor Entrance",
-      "subArea": "Desert Palace 2F",
+      "subArea": "Final Section",
       "nodeType": "junction"
     },
     {
       "id": 7,
       "name": "Bottom of Long Room",
-      "subArea": "Desert Palace 2F",
+      "subArea": "Final Section",
       "nodeType": "junction"
     },
     {
       "id": 8,
       "name": "Top of Long Room",
-      "subArea": "Desert Palace 2F",
+      "subArea": "Final Section",
       "nodeType": "junction"
     },
     {
       "id": 9,
       "name": "Pre-Boss Room",
-      "subArea": "Desert Palace 2F",
+      "subArea": "Final Section",
       "nodeType": "junction"
     },
     {
       "id": 10,
       "name": "Lanmolas Boss",
-      "subArea": "Desert Palace 2F",
+      "subArea": "Final Section",
       "nodeType": "boss",
       "killExitNode": 5
     }
@@ -83,7 +83,7 @@
   "items": [
     {
       "id": 1,
-      "subArea": "Desert Palace B1",
+      "subArea": "First Section",
       "locationName": "Map Chest",
       "itemLocation": 1,
       "supertile": "0x74",
@@ -92,7 +92,7 @@
     },
     {
       "id": 2,
-      "subArea": "Desert Palace B1",
+      "subArea": "First Section",
       "locationName": "Bonk Torch",
       "itemLocation": 1,
       "supertile": "0x73",
@@ -101,7 +101,7 @@
     },
     {
       "id": 3,
-      "subArea": "Desert Palace B1",
+      "subArea": "First Section",
       "locationName": "Compass Chest",
       "itemLocation": 4,
       "supertile": "0x85",
@@ -110,7 +110,7 @@
     },
     {
       "id": 4,
-      "subArea": "Desert Palace B1",
+      "subArea": "First Section",
       "locationName": "Chest with Big Key",
       "itemLocation": 4,
       "supertile": "0x75",
@@ -119,7 +119,7 @@
     },
     {
       "id": 5,
-      "subArea": "Desert Palace B1",
+      "subArea": "First Section",
       "locationName": "Big Chest",
       "itemLocation": 1,
       "supertile": "0x73",
@@ -128,7 +128,7 @@
     },
     {
       "id": 6,
-      "subArea": "Desert Palace 1F",
+      "subArea": "Second Section - First Floor",
       "locationName": "First Tile Room Pot",
       "itemLocation": 5,
       "supertile": "0x63",
@@ -136,7 +136,7 @@
     },
     {
       "id": 7,
-      "subArea": "Desert Palace 2F",
+      "subArea": "Final Section",
       "locationName": "Long Room Pot",
       "itemLocation": 8,
       "supertile": "0x53",
@@ -144,7 +144,7 @@
     },
     {
       "id": 8,
-      "subArea": "Desert Palace 2F",
+      "subArea": "Final Section",
       "locationName": "Second Tile Room Pot",
       "itemLocation": 8,
       "supertile": "0x43",
@@ -152,7 +152,7 @@
     },
     {
       "id": 9,
-      "subArea": "Desert Palace 2F",
+      "subArea": "Final Section",
       "locationName": "Lanmolas - Boss Drop",
       "itemLocation": 10,
       "supertile": "0x33",
@@ -161,7 +161,7 @@
     },
     {
       "id": 10,
-      "subArea": "Desert Palace 2F",
+      "subArea": "Final Section",
       "locationName": "Dungeon Prize",
       "itemLocation": 10,
       "supertile": "0x33",
@@ -171,7 +171,7 @@
   "lockedDoors": [
     {
       "id": 1,
-      "subArea": "Desert Palace B1",
+      "subArea": "First Section",
       "locationName": "East Wing",
       "shortName": "Basement East Wing",
       "doorPosition": "east",
@@ -181,7 +181,7 @@
     },
     {
       "id": 2,
-      "subArea": "Desert Palace 1F",
+      "subArea": "Second Section - First Floor",
       "locationName": "First Tile Room",
       "shortName": "First Tile Room",
       "doorPosition": "north",
@@ -191,7 +191,7 @@
     },
     {
       "id": 3,
-      "subArea": "Desert Palace 2F",
+      "subArea": "Final Section",
       "locationName": "Beamos Hallway",
       "shortName": "Beamos Hallway",
       "doorPosition": "north",
@@ -204,7 +204,7 @@
     },
     {
       "id": 4,
-      "subArea": "Desert Palace 2F",
+      "subArea": "Final Section",
       "locationName": "Second Tile Room",
       "shortName": "Second Tile Room",
       "doorPosition": "north",
@@ -214,7 +214,7 @@
     },
     {
       "id": 5,
-      "subArea": "Desert Palace 2F",
+      "subArea": "Final Section",
       "locationName": "Boss Door",
       "doorPosition": "north",
       "doorLocation": 9,

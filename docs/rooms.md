@@ -153,7 +153,7 @@ This is a simplified description of the vanilla spawn points. Story stage, curre
 {
   "id": 1,
   "name": "Main Entrance",
-  "subArea": "Tower of Hera (Lower)",
+  "subArea": "Lower Section",
   "nodeType": "door"
 }
 ```

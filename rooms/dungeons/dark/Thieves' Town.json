@@ -28,67 +28,67 @@
     {
       "id": 1,
       "name": "Main Entrance",
-      "subArea": "Thieves' Town B1",
+      "subArea": "Entrance",
       "nodeType": "door"
     },
     {
       "id": 2,
       "name": "Boss Hallway",
-      "subArea": "Thieves' Town B1",
+      "subArea": "Main Floor - After Big Key",
       "nodeType": "junction"
     },
     {
       "id": 3,
       "name": "Small Spike Conveyor Room",
-      "subArea": "Thieves' Town B1",
+      "subArea": "Main Floor - After Big Key",
       "nodeType": "junction"
     },
     {
       "id": 4,
       "name": "Blue Orange Switch Room",
-      "subArea": "Thieves' Town B1",
+      "subArea": "Main Floor - After Big Key",
       "nodeType": "junction"
     },
     {
       "id": 5,
       "name": "Attic Staircase",
-      "subArea": "Thieves' Town 1F",
+      "subArea": "Attic",
       "nodeType": "junction"
     },
     {
       "id": 6,
       "name": "Attic Bombable Floor Room",
-      "subArea": "Thieves' Town 1F",
+      "subArea": "Attic",
       "nodeType": "junction"
     },
     {
       "id": 7,
       "name": "Basement Staircase",
-      "subArea": "Thieves' Town B2",
+      "subArea": "Main Floor - After Big Key",
       "nodeType": "junction"
     },
     {
       "id": 8,
       "name": "Basement South Room",
-      "subArea": "Thieves' Town B2",
+      "subArea": "Basement",
       "nodeType": "junction"
     },
     {
       "id": 9,
       "name": "Blind's Cell",
-      "subArea": "Thieves' Town B2",
+      "subArea": "Basement",
       "nodeType": "junction"
     },
     {
       "id": 10,
       "name": "Big Chest",
-      "subArea": "Thieves' Town B2",
+      "subArea": "Basement",
       "nodeType": "junction"
     },
     {
       "id": 11,
       "name": "Blind Boss",
-      "subArea": "Thieves' Town B1",
+      "subArea": "Boss",
       "nodeType": "boss",
       "killExitNode": 1
     }
@@ -96,7 +96,7 @@
   "items": [
     {
       "id": 1,
-      "subArea": "Thieves' Town B1",
+      "subArea": "Entrance",
       "locationName": "Entrance First Chest",
       "itemLocation": 1,
       "supertile": "0xDB",
@@ -105,7 +105,7 @@
     },
     {
       "id": 2,
-      "subArea": "Thieves' Town B1",
+      "subArea": "Entrance",
       "locationName": "Entrance Ambush Chest",
       "itemLocation": 1,
       "supertile": "0xCB",
@@ -114,7 +114,7 @@
     },
     {
       "id": 3,
-      "subArea": "Thieves' Town B1",
+      "subArea": "Entrance",
       "locationName": "Entrance Compass Chest",
       "itemLocation": 1,
       "supertile": "0xDC",
@@ -123,7 +123,7 @@
     },
     {
       "id": 4,
-      "subArea": "Thieves' Town B1",
+      "subArea": "Entrance",
       "locationName": "Chest with Big Key",
       "itemLocation": 1,
       "supertile": "0xDB",
@@ -132,7 +132,7 @@
     },
     {
       "id": 5,
-      "subArea": "Thieves' Town B1",
+      "subArea": "Main Floor - After Big Key",
       "locationName": "Boss Hallway Pot Key",
       "itemLocation": 2,
       "supertile": "0xBC",
@@ -140,7 +140,7 @@
     },
     {
       "id": 6,
-      "subArea": "Thieves' Town B1",
+      "subArea": "Main Floor - After Big Key",
       "locationName": "Blue Orange Switch Room Pot Key",
       "itemLocation": 4,
       "supertile": "0xAB",
@@ -148,7 +148,7 @@
     },
     {
       "id": 7,
-      "subArea": "Thieves' Town 1F",
+      "subArea": "Attic",
       "locationName": "Attic Bombable Floor Chest",
       "itemLocation": 6,
       "supertile": "0x65",
@@ -157,7 +157,7 @@
     },
     {
       "id": 8,
-      "subArea": "Thieves' Town B2",
+      "subArea": "Basement",
       "locationName": "Blind's Cell Chest",
       "itemLocation": 9,
       "supertile": "0x45",
@@ -166,7 +166,7 @@
     },
     {
       "id": 9,
-      "subArea": "Thieves' Town B2",
+      "subArea": "Basement",
       "locationName": "Big Chest",
       "itemLocation": 10,
       "supertile": "0x44",
@@ -175,7 +175,7 @@
     },
     {
       "id": 10,
-      "subArea": "Thieves' Town B1",
+      "subArea": "Boss",
       "locationName": "Blind - Boss Drop",
       "itemLocation": 11,
       "supertile": "0xAC",
@@ -184,7 +184,7 @@
     },
     {
       "id": 11,
-      "subArea": "Thieves' Town B1",
+      "subArea": "Boss",
       "locationName": "Dungeon Prize",
       "itemLocation": 11,
       "supertile": "0xAC",
@@ -194,7 +194,7 @@
   "lockedDoors": [
     {
       "id": 1,
-      "subArea": "Thieves' Town B1",
+      "subArea": "Entrance",
       "locationName": "Entrance Dash Bomb Wall",
       "doorPosition": "east",
       "doorLocation": 1,
@@ -206,7 +206,7 @@
     },
     {
       "id": 2,
-      "subArea": "Thieves' Town B1",
+      "subArea": "Entrance",
       "locationName": "Entrance View Port Bomb Wall",
       "doorPosition": "north",
       "doorLocation": 1,
@@ -218,7 +218,7 @@
     },
     {
       "id": 3,
-      "subArea": "Thieves' Town B1",
+      "subArea": "Entrance",
       "locationName": "Entrance Big Key Door",
       "doorPosition": "north",
       "doorLocation": 1,
@@ -233,7 +233,7 @@
     },
     {
       "id": 4,
-      "subArea": "Thieves' Town 1F",
+      "subArea": "Main Floor - After Big Key",
       "locationName": "Door to Attic",
       "shortName": "Attic Staircase",
       "doorPosition": "north",
@@ -243,7 +243,7 @@
     },
     {
       "id": 5,
-      "subArea": "Thieves' Town B2",
+      "subArea": "Basement",
       "locationName": "Blind's Cell",
       "doorPosition": "middle",
       "doorLocation": 8,
@@ -252,7 +252,7 @@
     },
     {
       "id": 6,
-      "subArea": "Thieves' Town B2",
+      "subArea": "Basement",
       "locationName": "Big Chest Room Locked Door",
       "shortName": "Big Chest Room Door",
       "doorPosition": "west",
@@ -262,7 +262,7 @@
     },
     {
       "id": 7,
-      "subArea": "Thieves' Town B1",
+      "subArea": "Main Floor - After Big Key",
       "locationName": "Boss Hallway's Left Door",
       "shortName": "Boss Hall West Door",
       "doorPosition": "west",

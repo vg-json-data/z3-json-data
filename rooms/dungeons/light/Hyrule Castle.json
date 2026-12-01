@@ -43,20 +43,20 @@
     {
       "id": 5,
       "name": "Entrance",
-      "subArea": "Hyrule Castle Dungeon",
+      "subArea": "Castle Dungeon",
       "nodeType": "junction"
     },
     {
       "id": 6,
       "name": "Boomerang Chest Room",
-      "subArea": "Hyrule Castle Dungeon",
+      "subArea": "Castle Dungeon",
       "nodeType": "junction"
     },
     {
       "id": 7,
       "name": "Zelda's Prison",
       "rememberedSpawnPoint": "zeldaPrison",
-      "subArea": "Hyrule Castle Dungeon",
+      "subArea": "Castle Dungeon",
       "nodeType": "junction"
     },
     {
@@ -102,7 +102,7 @@
   "items": [
     {
       "id": 1,
-      "subArea": "Hyrule Castle Dungeon",
+      "subArea": "Castle Dungeon",
       "locationName": "Map Chest",
       "itemLocation": 5,
       "supertile": "0x72",
@@ -111,7 +111,7 @@
     },
     {
       "id": 2,
-      "subArea": "Hyrule Castle Dungeon",
+      "subArea": "Castle Dungeon",
       "locationName": "First Guard",
       "itemLocation": 5,
       "supertile": "0x72",
@@ -119,7 +119,7 @@
     },
     {
       "id": 3,
-      "subArea": "Hyrule Castle Dungeon",
+      "subArea": "Castle Dungeon",
       "locationName": "Boomerang Chest",
       "itemLocation": 6,
       "supertile": "0x71",
@@ -132,7 +132,7 @@
     },
     {
       "id": 4,
-      "subArea": "Hyrule Castle Dungeon",
+      "subArea": "Castle Dungeon",
       "locationName": "Boomerang Chest Guard",
       "itemLocation": 6,
       "supertile": "0x71",
@@ -140,7 +140,7 @@
     },
     {
       "id": 5,
-      "subArea": "Hyrule Castle Dungeon",
+      "subArea": "Castle Dungeon",
       "locationName": "Zalda's Prison Guard",
       "itemLocation": 7,
       "supertile": "0x80",
@@ -148,7 +148,7 @@
     },
     {
       "id": 6,
-      "subArea": "Hyrule Castle Dungeon",
+      "subArea": "Castle Dungeon",
       "locationName": "Zelda's Prison Chest",
       "itemLocation": 7,
       "supertile": "0x80",
@@ -213,7 +213,7 @@
   "lockedDoors": [
     {
       "id": 1,
-      "subArea": "Hyrule Castle Dungeon",
+      "subArea": "Castle Dungeon",
       "locationName": "First Room",
       "shortName": "Basement Entrance",
       "doorPosition": "south",
@@ -223,7 +223,7 @@
     },
     {
       "id": 2,
-      "subArea": "Hyrule Castle Dungeon",
+      "subArea": "Castle Dungeon",
       "locationName": "Before Boomerang",
       "shortName": "Basement Midpoint",
       "doorPosition": "north",
@@ -233,7 +233,7 @@
     },
     {
       "id": 3,
-      "subArea": "Hyrule Castle Dungeon",
+      "subArea": "Castle Dungeon",
       "locationName": "Zelda's Prison",
       "doorPosition": "middle",
       "doorLocation": 7,
