@@ -27,103 +27,103 @@
     {
       "id": 1,
       "name": "First Section Main Entrance",
-      "subArea": "Skull Woods First Section",
+      "subArea": "First Section",
       "nodeType": "door"
     },
     {
       "id": 2,
       "name": "First Section North Drop Entrance",
-      "subArea": "Skull Woods First Section",
+      "subArea": "First Section",
       "nodeType": "drop"
     },
     {
       "id": 3,
       "name": "Big Chest",
-      "subArea": "Skull Woods First Section",
+      "subArea": "First Section",
       "nodeType": "junction"
     },
     {
       "id": 4,
       "name": "Southwest Drop Entrance",
-      "subArea": "Skull Woods First Section",
+      "subArea": "First Section",
       "nodeType": "drop"
     },
     {
       "id": 5,
       "name": "Compass Chest Room",
-      "subArea": "Skull Woods First Section",
+      "subArea": "First Section",
       "nodeType": "junction"
     },
     {
       "id": 6,
       "name": "Pot Prison",
-      "subArea": "Skull Woods First Section",
+      "subArea": "First Section",
       "nodeType": "junction"
     },
     {
       "id": 7,
       "name": "Southeast Drop Entrance (Pinball Room)",
-      "subArea": "Skull Woods First Section",
+      "subArea": "First Section",
       "nodeType": "drop"
     },
     {
       "id": 8,
       "name": "Second Section East Entrance",
-      "subArea": "Skull Woods Second Section",
+      "subArea": "Second Section",
       "nodeType": "door"
     },
     {
       "id": 9,
       "name": "Chest with Big Key Room",
-      "subArea": "Skull Woods Second Section",
+      "subArea": "Second Section",
       "nodeType": "junction"
     },
     {
       "id": 10,
       "name": "Second Section Bumper Hallway",
-      "subArea": "Skull Woods Second Section",
+      "subArea": "Second Section",
       "nodeType": "junction"
     },
     {
       "id": 11,
       "name": "Second Section West Entrance",
-      "subArea": "Skull Woods Second Section",
+      "subArea": "Second Section",
       "nodeType": "door"
     },
     {
       "id": 12,
       "name": "Second Section North Drop Entrance",
-      "subArea": "Skull Woods Second Section",
+      "subArea": "Second Section",
       "nodeType": "drop"
     },
     {
       "id": 13,
       "name": "Final Section Entrance",
-      "subArea": "Skull Woods Final Section",
+      "subArea": "Final Section",
       "nodeType": "door"
     },
     {
       "id": 14,
       "name": "Torch Room",
-      "subArea": "Skull Woods Final Section",
+      "subArea": "Final Section",
       "nodeType": "junction"
     },
     {
       "id": 15,
       "name": "Pre-Mothula First Arena",
-      "subArea": "Skull Woods Final Section",
+      "subArea": "Final Section",
       "nodeType": "junction"
     },
     {
       "id": 16,
       "name": "Pre-Mothula Arena",
-      "subArea": "Skull Woods Final Section",
+      "subArea": "Final Section",
       "nodeType": "junction"
     },
     {
       "id": 17,
       "name": "Mothula Boss",
-      "subArea": "Skull Woods Final Section",
+      "subArea": "Final Section",
       "nodeType": "boss",
       "killExitNode": 13
     }
@@ -131,7 +131,7 @@
   "items": [
     {
       "id": 1,
-      "subArea": "Skull Woods First Section",
+      "subArea": "First Section",
       "locationName": "Map Chest",
       "itemLocation": 1,
       "supertile": "0x58",
@@ -140,7 +140,7 @@
     },
     {
       "id": 2,
-      "subArea": "Skull Woods First Section",
+      "subArea": "First Section",
       "locationName": "Big Chest",
       "itemLocation": 3,
       "supertile": "0x58",
@@ -149,7 +149,7 @@
     },
     {
       "id": 3,
-      "subArea": "Skull Woods First Section",
+      "subArea": "First Section",
       "locationName": "Compass Chest",
       "itemLocation": 5,
       "supertile": "0x67",
@@ -158,7 +158,7 @@
     },
     {
       "id": 4,
-      "subArea": "Skull Woods First Section",
+      "subArea": "First Section",
       "locationName": "Pot Prison Chest",
       "itemLocation": 6,
       "supertile": "0x57",
@@ -167,7 +167,7 @@
     },
     {
       "id": 5,
-      "subArea": "Skull Woods First Section",
+      "subArea": "First Section",
       "locationName": "Pinball Room Chest",
       "itemLocation": 7,
       "supertile": "0x68",
@@ -176,7 +176,7 @@
     },
     {
       "id": 6,
-      "subArea": "Skull Woods Second Section",
+      "subArea": "Second Section",
       "locationName": "Chest with Big Key",
       "itemLocation": 9,
       "supertile": "0x57",
@@ -185,7 +185,7 @@
     },
     {
       "id": 7,
-      "subArea": "Skull Woods Second Section",
+      "subArea": "Second Section",
       "locationName": "Pot Key By Useless Door",
       "itemLocation": 11,
       "supertile": "0x56",
@@ -193,7 +193,7 @@
     },
     {
       "id": 8,
-      "subArea": "Skull Woods Final Section",
+      "subArea": "Final Section",
       "locationName": "Final Section Bridge Room Chest",
       "itemLocation": 13,
       "supertile": "0x59",
@@ -202,7 +202,7 @@
     },
     {
       "id": 9,
-      "subArea": "Skull Woods Final Section",
+      "subArea": "Final Section",
       "locationName": "Pre-Mothula Arena Gibdo Key",
       "itemLocation": 16,
       "supertile": "0x39",
@@ -210,7 +210,7 @@
     },
     {
       "id": 10,
-      "subArea": "Skull Woods Final Section",
+      "subArea": "Final Section",
       "locationName": "Mothula - Boss Drop",
       "itemLocation": 17,
       "supertile": "0x29",
@@ -219,7 +219,7 @@
     },
     {
       "id": 11,
-      "subArea": "Skull Woods Final Section",
+      "subArea": "Final Section",
       "locationName": "Dungeon Prize",
       "itemLocation": 17,
       "supertile": "0x29",
@@ -229,7 +229,7 @@
   "lockedDoors": [
     {
       "id": 1,
-      "subArea": "Skull Woods First Section",
+      "subArea": "First Section",
       "locationName": "Big Chest Bombable Wall",
       "doorPosition": "west",
       "doorLocation": 2,
@@ -238,7 +238,7 @@
     },
     {
       "id": 2,
-      "subArea": "Skull Woods First Section",
+      "subArea": "First Section",
       "locationName": "Pot Prison East Door",
       "shortName": "Pot Prison Exit",
       "doorPosition": "east",
@@ -251,7 +251,7 @@
     },
     {
       "id": 3,
-      "subArea": "Skull Woods First Section",
+      "subArea": "First Section",
       "locationName": "Pinball Room North Door",
       "shortName": "Pinball Room Exit",
       "doorPosition": "north",
@@ -264,7 +264,7 @@
     },
     {
       "id": 4,
-      "subArea": "Skull Woods Second Section",
+      "subArea": "Second Section",
       "locationName": "Chest with Big Key Room - Bombable Wall",
       "doorPosition": "east",
       "doorLocation": 9,
@@ -273,7 +273,7 @@
     },
     {
       "id": 5,
-      "subArea": "Skull Woods Second Section",
+      "subArea": "Second Section",
       "locationName": "Door to Nowhere",
       "shortName": "Door to Nowhere",
       "doorPosition": "north",
@@ -283,7 +283,7 @@
     },
     {
       "id": 6,
-      "subArea": "Skull Woods Final Section",
+      "subArea": "Final Section",
       "locationName": "Bridge Room North Door",
       "shortName": "Fire Snake Bridge",
       "doorPosition": "north",
@@ -296,7 +296,7 @@
     },
     {
       "id": 7,
-      "subArea": "Skull Woods Final Section",
+      "subArea": "Final Section",
       "locationName": "Pre-Mothula Arena",
       "shortName": "Gibdo Arena Exit",
       "doorPosition": "east",
