@@ -293,6 +293,14 @@
           "devNote": [
             "This tech is checked implicitly when collecting an item in the Dark World without the Moon Pearl."
           ]
+        },
+        {
+          "id": 15,
+          "name": "canUseWhirlpools",
+          "techRequires": [],
+          "otherRequires": [],
+          "note": ["Use whirlpools to travel. There are three pairs in the Light World and one pair in the Dark World."],
+          "devNote": ["Whirlpool travel is a separate tech because it can be easy to overlook."]
         }
       ]
     }
