@@ -157,3 +157,5 @@ A whirlpool connection has:
 - `overworld2`: A reference to the other overworld whirlpool.
 
 Whirlpools are two-way. The `overworld` and `overworld2` labels distinguish the two stored endpoints but do not give the connection a direction.
+
+The randomizer implicitly requires `canUseWhirlpools` to travel through a whirlpool in either direction.
