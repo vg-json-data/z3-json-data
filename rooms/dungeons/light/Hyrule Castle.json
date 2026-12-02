@@ -89,7 +89,7 @@
       "name": "Sanctuary Exit",
       "spawnPoint": "sanctuary",
       "rememberedSpawnPoint": "sanctuary",
-      "subArea": "Sewers (Light)",
+      "subArea": "Sanctuary",
       "nodeType": "door"
     },
     {
