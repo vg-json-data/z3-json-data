@@ -1000,7 +1000,8 @@
       "link": [13, 15],
       "name": "Hookshot Raise Blue Pegs",
       "requires": [
-        "Hookshot"
+        "Hookshot",
+        {"unlockDoor": 4}
       ],
       "resetsObstacles": ["Blue Pegs Down"]
     },
