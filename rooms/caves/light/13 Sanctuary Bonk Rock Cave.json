@@ -17,6 +17,7 @@
     {
       "id": 1,
       "locationName": "Chest",
+      "pickupType": "chest",
       "itemLocation": 1,
       "supertile": "0x124",
       "item": "PieceOfHeart",

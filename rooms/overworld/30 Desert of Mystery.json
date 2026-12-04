@@ -278,6 +278,7 @@
     {
       "id": 1,
       "locationName": "West Ledge Item",
+      "pickupType": "freestanding",
       "itemLocation": 3,
       "world": "light",
       "item": "PieceOfHeart",
@@ -286,6 +287,7 @@
     {
       "id": 2,
       "locationName": "Bombos Tablet",
+      "pickupType": "tablet",
       "itemLocation": 8,
       "world": "light",
       "item": "Bombos",

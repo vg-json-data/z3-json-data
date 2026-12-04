@@ -23,6 +23,7 @@
     {
       "id": 1,
       "locationName": "Pedestal Item",
+      "pickupType": "pedestal",
       "itemLocation": 2,
       "item": "L2Sword",
       "itemAddress": "0x289B0"

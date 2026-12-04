@@ -23,6 +23,7 @@
     {
       "id": 1,
       "locationName": "Camper's Item",
+      "pickupType": "npcReward",
       "itemLocation": 2,
       "item": "Bottle",
       "itemAddress": "0x33E7D"

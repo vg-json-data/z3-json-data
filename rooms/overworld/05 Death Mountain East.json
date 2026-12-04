@@ -313,6 +313,7 @@
     {
       "id": 1,
       "locationName": "Floating Island Item",
+      "pickupType": "freestanding",
       "itemLocation": 4,
       "world": "light",
       "item": "PieceOfHeart",

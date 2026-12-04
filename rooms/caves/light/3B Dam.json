@@ -27,6 +27,7 @@
     {
       "id": 1,
       "locationName": "Floodgate Chest",
+      "pickupType": "chest",
       "itemLocation": 1,
       "supertile": "0x10B",
       "item": "ThreeBombs",

@@ -27,6 +27,7 @@
     {
       "id": 1,
       "locationName": "Left Chest",
+      "pickupType": "chest",
       "itemLocation": 2,
       "supertile": "0x123",
       "item": "ThreeBombs",
@@ -35,6 +36,7 @@
     {
       "id": 2,
       "locationName": "Mid Left Chest",
+      "pickupType": "chest",
       "itemLocation": 2,
       "supertile": "0x123",
       "item": "TwentyRupees",
@@ -43,6 +45,7 @@
     {
       "id": 3,
       "locationName": "Mid Right Chest",
+      "pickupType": "chest",
       "itemLocation": 2,
       "supertile": "0x123",
       "item": "TwentyRupees",
@@ -51,6 +54,7 @@
     {
       "id": 4,
       "locationName": "Right Chest",
+      "pickupType": "chest",
       "itemLocation": 2,
       "supertile": "0x123",
       "item": "TenArrows",
@@ -59,6 +63,7 @@
     {
       "id": 5,
       "locationName": "Generous Guy",
+      "pickupType": "npcReward",
       "itemLocation": 2,
       "supertile": "0x123",
       "item": "ThreeHundredRupees",

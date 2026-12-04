@@ -17,6 +17,7 @@
     {
       "id": 1,
       "locationName": "Blocked Item",
+      "pickupType": "freestanding",
       "itemLocation": 1,
       "supertile": "0x126",
       "item": "PieceOfHeart",

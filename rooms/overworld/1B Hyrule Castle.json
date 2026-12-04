@@ -368,6 +368,7 @@
     {
       "id": 1,
       "locationName": "Pyramid Ledge Item",
+      "pickupType": "freestanding",
       "itemLocation": 11,
       "world": "dark",
       "item": "PieceOfHeart",

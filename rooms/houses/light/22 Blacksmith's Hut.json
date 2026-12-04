@@ -17,6 +17,7 @@
     {
       "id": 1,
       "locationName": "Smithed Item",
+      "pickupType": "npcReward",
       "itemLocation": 1,
       "supertile": "0x121",
       "item": "L3Sword",

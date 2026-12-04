@@ -17,6 +17,7 @@
     {
       "id": 1,
       "locationName": "Bookcase Item",
+      "pickupType": "dashDrop",
       "itemLocation": 1,
       "supertile": "0x107",
       "item": "BookOfMudora",

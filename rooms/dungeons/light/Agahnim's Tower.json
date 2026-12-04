@@ -95,6 +95,7 @@
       "id": 1,
       "subArea": "Lower Section",
       "locationName": "Room 03 Chest",
+      "pickupType": "chest",
       "itemLocation": 2,
       "supertile": "0xE0",
       "item": "SmallKey",
@@ -104,6 +105,7 @@
       "id": 2,
       "subArea": "Lower Section",
       "locationName": "Dark Maze Chest",
+      "pickupType": "chest",
       "itemLocation": 3,
       "supertile": "0xD0",
       "item": "SmallKey",
@@ -113,6 +115,7 @@
       "id": 3,
       "subArea": "Lower Section",
       "locationName": "Dark Guard Key",
+      "pickupType": "enemyDrop",
       "itemLocation": 6,
       "supertile": "0xC0",
       "item": "SmallKey"
@@ -121,6 +124,7 @@
       "id": 4,
       "subArea": "Upper Section",
       "locationName": "Guarded Pot Room Key",
+      "pickupType": "pot",
       "itemLocation": 8,
       "supertile": "0xB0",
       "item": "SmallKey"

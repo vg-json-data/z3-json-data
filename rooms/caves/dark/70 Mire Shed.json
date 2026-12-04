@@ -22,6 +22,7 @@
     {
       "id": 1,
       "locationName": "Left Chest",
+      "pickupType": "chest",
       "itemLocation": 1,
       "supertile": "0x10D",
       "item": "PieceOfHeart",
@@ -30,6 +31,7 @@
     {
       "id": 2,
       "locationName": "Right Chest",
+      "pickupType": "chest",
       "itemLocation": 1,
       "supertile": "0x10D",
       "item": "TwentyRupees",

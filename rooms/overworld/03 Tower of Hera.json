@@ -274,6 +274,7 @@
     {
       "id": 1,
       "locationName": "Rescue Old Man",
+      "pickupType": "npcReward",
       "itemLocation": 2,
       "world": "light",
       "item": "MagicMirror",
@@ -282,6 +283,7 @@
     {
       "id": 2,
       "locationName": "Spectacle Rock Item",
+      "pickupType": "freestanding",
       "itemLocation": 8,
       "world": "light",
       "item": "PieceOfHeart",
@@ -290,6 +292,7 @@
     {
       "id": 3,
       "locationName": "Ether Tablet",
+      "pickupType": "tablet",
       "itemLocation": 9,
       "world": "light",
       "item": "Ether",

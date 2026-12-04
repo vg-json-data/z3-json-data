@@ -17,6 +17,7 @@
     {
       "id": 1,
       "locationName": "Pot Blocked Item",
+      "pickupType": "freestanding",
       "itemLocation": 1,
       "supertile": "0x11B",
       "item": "PieceOfHeart",

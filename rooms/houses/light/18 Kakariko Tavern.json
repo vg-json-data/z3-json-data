@@ -22,6 +22,7 @@
     {
       "id": 1,
       "locationName": "Back Room Chest",
+      "pickupType": "chest",
       "itemLocation": 2,
       "supertile": "0x103",
       "item": "Bottle",

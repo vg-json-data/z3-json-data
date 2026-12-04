@@ -284,6 +284,7 @@
     {
       "id": 1,
       "locationName": "Lake Hylia Island Item",
+      "pickupType": "freestanding",
       "itemLocation": 3,
       "world": "light",
       "item": "PieceOfHeart",

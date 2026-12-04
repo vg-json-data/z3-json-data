@@ -22,6 +22,7 @@
     {
       "id": 1,
       "locationName": "Sahasrahla's Reward",
+      "pickupType": "npcReward",
       "itemLocation": 1,
       "supertile": "0x105",
       "item": "PegasusBoots",
@@ -30,6 +31,7 @@
     {
       "id": 2,
       "locationName": "Left Secret Chest",
+      "pickupType": "chest",
       "itemLocation": 2,
       "supertile": "0x105",
       "item": "FiftyRupees",
@@ -38,6 +40,7 @@
     {
       "id": 3,
       "locationName": "Middle Secret Chest",
+      "pickupType": "chest",
       "itemLocation": 2,
       "supertile": "0x105",
       "item": "ThreeBombs",
@@ -46,6 +49,7 @@
     {
       "id": 4,
       "locationName": "Right Secret Chest",
+      "pickupType": "chest",
       "itemLocation": 2,
       "supertile": "0x105",
       "item": "FiftyRupees",

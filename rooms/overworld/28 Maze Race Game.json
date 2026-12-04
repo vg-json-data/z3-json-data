@@ -100,6 +100,7 @@
     {
       "id": 1,
       "locationName": "Maze Race Reward",
+      "pickupType": "freestanding",
       "itemLocation": 3,
       "world": "light",
       "item": "PieceOfHeart",
@@ -108,6 +109,7 @@
     {
       "id": 2,
       "locationName": "Digging Game Reward",
+      "pickupType": "digSpot",
       "itemLocation": 3,
       "world": "dark",
       "item": "PieceOfHeart",

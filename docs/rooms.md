@@ -306,6 +306,7 @@ The optional `items` array defines item locations within a room. Each item has:
 
 - `id`: An item-location ID unique within the room and referenced by a strat's `collectsItems`.
 - `locationName`: A descriptive name for the location.
+- `pickupType`: How the location directly provides its item or event. A pot blocking the path to a freestanding item does not make it a pot pickup.
 - `itemLocation`: The node most naturally associated with collecting the item.
 - `supertile`: The hexadecimal underworld room number where Link receives the item. Dungeon, cave, and house pickups include this field. Overworld and special-area pickups omit it. Several pickups can share a supertile.
 - `item`: The vanilla item or item receipt at the location.
@@ -319,6 +320,7 @@ The optional `items` array defines item locations within a room. Each item has:
 {
   "id": 1,
   "locationName": "Five Chest Room - Far Left",
+  "pickupType": "chest",
   "itemLocation": 4,
   "supertile": "0xEF",
   "item": "TwentyRupees",
@@ -329,6 +331,20 @@ The optional `items` array defines item locations within a room. Each item has:
 `itemLocation` is the node where the item is most likely or natural to collect. It is not a routing constraint; a strat associated with another nearby link may collect the item.
 
 Items are never collected automatically by reaching their `itemLocation`. A strat must explicitly include the item's ID in `collectsItems`. See [Strats: Collecting Items](strats.md#collecting-items).
+
+| Pickup type | How Link collects it |
+|---|---|
+| `chest`, `bigChest` | Open an ordinary chest or a dungeon’s Big Chest, respectively. |
+| `pot`, `block` | Lift the pot or block covering the item. |
+| `dashDrop` | Dash into an object to knock the item down, as with the Library book and the two torch keys. |
+| `freestanding` | Pick up an exposed item, including one revealed by completing a prerequisite. |
+| `digSpot` | Dig up the item. |
+| `enemyDrop`, `bossDrop` | Defeat the enemy or boss carrying the item. |
+| `dungeonPrize` | Collect the dungeon’s pendant or crystal after the boss fight. |
+| `npcReward`, `purchase` | Receive an item from a character as a reward or buy it directly, respectively. |
+| `fairyExchange` | Throw an item into a fairy pond for an exchange. |
+| `pedestal`, `tablet` | Pull the item from the pedestal or activate a tablet, respectively. |
+| `event` | Trigger a state change, such as flute activation. |
 
 Locations such as pot keys, enemy drops, scripted events, and dungeon prizes omit `itemAddress` because they have no independent item receipt-ID byte. Dungeon-prize locations identify their dungeon through the room's `dungeonId`, and their `item` refers to the vanilla [dungeon-prize definition](items.md#dungeon-prizes).
 

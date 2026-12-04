@@ -17,6 +17,7 @@
     {
       "id": 1,
       "locationName": "Hammer Peg Cave Item",
+      "pickupType": "freestanding",
       "itemLocation": 1,
       "supertile": "0x127",
       "item": "PieceOfHeart",
