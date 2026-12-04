@@ -124,7 +124,7 @@
       "id": 4,
       "subArea": "Upper Section",
       "locationName": "Guarded Pot Room Key",
-      "pickupType": "pot",
+      "pickupType": "enemyDrop",
       "itemLocation": 8,
       "supertile": "0xB0",
       "item": "SmallKey"
