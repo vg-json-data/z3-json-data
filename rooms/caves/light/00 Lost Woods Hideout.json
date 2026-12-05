@@ -22,6 +22,7 @@
     {
       "id": 1,
       "locationName": "Ledge Item",
+      "pickupType": "freestanding",
       "itemLocation": 1,
       "supertile": "0xE1",
       "item": "PieceOfHeart",

@@ -315,6 +315,7 @@
     {
       "id": 1,
       "locationName": "Mushroom Location",
+      "pickupType": "freestanding",
       "itemLocation": 1,
       "world": "light",
       "item": "Mushroom",

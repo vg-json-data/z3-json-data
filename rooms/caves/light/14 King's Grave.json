@@ -17,6 +17,7 @@
     {
       "id": 1,
       "locationName": "King's Tomb",
+      "pickupType": "chest",
       "itemLocation": 1,
       "supertile": "0x113",
       "item": "Cape",

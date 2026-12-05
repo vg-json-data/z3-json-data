@@ -79,6 +79,7 @@
     {
       "id": 1,
       "locationName": "Grove Dig Spot",
+      "pickupType": "digSpot",
       "itemLocation": 1,
       "world": "light",
       "item": "OcarinaInactive",
@@ -87,6 +88,7 @@
     {
       "id": 2,
       "locationName": "Stumpy's Gift",
+      "pickupType": "npcReward",
       "itemLocation": 1,
       "world": "dark",
       "item": "Shovel",

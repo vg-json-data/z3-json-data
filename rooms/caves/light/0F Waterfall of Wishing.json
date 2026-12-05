@@ -17,6 +17,7 @@
     {
       "id": 1,
       "locationName": "First Item",
+      "pickupType": "fairyExchange",
       "itemLocation": 1,
       "supertile": "0x114",
       "item": "RedBoomerang",
@@ -25,6 +26,7 @@
     {
       "id": 2,
       "locationName": "Second Item",
+      "pickupType": "fairyExchange",
       "itemLocation": 1,
       "supertile": "0x114",
       "item": "RedShield",

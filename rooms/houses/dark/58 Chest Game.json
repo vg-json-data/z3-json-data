@@ -22,6 +22,7 @@
     {
       "id": 1,
       "locationName": "Chest Game",
+      "pickupType": "chest",
       "itemLocation": 2,
       "supertile": "0x106",
       "item": "PieceOfHeart",

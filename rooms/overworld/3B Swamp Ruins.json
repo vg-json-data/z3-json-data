@@ -155,6 +155,7 @@
     {
       "id": 1,
       "locationName": "Sunken Item",
+      "pickupType": "freestanding",
       "itemLocation": 1,
       "world": "light",
       "item": "PieceOfHeart",

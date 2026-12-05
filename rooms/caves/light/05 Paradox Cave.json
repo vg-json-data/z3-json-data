@@ -52,6 +52,7 @@
     {
       "id": 1,
       "locationName": "Five Chest Room - Far Left",
+      "pickupType": "chest",
       "itemLocation": 4,
       "supertile": "0xEF",
       "item": "TwentyRupees",
@@ -60,6 +61,7 @@
     {
       "id": 2,
       "locationName": "Five Chest Room - Mid Left",
+      "pickupType": "chest",
       "itemLocation": 4,
       "supertile": "0xEF",
       "item": "TwentyRupees",
@@ -68,6 +70,7 @@
     {
       "id": 3,
       "locationName": "Five Chest Room - Middle",
+      "pickupType": "chest",
       "itemLocation": 4,
       "supertile": "0xEF",
       "item": "TwentyRupees",
@@ -76,6 +79,7 @@
     {
       "id": 4,
       "locationName": "Five Chest Room - Mid Right",
+      "pickupType": "chest",
       "itemLocation": 4,
       "supertile": "0xEF",
       "item": "TwentyRupees",
@@ -84,6 +88,7 @@
     {
       "id": 5,
       "locationName": "Five Chest Room - Far Right",
+      "pickupType": "chest",
       "itemLocation": 4,
       "supertile": "0xEF",
       "item": "TwentyRupees",
@@ -92,6 +97,7 @@
     {
       "id": 6,
       "locationName": "Two Chest Room - Left",
+      "pickupType": "chest",
       "itemLocation": 3,
       "supertile": "0xFF",
       "item": "ThreeBombs",
@@ -100,6 +106,7 @@
     {
       "id": 7,
       "locationName": "Two Chest Room - Right",
+      "pickupType": "chest",
       "itemLocation": 3,
       "supertile": "0xFF",
       "item": "TenArrows",

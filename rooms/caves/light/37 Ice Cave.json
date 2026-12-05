@@ -27,6 +27,7 @@
     {
       "id": 1,
       "locationName": "Ice Chest",
+      "pickupType": "chest",
       "itemLocation": 1,
       "supertile": "0x120",
       "item": "IceRod",

@@ -36,6 +36,7 @@
     {
       "id": 1,
       "locationName": "Bottom Right Chest",
+      "pickupType": "chest",
       "itemLocation": 1,
       "supertile": "0x3C",
       "item": "FiftyRupees",
@@ -44,6 +45,7 @@
     {
       "id": 2,
       "locationName": "Top Right Chest",
+      "pickupType": "chest",
       "itemLocation": 1,
       "supertile": "0x3C",
       "item": "FiftyRupees",
@@ -52,6 +54,7 @@
     {
       "id": 3,
       "locationName": "Top Left Chest",
+      "pickupType": "chest",
       "itemLocation": 1,
       "supertile": "0x3C",
       "item": "FiftyRupees",
@@ -60,6 +63,7 @@
     {
       "id": 4,
       "locationName": "Bottom Left Chest",
+      "pickupType": "chest",
       "itemLocation": 1,
       "supertile": "0x3C",
       "item": "FiftyRupees",

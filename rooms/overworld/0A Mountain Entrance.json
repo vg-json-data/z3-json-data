@@ -156,6 +156,7 @@
     {
       "id": 1,
       "locationName": "Bumper Cave Ledge",
+      "pickupType": "freestanding",
       "itemLocation": 3,
       "world": "dark",
       "item": "PieceOfHeart",

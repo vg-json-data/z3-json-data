@@ -28,6 +28,7 @@
     {
       "id": 1,
       "locationName": "Secret Chest",
+      "pickupType": "chest",
       "itemLocation": 2,
       "supertile": "0x108",
       "item": "BlueBoomerang",

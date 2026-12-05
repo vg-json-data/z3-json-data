@@ -36,6 +36,7 @@
     {
       "id": 1,
       "locationName": "King Zora's Item",
+      "pickupType": "purchase",
       "itemLocation": 2,
       "item": "Flippers",
       "itemAddress": "0xEE1C3"
@@ -43,6 +44,7 @@
     {
       "id": 2,
       "locationName": "Ledge Item",
+      "pickupType": "freestanding",
       "itemLocation": 3,
       "item": "PieceOfHeart",
       "itemAddress": "0x180149"

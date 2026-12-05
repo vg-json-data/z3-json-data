@@ -27,6 +27,7 @@
     {
       "id": 1,
       "locationName": "Magic Bat Reward",
+      "pickupType": "npcReward",
       "itemLocation": 3,
       "supertile": "0xE3",
       "item": "HalfMagic",

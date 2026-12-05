@@ -306,6 +306,7 @@
     {
       "id": 1,
       "locationName": "Activate Flute",
+      "pickupType": "event",
       "itemLocation": 2,
       "world": "light",
       "item": "OcarinaActive"
@@ -313,6 +314,7 @@
     {
       "id": 2,
       "locationName": "Bottle Merchant",
+      "pickupType": "purchase",
       "itemLocation": 1,
       "world": "light",
       "item": "Bottle",

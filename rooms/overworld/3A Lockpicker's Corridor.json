@@ -163,6 +163,7 @@
     {
       "id": 1,
       "locationName": "Purple Chest Item",
+      "pickupType": "npcReward",
       "itemLocation": 4,
       "world": "light",
       "item": "Bottle",

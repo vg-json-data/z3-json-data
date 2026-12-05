@@ -27,6 +27,7 @@
     {
       "id": 1,
       "locationName": "Bottom Left Chest",
+      "pickupType": "chest",
       "itemLocation": 1,
       "supertile": "0x2F",
       "item": "ThreeBombs",
@@ -35,6 +36,7 @@
     {
       "id": 2,
       "locationName": "Top Left Chest",
+      "pickupType": "chest",
       "itemLocation": 1,
       "supertile": "0x2F",
       "item": "TwentyRupees",
@@ -43,6 +45,7 @@
     {
       "id": 3,
       "locationName": "Top Middle Chest",
+      "pickupType": "chest",
       "itemLocation": 1,
       "supertile": "0x2F",
       "item": "TwentyRupees",
@@ -51,6 +54,7 @@
     {
       "id": 4,
       "locationName": "Top Right Chest",
+      "pickupType": "chest",
       "itemLocation": 1,
       "supertile": "0x2F",
       "item": "TwentyRupees",
@@ -59,6 +63,7 @@
     {
       "id": 5,
       "locationName": "Secret Chest",
+      "pickupType": "chest",
       "itemLocation": 2,
       "supertile": "0x2F",
       "item": "PieceOfHeart",

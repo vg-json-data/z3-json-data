@@ -263,7 +263,7 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["id", "locationName", "itemLocation", "item"],
+        "required": ["id", "locationName", "pickupType", "itemLocation", "item"],
         "additionalProperties": false,
         "properties": {
           "id": {
@@ -275,6 +275,11 @@
           },
           "locationName": {
             "type": "string"
+          },
+          "pickupType": {
+            "description": "How this location directly provides its item or event.",
+            "type": "string",
+            "enum": ["chest", "bigChest", "pot", "block", "dashDrop", "freestanding", "digSpot", "enemyDrop", "bossDrop", "dungeonPrize", "npcReward", "purchase", "fairyExchange", "pedestal", "tablet", "event"]
           },
           "itemLocation": {
             "type": "integer",

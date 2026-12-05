@@ -17,6 +17,7 @@
     {
       "id": 1,
       "locationName": "Sick Kid",
+      "pickupType": "npcReward",
       "itemLocation": 1,
       "supertile": "0x102",
       "item": "BugCatchingNet",

@@ -153,6 +153,7 @@
     {
       "id": 1,
       "locationName": "Angry Catfish's Item",
+      "pickupType": "npcReward",
       "itemLocation": 1,
       "world": "dark",
       "item": "Quake",

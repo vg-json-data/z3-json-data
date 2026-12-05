@@ -32,6 +32,7 @@
     {
       "id": 1,
       "locationName": "Top Chest",
+      "pickupType": "chest",
       "itemLocation": 3,
       "supertile": "0xF8",
       "item": "ThreeBombs",
@@ -40,6 +41,7 @@
     {
       "id": 2,
       "locationName": "Bottom Chest",
+      "pickupType": "chest",
       "itemLocation": 3,
       "supertile": "0xF8",
       "item": "TwentyRupees",
