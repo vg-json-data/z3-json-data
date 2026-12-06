@@ -635,6 +635,18 @@
       ]
     },
     {
+      "link": [7, 8],
+      "name": "Tower of Hera Hop",
+      "world": "light",
+      "requires": [
+        "MagicMirror",
+        "recheckLinkState"
+      ],
+      "devNote": [
+        "This strat goes from Light World to Light World in order to bypass the canEnterDarkWorldPearlless tech."
+      ]
+    },
+    {
       "id": 33,
       "link": [7, 12],
       "name": "Base",

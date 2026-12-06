@@ -286,12 +286,14 @@
         },
         {
           "id": 14,
-          "name": "canCollectItemsPearlless",
+          "name": "canEnterDarkWorldPearlless",
           "techRequires": [],
           "otherRequires": [],
-          "note": ["Collect an item in the Dark World without having the Moon Pearl."],
-          "devNote": [
-            "This tech is checked implicitly when collecting an item in the Dark World without the Moon Pearl."
+          "note": [
+            "The ability to traverse the Dark World as bunny, without the Moon Pearl.",
+            "This includes collecting the item on the Pyramid as well as the item from Stumpy.",
+            "This also includes traversal which Mirrors into position in the Light World.",
+            "Regardless of this tech, the Tower of Hera hop remains available."
           ]
         },
         {

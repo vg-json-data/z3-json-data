@@ -134,6 +134,8 @@ For a strat that begins and ends in the same world, `world` has one of the follo
 
 For every overworld node with `"world": "both"`, the randomizer generates a Magic Mirror strat from the Dark World to the Light World unless the node has `"mirrorPoint": false`. The generated strat requires `MagicMirror` followed by `recheckLinkState`, as in the example above. A strat that models a blocked Mirror crossing returning to the Dark World also uses `recheckLinkState`, with the Dark World as the resulting world.
 
+Entering the Dark World without the Moon Pearl implicitly requires `canEnterDarkWorldPearlless`. The Tower of Hera hop is valid without the tech, but it uses a Light World to Light World link.
+
 The underworld is represented differently from the two overworlds. Cave, house, dungeon, and special-room strats do not use `world`, `fromWorld`, or `toWorld`; these properties are incompatible with underworld strats.
 
 ## Bunny Compatibility
@@ -151,8 +153,6 @@ This is currently a coarse model. Detailed interactions between normal Link, bun
 ## Collecting Items
 
 The `collectsItems` property is an array of IDs referencing entries in the room's `items` array. Each referenced item is collected when the strat is completed.
-
-Collecting an item in the Dark World implicitly requires either the Moon Pearl or `canCollectItemsPearlless`, regardless of Link's current form.
 
 ```json
 {
