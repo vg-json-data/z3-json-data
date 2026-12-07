@@ -23,7 +23,8 @@
           "vertical-water-land": [3, 2],
           "vertical-water-land_v2": [3, 2]
         },
-        "default": "vertical-water-land"
+        "default": "vertical-water-land_v2",
+        "priority": ["vertical-water-land_v2"]
       }
     ],
     "east": [
@@ -40,7 +41,8 @@
           "small-1": [1],
           "horizontal-land-water": [1, 3]
         },
-        "default": "horizontal-land-water"
+        "default": "horizontal-land-water",
+        "priority": ["horizontal-land-water"]
       }
     ]
   },

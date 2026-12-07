@@ -30,7 +30,8 @@
           "wide": [2],
           "lake": [2, 4]
         },
-        "default": "lake"
+        "default": "lake",
+        "priority": ["lake"]
       }
     ],
     "west": [

@@ -40,7 +40,8 @@
           "horizonal-water-land": [2, 1],
           "horizonal-water-land_v3": [2, 1]
         },
-        "default": "horizonal-water-land"
+        "default": "horizonal-water-land_v3",
+        "priority": ["horizonal-water-land_v3"]
       }
     ]
   },

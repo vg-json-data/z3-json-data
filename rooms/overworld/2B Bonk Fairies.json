@@ -33,7 +33,8 @@
           "dual-small": [1, 1],
           "dual-upper": [1, 1]
         },
-        "default": "dual-upper"
+        "default": "dual-upper",
+        "priority": ["dual-upper"]
       }
     ],
     "west": [

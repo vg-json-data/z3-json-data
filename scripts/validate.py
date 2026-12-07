@@ -375,6 +375,10 @@ def validate_room(path, document, references, errors):
             if segment["default"] not in segment["supported"]:
                 _record(errors, path, display_path(document, location + ["default"]),
                         "default variant must be present in supported")
+            for j, variant in enumerate(segment.get("priority", [])):
+                if variant not in segment["supported"]:
+                    _record(errors, path, display_path(document, location + ["priority", j]),
+                            "priority variant must be present in supported")
             for variant, node_ids in segment["supported"].items():
                 for j, node_id in enumerate(node_ids):
                     if variant == "lake" and j == 1 and node_id == "return":
