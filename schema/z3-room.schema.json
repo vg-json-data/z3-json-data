@@ -652,7 +652,10 @@
         "light-only",
         "land-water-land",
         "vertical-water-land",
+        "vertical-water-land_v2",
         "horizonal-water-land",
+        "horizonal-water-land_v2",
+        "horizonal-water-land_v3",
         "horizontal-land-water",
         "split-house",
         "lake",
@@ -746,22 +749,19 @@
               }
             },
             "vertical-water-land": {
-              "type": "array",
-              "minItems": 2,
-              "maxItems": 2,
-              "items": {
-                "type": "integer",
-                "minimum": 1
-              }
+              "$ref": "#/definitions/waterLandEdgeNodes"
+            },
+            "vertical-water-land_v2": {
+              "$ref": "#/definitions/waterLandEdgeNodes"
             },
             "horizonal-water-land": {
-              "type": "array",
-              "minItems": 2,
-              "maxItems": 2,
-              "items": {
-                "type": "integer",
-                "minimum": 1
-              }
+              "$ref": "#/definitions/waterLandEdgeNodes"
+            },
+            "horizonal-water-land_v2": {
+              "$ref": "#/definitions/waterLandEdgeNodes"
+            },
+            "horizonal-water-land_v3": {
+              "$ref": "#/definitions/waterLandEdgeNodes"
             },
             "horizontal-land-water": {
               "type": "array",
@@ -811,6 +811,15 @@
         }
       },
       "description": "Any supported choice can be combined with choices on other segments. default must belong to supported and is the option closest to vanilla; this membership rule requires semantic validation."
+    },
+    "waterLandEdgeNodes": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      }
     },
     "edgeVariantSegments": {
       "type": "array",

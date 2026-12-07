@@ -56,8 +56,8 @@ The cross-world route is directed: reaching entry 3 does not imply a return to e
 | `small-2` | The opposite offset: south on an east/west edge, east on a north/south edge. | 1 |
 | `light-only` | A transition that only exists in the Light World. | 1 |
 | `land-water-land` | Land on both sides with a river in the middle. | 3 |
-| `vertical-water-land` | A vertical transition with a river on the left. | 2 |
-| `horizonal-water-land` | A horizontal transition with a river on the top. | 2 |
+| `vertical-water-land`, `vertical-water-land_v2` | A vertical transition with a river on the left. | 2 |
+| `horizonal-water-land`, `horizonal-water-land_v2`, `horizonal-water-land_v3` | A horizontal transition with a river on the top. | 2 |
 | `horizontal-land-water` | A horizontal transition with a river on the bottom. | 2 |
 | `split-house` | A transition with a house split in half and a land walkway south of it. | 1 (For the walkway) |
 | `lake` | A wide land opening alongside a lake, matching Great Swamp Lake. | 2 |

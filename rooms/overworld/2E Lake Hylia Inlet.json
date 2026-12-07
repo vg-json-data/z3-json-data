@@ -20,7 +20,8 @@
     "south": [
       {
         "supported": {
-          "vertical-water-land": [3, 2]
+          "vertical-water-land": [3, 2],
+          "vertical-water-land_v2": [3, 2]
         },
         "default": "vertical-water-land"
       }

@@ -18,7 +18,8 @@
       },
       {
         "supported": {
-          "vertical-water-land": [6, 2]
+          "vertical-water-land": [6, 2],
+          "vertical-water-land_v2": [6, 2]
         },
         "default": "vertical-water-land"
       }
@@ -49,7 +50,8 @@
       },
       {
         "supported": {
-          "horizonal-water-land": [6, 3]
+          "horizonal-water-land": [6, 3],
+          "horizonal-water-land_v3": [6, 3]
         },
         "default": "horizonal-water-land"
       }

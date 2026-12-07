@@ -37,7 +37,8 @@
     "west": [
       {
         "supported": {
-          "horizonal-water-land": [2, 1]
+          "horizonal-water-land": [2, 1],
+          "horizonal-water-land_v3": [2, 1]
         },
         "default": "horizonal-water-land"
       }
