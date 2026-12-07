@@ -825,9 +825,16 @@
         },
         "default": {
           "$ref": "#/definitions/edgeVariantName"
+        },
+        "priority": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/edgeVariantName"
+          },
+          "description": "Preferred variants, in order of preference."
         }
       },
-      "description": "Any supported choice can be combined with choices on other segments. default must belong to supported and is the option closest to vanilla; this membership rule requires semantic validation."
+      "description": "Any supported choice can be combined with choices on other segments. default is the option closest to vanilla. default and every entry in priority must belong to supported, which requires semantic validation."
     },
     "waterLandEdgeNodes": {
       "type": "array",

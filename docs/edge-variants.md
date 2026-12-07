@@ -10,7 +10,7 @@ All [`exitState` and `entranceState`](strats.md#entrance-and-exit-state) screen 
 
 ## Structure and Ordering
 
-`edgeVariants` directly contains `north`, `south`, `east`, and `west`. Each segment's supported variants, default, and selected choice are shared by Light World and Dark World. All four edges must be defined, including closed edges. Omitting an edge or the entire property is invalid.
+`edgeVariants` directly contains `north`, `south`, `east`, and `west`. Each segment's supported variants, default, optional priority, and selected choice are shared by Light World and Dark World. All four edges must be defined, including closed edges. Omitting an edge or the entire property is invalid.
 
 The few differences between worlds are represented as distinct specialized variants. For example, `light-only` represents a pathway in the Light World and a closed edge in the Dark World. It is one choice describing both worlds together, and follows the same independence rules as other variants.
 
@@ -19,10 +19,11 @@ Each edge is an array of segments. A normal room with a `size` of 2×2 will have
 - North and south segments are ordered west to east.
 - East and west segments are ordered north to south.
 
-Each segment requires:
+Each segment has these fields.
 
 - `supported`: A nonempty object mapping variant names to ordered arrays of local node references. The order of variant keys has no meaning.
 - `default`: One of the keys in `supported`, chosen as the supported option closest to vanilla. It remains a string; node references are defined only in `supported`.
+- `priority` (optional): An ordered list of keys in `supported`, from most to least preferred during shuffling. It can include `default`.
 
 Node arrays run west to east on north/south edges, and north to south on east/west edges, within each segment, except for variants with explicit role ordering below. This is map order, regardless of travel direction. Each entry identifies a local node on this room's side of the connection. Repeat an ID when multiple openings lead to the same node: `"dual-small": [1, 1]` still describes two openings. `"closed": []` has no openings and no node references.
 
@@ -67,6 +68,8 @@ The cross-world route is directed: reaching entry 3 does not imply a return to e
 
 To assemble a valid randomized overworld map, every pair of touching edge segments must share at least one supported variant. One shared variant is selected for each touching pair, determining the corresponding edge tilings from ALTTPRetiling. When two large rooms share an entire edge, both pairs of touching segments must match, but each pair can use a different variant.
 
+Use the first shared variant in each segment's `priority` list. If the lists yield different variants, use the usual selection rules to choose between them. If neither list contains a shared variant, use the usual selection rules among all shared variants.
+
 It is assumed that every supported choice on a segment can be combined with every supported choice on the room's other segments. If a consumer decides to prevent specific combinations, that will be applied outside of this project.
 
 ## Examples
@@ -105,4 +108,4 @@ A large room's north edge has a western segment and an eastern segment, with the
 
 The schema enforces variant names, positive integer node IDs, and the exact reference count for each variant, along with the required object structure. It also permits `"return"` as the second reference for `lake`, and `null` in any of the three entries for `light-and-mirror`. Duplicate node IDs are allowed because separate openings can share a node.
 
-The repository validator checks that each referenced node ID exists in the room and the appropriate worlds, that `default` is a key in `supported`, and that segment counts match room dimensions.
+The repository validator checks that each referenced node ID exists in the room and the appropriate worlds, that `default` and each `priority` entry are keys in `supported`, and that segment counts match room dimensions.
