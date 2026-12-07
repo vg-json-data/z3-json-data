@@ -279,7 +279,24 @@
           "pickupType": {
             "description": "How this location directly provides its item or event.",
             "type": "string",
-            "enum": ["chest", "bigChest", "pot", "block", "dashDrop", "freestanding", "digSpot", "enemyDrop", "bossDrop", "dungeonPrize", "npcReward", "purchase", "fairyExchange", "pedestal", "tablet", "event"]
+            "enum": [
+              "chest",
+              "bigChest",
+              "pot",
+              "block",
+              "dashDrop",
+              "freestanding",
+              "digSpot",
+              "enemyDrop",
+              "bossDrop",
+              "dungeonPrize",
+              "npcReward",
+              "purchase",
+              "fairyExchange",
+              "pedestal",
+              "tablet",
+              "event"
+            ]
           },
           "itemLocation": {
             "type": "integer",

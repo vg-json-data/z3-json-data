@@ -301,7 +301,9 @@
           "name": "canUseWhirlpools",
           "techRequires": [],
           "otherRequires": [],
-          "note": ["Use whirlpools to travel. There are three pairs in the Light World and one pair in the Dark World."],
+          "note": [
+            "Use whirlpools to travel. There are three pairs in the Light World and one pair in the Dark World."
+          ],
           "devNote": ["Whirlpool travel is a separate tech because it can be easy to overlook."]
         }
       ]

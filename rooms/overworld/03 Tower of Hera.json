@@ -635,6 +635,7 @@
       ]
     },
     {
+      "id": 45,
       "link": [7, 8],
       "name": "Tower of Hera Hop",
       "world": "light",
@@ -755,5 +756,5 @@
       ]
     }
   ],
-  "nextStratId": 45
+  "nextStratId": 46
 }
