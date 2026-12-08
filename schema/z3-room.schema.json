@@ -84,6 +84,25 @@
     "enemySpawns": {
       "$ref": "z3-room-enemies.schema.json"
     },
+    "subAreas": {
+      "type": "array",
+      "description": "Every sub-area named by the room's nodes, items, and locked doors. See docs/rooms.md.",
+      "items": {
+        "type": "object",
+        "required": ["name", "entranceNodeId"],
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "entranceNodeId": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "The node, connected to the overworld by an entrance, that best represents the way into the sub-area."
+          }
+        }
+      }
+    },
     "nodes": {
       "type": "array",
       "items": {

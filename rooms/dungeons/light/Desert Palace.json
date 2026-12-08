@@ -17,6 +17,20 @@
       {"name": "Wall Turret Cannon Ball"}
     ]
   },
+  "subAreas": [
+    {
+      "name": "First Section",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "Second Section - First Floor",
+      "entranceNodeId": 5
+    },
+    {
+      "name": "Final Section",
+      "entranceNodeId": 5
+    }
+  ],
   "nodes": [
     {
       "id": 1,

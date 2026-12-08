@@ -27,6 +27,36 @@
       {"name": "Rolling Spike Trap"}
     ]
   },
+  "subAreas": [
+    {
+      "name": "Main Entrance",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "First Pokey Hallway",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "Chain Chomp Room",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "Lava Tubes",
+      "entranceNodeId": 20
+    },
+    {
+      "name": "Crystaroller Room",
+      "entranceNodeId": 20
+    },
+    {
+      "name": "Dark Room and Bridges",
+      "entranceNodeId": 35
+    },
+    {
+      "name": "Final Section",
+      "entranceNodeId": 35
+    }
+  ],
   "nodes": [
     {
       "id": 1,

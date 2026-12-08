@@ -182,7 +182,9 @@ def validate_node_world(path, document, location, node, world, errors):
 
 
 def collect_references(documents, errors):
-    references = {name: {} for name in ["named", "items", "flags", "techs", "enemies", "attacks", "rooms"]}
+    references = {name: {} for name in [
+        "named", "items", "flags", "techs", "enemies", "attacks", "rooms", "entrance_nodes",
+    ]}
     for path, document in documents.items():
         if path == ROOT / "items.json":
             for category, definitions in document.items():
@@ -215,6 +217,10 @@ def collect_references(documents, errors):
         elif path.is_relative_to(ROOT / "rooms"):
             index_definition(references["rooms"], document["id"], document,
                              path, document, ["id"], errors)
+        elif path == ROOT / "connections" / "entrances.json":
+            for connection in document["entrances"]:
+                underworld = connection["underworld"]
+                references["entrance_nodes"][(underworld["roomId"], underworld["nodeId"])] = connection
     return references
 
 
@@ -345,7 +351,7 @@ def validate_room(path, document, references, errors):
         validate_enemy_spawns(path, document, references, errors)
     indices = {name: {} for name in [
         "nodes", "items", "doors", "obstacles", "entrances", "teleports", "whirlpools",
-        "notables", "notable_ids", "strat_ids",
+        "notables", "notable_ids", "strat_ids", "sub_areas",
     ]}
     for field, namespace in [
         ("nodes", "nodes"), ("items", "items"),
@@ -358,6 +364,20 @@ def validate_room(path, document, references, errors):
     for i, notable in enumerate(document.get("notables", [])):
         index_definition(indices["notables"], notable["name"], notable,
                          path, document, ["notables", i, "name"], errors)
+    for i, sub_area in enumerate(document.get("subAreas", [])):
+        index_definition(indices["sub_areas"], sub_area["name"], sub_area,
+                         path, document, ["subAreas", i, "name"], errors)
+        location = ["subAreas", i, "entranceNodeId"]
+        node_id = sub_area["entranceNodeId"]
+        validate_reference(path, document, location, node_id, indices["nodes"], "node", errors)
+        if node_id in indices["nodes"] and (document["id"], node_id) not in references["entrance_nodes"]:
+            _record(errors, path, display_path(document, location),
+                    f"node {node_id} has no entrance connection")
+    for field in ["nodes", "items", "lockedDoors"]:
+        for i, definition in enumerate(document.get(field, [])):
+            if "subArea" in definition:
+                validate_reference(path, document, [field, i, "subArea"], definition["subArea"],
+                                   indices["sub_areas"], "sub-area", errors)
     if "nextNotableId" in document and document["nextNotableId"] <= max(indices["notable_ids"], default=0):
         _record(errors, path, "/nextNotableId", "must be greater than all existing notable IDs")
     for i, strat in enumerate(document["strats"]):

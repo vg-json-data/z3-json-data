@@ -8,6 +8,16 @@
       {"name": "Ganon"}
     ]
   },
+  "subAreas": [
+    {
+      "name": "Ganon Fight",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "Ganon Fail",
+      "entranceNodeId": 2
+    }
+  ],
   "nodes": [
     {
       "id": 1,

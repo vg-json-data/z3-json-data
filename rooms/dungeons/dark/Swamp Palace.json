@@ -22,6 +22,32 @@
       {"name": "Yomo Medusa"}
     ]
   },
+  "subAreas": [
+    {
+      "name": "Entrance",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "East Section",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "Big Chest Section",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "West Section",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "Basement",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "Final Section",
+      "entranceNodeId": 1
+    }
+  ],
   "nodes": [
     {
       "id": 1,

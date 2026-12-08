@@ -24,6 +24,28 @@
       {"name": "Winder"}
     ]
   },
+  "subAreas": [
+    {
+      "name": "Entrance",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "Main Floor - After Big Key",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "Attic",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "Basement",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "Boss",
+      "entranceNodeId": 1
+    }
+  ],
   "nodes": [
     {
       "id": 1,
