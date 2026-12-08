@@ -24,16 +24,60 @@
   ],
   "strats": [
     {
+      "link": [1, 1],
+      "name": "Ganon - Silver Arrows",
+      "requires": [
+        {"sword": 3},
+        {"or": [
+          {"lamp": 6},
+          {"fireRod": 6}
+        ]},
+        {"silverArrows": 4}
+      ],
+      "setsFlags": ["DefeatedGanon"],
+      "devNote": ["FIXME: This is just a baseline minimum, this needs to be worked on."]
+    },
+    {
+      "link": [1, 1],
+      "name": "Ganon - Silverless",
+      "requires": [
+        {"sword": 3},
+        {"or": [
+          {"lamp": 16},
+          {"fireRod": 16}
+        ]},
+        {"notable": "Silverless Ganon, Lenient"}
+      ],
+      "setsFlags": ["DefeatedGanon"],
+      "note": [
+        "Defeat Ganon without using Silver Arrows. This requires well-timed spin attacks just before Ganon moves in the final phase, while both torches are lit.",
+        "This assumes Link has the Tempered or Golden Sword and, with fire-rod only, either a potion or half magic."
+      ],
+      "devNote": [
+        "FIXME: This is just a baseline minimum, this needs to be worked on.",
+        "FIXME: This is doable with just the Master Sword, but that would be another notable."
+      ]
+    },
+    {
       "id": 1,
       "link": [1, 2],
       "name": "Base",
       "requires": [
         {"sword": 2}
       ],
-      "devNote": [
-        "FIXME: Before dungeon randomization occurs, this needs to be updated to include realistic fight requirements."
+      "devNote": ["FIXME: This is just a baseline minimum, this needs to be worked on."]
+    }
+  ],
+  "notables": [
+    {
+      "id": 1,
+      "name": "Silverless Ganon, Lenient",
+      "note": [
+        "Defeat Ganon without using Silver Arrows. This requires well-timed spin attacks just before Ganon moves in the final phase, while both torches are lit.",
+        "This assumes Link has the Tempered or Golden Sword and, with fire-rod only, either a potion or half magic."
       ]
     }
   ],
+  "nextNotableId": 2,
   "nextStratId": 2
 }
