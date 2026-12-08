@@ -3255,7 +3255,7 @@
       "link": [60, 60],
       "name": "Base",
       "requires": [],
-      "setsFlags": ["DefeatedAgahnim2"]
+      "setsFlags": ["DefeatedAgahnim2", "OpenedPyramid"]
     },
     {
       "id": 174,

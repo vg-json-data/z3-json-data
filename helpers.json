@@ -153,6 +153,16 @@
       ]
     },
     {
+      "name": "h_BuySuperBomb",
+      "requires": [
+        "Crystal5",
+        "Crystal6"
+      ],
+      "note": [
+        "In vanilla, crystals 5 and 6 are required to buy the Super Bomb. Randomizers may wish to change this."
+      ]
+    },
+    {
       "name": "Boomerang",
       "requires": [
         {"or": [
