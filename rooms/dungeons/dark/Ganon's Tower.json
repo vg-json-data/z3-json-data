@@ -3239,7 +3239,7 @@
         "canRiskPermanentLossOfAccess",
         {"notFlag": "DefeatedAgahnim2"}
       ],
-      "setsFlags": ["DefeatedAgahnim2"]
+      "setsFlags": ["DefeatedAgahnim2", "OpenedPyramid"]
     }
   ],
   "nextStratId": 175
