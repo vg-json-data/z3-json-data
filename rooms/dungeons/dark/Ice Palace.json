@@ -22,6 +22,32 @@
       {"name": "Spike Block"}
     ]
   },
+  "subAreas": [
+    {
+      "name": "Entrance",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "Mid-Upper Descent",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "Big Chest Section",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "Lower Ascent",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "Upper Right Side Ascent",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "Final Section",
+      "entranceNodeId": 1
+    }
+  ],
   "nodes": [
     {
       "id": 1,

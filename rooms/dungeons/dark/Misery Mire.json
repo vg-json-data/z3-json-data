@@ -30,6 +30,28 @@
       {"name": "Yomo Medusa"}
     ]
   },
+  "subAreas": [
+    {
+      "name": "Entrance",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "Main Lobby",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "Big Key Path",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "Basement",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "Final Section",
+      "entranceNodeId": 1
+    }
+  ],
   "nodes": [
     {
       "id": 1,

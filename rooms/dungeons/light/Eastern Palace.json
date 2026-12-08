@@ -18,6 +18,16 @@
       {"name": "Invincible Bubble"}
     ]
   },
+  "subAreas": [
+    {
+      "name": "First Floor",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "Final Section",
+      "entranceNodeId": 1
+    }
+  ],
   "nodes": [
     {
       "id": 1,

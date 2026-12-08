@@ -14,6 +14,28 @@
       {"name": "Sword Soldier (Green)"}
     ]
   },
+  "subAreas": [
+    {
+      "name": "Hyrule Castle",
+      "entranceNodeId": 3
+    },
+    {
+      "name": "Castle Dungeon",
+      "entranceNodeId": 3
+    },
+    {
+      "name": "Dark Sewers",
+      "entranceNodeId": 13
+    },
+    {
+      "name": "Light Sewers",
+      "entranceNodeId": 13
+    },
+    {
+      "name": "Sanctuary",
+      "entranceNodeId": 12
+    }
+  ],
   "nodes": [
     {
       "id": 1,
@@ -62,26 +84,26 @@
     {
       "id": 8,
       "name": "Entrance from Throne Room",
-      "subArea": "Sewers (Dark)",
+      "subArea": "Dark Sewers",
       "nodeType": "junction"
     },
     {
       "id": 9,
       "name": "Dark Cross Room",
-      "subArea": "Sewers (Dark)",
+      "subArea": "Dark Sewers",
       "nodeType": "junction",
       "note": ["Represents being in the middle of the room, after the first two snakes"]
     },
     {
       "id": 10,
       "name": "Last Dark Room",
-      "subArea": "Sewers (Dark)",
+      "subArea": "Dark Sewers",
       "nodeType": "junction"
     },
     {
       "id": 11,
       "name": "First Light Room",
-      "subArea": "Sewers (Light)",
+      "subArea": "Light Sewers",
       "nodeType": "junction"
     },
     {
@@ -95,7 +117,7 @@
     {
       "id": 13,
       "name": "Cemetery Drop",
-      "subArea": "Sewers (Light)",
+      "subArea": "Light Sewers",
       "nodeType": "drop"
     }
   ],
@@ -164,7 +186,7 @@
     },
     {
       "id": 7,
-      "subArea": "Sewers (Dark)",
+      "subArea": "Dark Sewers",
       "locationName": "Dark Cross Chest",
       "pickupType": "chest",
       "itemLocation": 9,
@@ -174,7 +196,7 @@
     },
     {
       "id": 8,
-      "subArea": "Sewers (Dark)",
+      "subArea": "Dark Sewers",
       "locationName": "Last Dark Room Rat",
       "pickupType": "enemyDrop",
       "itemLocation": 10,
@@ -183,7 +205,7 @@
     },
     {
       "id": 9,
-      "subArea": "Sewers (Light)",
+      "subArea": "Light Sewers",
       "locationName": "Secret Room - Left",
       "pickupType": "chest",
       "itemLocation": 11,
@@ -193,7 +215,7 @@
     },
     {
       "id": 10,
-      "subArea": "Sewers (Light)",
+      "subArea": "Light Sewers",
       "locationName": "Secret Room - Middle",
       "pickupType": "chest",
       "itemLocation": 11,
@@ -203,7 +225,7 @@
     },
     {
       "id": 11,
-      "subArea": "Sewers (Light)",
+      "subArea": "Light Sewers",
       "locationName": "Secret Room - Right",
       "pickupType": "chest",
       "itemLocation": 11,
@@ -253,7 +275,7 @@
     },
     {
       "id": 4,
-      "subArea": "Sewers (Dark)",
+      "subArea": "Dark Sewers",
       "locationName": "Dark Cross Room",
       "shortName": "Dark Cross Sewers",
       "doorPosition": "north",
@@ -266,7 +288,7 @@
     },
     {
       "id": 5,
-      "subArea": "Sewers (Dark)",
+      "subArea": "Dark Sewers",
       "locationName": "Final Dark Room",
       "shortName": "Final Dark Sewers",
       "doorPosition": "north",
@@ -279,7 +301,7 @@
     },
     {
       "id": 6,
-      "subArea": "Sewers (Light)",
+      "subArea": "Light Sewers",
       "locationName": "Secret Room - Bombable Wall (South)",
       "doorPosition": "west",
       "doorLocation": 11,
@@ -288,7 +310,7 @@
     },
     {
       "id": 7,
-      "subArea": "Sewers (Light)",
+      "subArea": "Light Sewers",
       "locationName": "Secret Room - Bombable Wall (North)",
       "doorPosition": "west",
       "doorLocation": 11,

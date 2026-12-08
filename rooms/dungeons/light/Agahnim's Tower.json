@@ -15,6 +15,16 @@
       {"name": "Sword Soldier (Blue)"}
     ]
   },
+  "subAreas": [
+    {
+      "name": "Lower Section",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "Upper Section",
+      "entranceNodeId": 1
+    }
+  ],
   "nodes": [
     {
       "id": 1,

@@ -158,6 +158,20 @@ This is a simplified description of the vanilla spawn points. Story stage, curre
 }
 ```
 
+A room whose nodes, items, or locked doors name sub-areas declares each of them in its `subAreas` array, before `nodes`. Each entry has:
+
+- `name`: The sub-area's name, as used by `subArea`.
+- `entranceNodeId`: The node, connected to the overworld by an entrance, that best represents the way into the sub-area, for example to point a player toward it on a map. It is chosen by proximity within the room, without regard to logical requirements.
+
+```json
+"subAreas": [
+  {
+    "name": "Lower Section",
+    "entranceNodeId": 1
+  }
+]
+```
+
 ### Notes
 
 `note` contains information useful to consumers or players interpreting the node. `devNote` contains implementation details, known limitations, or unfinished modeling work primarily relevant to contributors.
@@ -369,7 +383,7 @@ List one face per door record. A single record can draw both sides of a doorway 
 ```json
 {
   "id": 5,
-  "subArea": "Sewers (Dark)",
+  "subArea": "Dark Sewers",
   "locationName": "Last Dark Room",
   "doorPosition": "north",
   "doorLocation": 10,

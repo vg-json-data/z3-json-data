@@ -23,6 +23,20 @@
       {"name": "Winder"}
     ]
   },
+  "subAreas": [
+    {
+      "name": "First Section",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "Second Section",
+      "entranceNodeId": 8
+    },
+    {
+      "name": "Final Section",
+      "entranceNodeId": 13
+    }
+  ],
   "nodes": [
     {
       "id": 1,

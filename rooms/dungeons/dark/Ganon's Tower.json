@@ -42,6 +42,32 @@
       {"name": "Yomo Medusa"}
     ]
   },
+  "subAreas": [
+    {
+      "name": "Entrance",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "Basement Left",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "Basement Finale",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "Basement Right",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "Going Up - Bottom of Tower",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "Top of Tower",
+      "entranceNodeId": 1
+    }
+  ],
   "nodes": [
     {
       "id": 1,
