@@ -369,6 +369,7 @@
       "link": [4, 8],
       "name": "Push Door with Zelda",
       "requires": [
+        "h_pushThroneRoomBlock",
         {"obstaclesCleared": ["Zelda Following"]}
       ]
     },

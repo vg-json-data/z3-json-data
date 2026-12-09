@@ -274,6 +274,15 @@
       "note": [
         "Collecting an item overhead converts bunny to Superbunny and Lonk to Link, but is only doable one time."
       ]
+    },
+    {
+      "name": "h_pushThroneRoomBlock",
+      "requires": [
+        "Lamp"
+      ],
+      "note": [
+        "In the vanilla game this requires Lamp. Randomizers may wish to remove that requirement."
+      ]
     }
   ]
 }
