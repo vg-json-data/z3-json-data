@@ -46,8 +46,7 @@
       "link": [2, 2],
       "name": "Buy Big Bomb",
       "requires": [
-        "Crystal5",
-        "Crystal6",
+        "h_BuySuperBomb",
         {"flag": "RescuedBlacksmith"},
         {"pay": 100}
       ],

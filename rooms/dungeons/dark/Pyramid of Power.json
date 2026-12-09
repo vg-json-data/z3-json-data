@@ -37,6 +37,7 @@
       "link": [1, 1],
       "name": "Ganon - Silver Arrows",
       "requires": [
+        "h_FaceGanon",
         {"sword": 3},
         {"or": [
           {"lamp": 6},
@@ -51,6 +52,7 @@
       "link": [1, 1],
       "name": "Ganon - Silverless",
       "requires": [
+        "h_FaceGanon",
         {"sword": 3},
         {"or": [
           {"lamp": 16},
