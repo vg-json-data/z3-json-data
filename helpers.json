@@ -153,6 +153,14 @@
       ]
     },
     {
+      "name": "h_FaceGanon",
+      "requires": [],
+      "note": [
+        "In vanilla, Ganon has no crystal requirement of his own: he is reached through the Pyramid hole, which opens once Agahnim is defeated in Ganon's Tower.",
+        "Randomizers may wish to require crystals to fight Ganon."
+      ]
+    },
+    {
       "name": "h_BuySuperBomb",
       "requires": [
         "Crystal5",
