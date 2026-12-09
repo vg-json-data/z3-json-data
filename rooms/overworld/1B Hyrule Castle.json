@@ -46,9 +46,11 @@
       },
       {
         "supported": {
-          "small-1": [1]
+          "small-1": [1],
+          "horizontal-land-water": [1, 21]
         },
-        "default": "small-1"
+        "default": "small-1",
+        "priority": ["horizontal-land-water"]
       }
     ],
     "west": [
@@ -65,9 +67,11 @@
           "closed": [],
           "dual-small": [5, 3],
           "small-1": [5],
-          "small-2": [3]
+          "small-2": [3],
+          "horizontal-land-water": [5, 20]
         },
-        "default": "closed"
+        "default": "closed",
+        "priority": ["horizontal-land-water"]
       }
     ]
   },
@@ -361,6 +365,24 @@
       ],
       "devNote": [
         "This is a separate node because after Agahnim 1 is defeated, the door is permanently locked."
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Western Moat",
+      "world": "both",
+      "mirrorPoint": false,
+      "devNote": [
+        "This water is not reachable in vanilla, but can be if the transitions are changed."
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Eastern Moat",
+      "world": "both",
+      "mirrorPoint": false,
+      "devNote": [
+        "This water is not reachable in vanilla, but can be if the transitions are changed."
       ]
     }
   ],
@@ -1285,6 +1307,18 @@
       "link": [19, 11],
       "name": "Base",
       "world": "light",
+      "requires": []
+    },
+    {
+      "link": [20, 21],
+      "name": "Base",
+      "world": "dark",
+      "requires": []
+    },
+    {
+      "link": [21, 20],
+      "name": "Base",
+      "world": "dark",
       "requires": []
     }
   ],

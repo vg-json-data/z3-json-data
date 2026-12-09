@@ -37,9 +37,11 @@
       {
         "supported": {
           "closed": [],
-          "small-1": [3]
+          "small-1": [3],
+          "horizontal-land-water": [3, 5]
         },
-        "default": "closed"
+        "default": "closed",
+        "priority": ["horizontal-land-water"]
       }
     ]
   },
@@ -129,12 +131,18 @@
     },
     {
       "id": 4,
-      "name": "River",
+      "name": "Northern River",
       "world": "both",
       "mirrorPoint": false,
       "transitions": [
         {"edge": "north", "span": [18.5, 20.5], "terrain": "water"}
       ]
+    },
+    {
+      "id": 5,
+      "name": "Southern River",
+      "world": "both",
+      "mirrorPoint": false
     }
   ],
   "strats": [
@@ -214,6 +222,15 @@
       "link": [1, 4],
       "name": "Base",
       "world": "dark",
+      "requires": [
+        "h_jumpOffLedge",
+        "Flippers"
+      ]
+    },
+    {
+      "link": [1, 5],
+      "name": "Base",
+      "world": "any",
       "requires": [
         "h_jumpOffLedge",
         "Flippers"
@@ -373,6 +390,33 @@
         "h_jumpOffLedge",
         "Flippers"
       ]
+    },
+    {
+      "link": [3, 5],
+      "name": "Base",
+      "world": "any",
+      "requires": [
+        "h_jumpOffLedge",
+        "Flippers"
+      ]
+    },
+    {
+      "link": [4, 5],
+      "name": "Base",
+      "world": "dark",
+      "requires": []
+    },
+    {
+      "link": [5, 3],
+      "name": "Base",
+      "world": "any",
+      "requires": []
+    },
+    {
+      "link": [5, 4],
+      "name": "Base",
+      "world": "dark",
+      "requires": []
     }
   ],
   "nextStratId": 19
