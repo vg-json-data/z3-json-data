@@ -46,9 +46,7 @@
       "link": [2, 2],
       "name": "Buy Big Bomb",
       "requires": [
-        "h_BuySuperBomb",
-        {"flag": "RescuedBlacksmith"},
-        {"pay": 100}
+        "h_BuySuperBomb"
       ],
       "setsFollower": "Super Bomb",
       "devNote": [

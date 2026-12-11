@@ -164,10 +164,13 @@
       "name": "h_BuySuperBomb",
       "requires": [
         "Crystal5",
-        "Crystal6"
+        "Crystal6",
+        {"flag": "RescuedBlacksmith"},
+        {"pay": 100}
       ],
       "note": [
-        "In vanilla, crystals 5 and 6 are required to buy the Super Bomb. Randomizers may wish to change this."
+        "In vanilla, the Super Bomb is sold only once Link has crystals 5 and 6 and has rescued the blacksmith, and it costs 100 rupees.",
+        "Randomizers may wish to change this."
       ]
     },
     {
