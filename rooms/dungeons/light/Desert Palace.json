@@ -189,7 +189,7 @@
       "pickupType": "dungeonPrize",
       "itemLocation": 10,
       "supertile": "0x33",
-      "item": "PendantOfWisdom"
+      "item": "PendantOfPower"
     }
   ],
   "lockedDoors": [
