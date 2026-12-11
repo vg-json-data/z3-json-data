@@ -37,11 +37,11 @@
     "west": [
       {
         "supported": {
-          "horizonal-water-land": [2, 1],
-          "horizonal-water-land_v3": [2, 1]
+          "horizontal-water-land": [2, 1],
+          "horizontal-water-land-v3": [2, 1]
         },
-        "default": "horizonal-water-land_v3",
-        "priority": ["horizonal-water-land_v3"]
+        "default": "horizontal-water-land-v3",
+        "priority": ["horizontal-water-land-v3"]
       }
     ]
   },

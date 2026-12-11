@@ -21,10 +21,10 @@
       {
         "supported": {
           "vertical-water-land": [3, 2],
-          "vertical-water-land_v2": [3, 2]
+          "vertical-water-land-v2": [3, 2]
         },
-        "default": "vertical-water-land_v2",
-        "priority": ["vertical-water-land_v2"]
+        "default": "vertical-water-land-v2",
+        "priority": ["vertical-water-land-v2"]
       }
     ],
     "east": [
