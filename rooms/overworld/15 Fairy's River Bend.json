@@ -26,9 +26,9 @@
     "east": [
       {
         "supported": {
-          "horizonal-water-land": [3, 2]
+          "horizontal-water-land": [3, 2]
         },
-        "default": "horizonal-water-land"
+        "default": "horizontal-water-land"
       }
     ],
     "west": [

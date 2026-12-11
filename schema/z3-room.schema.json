@@ -688,10 +688,10 @@
         "light-only",
         "land-water-land",
         "vertical-water-land",
-        "vertical-water-land_v2",
-        "horizonal-water-land",
-        "horizonal-water-land_v2",
-        "horizonal-water-land_v3",
+        "vertical-water-land-v2",
+        "horizontal-water-land",
+        "horizontal-water-land-v2",
+        "horizontal-water-land-v3",
         "horizontal-land-water",
         "split-house",
         "lake",
@@ -787,16 +787,16 @@
             "vertical-water-land": {
               "$ref": "#/definitions/waterLandEdgeNodes"
             },
-            "vertical-water-land_v2": {
+            "vertical-water-land-v2": {
               "$ref": "#/definitions/waterLandEdgeNodes"
             },
-            "horizonal-water-land": {
+            "horizontal-water-land": {
               "$ref": "#/definitions/waterLandEdgeNodes"
             },
-            "horizonal-water-land_v2": {
+            "horizontal-water-land-v2": {
               "$ref": "#/definitions/waterLandEdgeNodes"
             },
-            "horizonal-water-land_v3": {
+            "horizontal-water-land-v3": {
               "$ref": "#/definitions/waterLandEdgeNodes"
             },
             "horizontal-land-water": {
