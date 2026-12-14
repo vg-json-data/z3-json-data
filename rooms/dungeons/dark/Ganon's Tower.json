@@ -1303,7 +1303,9 @@
       "id": 41,
       "link": [12, 14],
       "name": "Base",
-      "requires": []
+      "requires": [
+        {"unlockDoor": 4}
+      ]
     },
     {
       "id": 42,
