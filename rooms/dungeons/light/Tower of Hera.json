@@ -344,7 +344,6 @@
       "requires": [
         "canCrossRoomOverheadPickups"
       ],
-      "collectsItems": [5],
       "note": [
         "Use the pots to kill the enemies then reset the room. The pots will respawn and the killed enemies will not."
       ]
