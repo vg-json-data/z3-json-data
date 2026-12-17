@@ -1310,17 +1310,19 @@
       "requires": []
     },
     {
+      "id": 75,
       "link": [20, 21],
       "name": "Base",
       "world": "dark",
       "requires": []
     },
     {
+      "id": 76,
       "link": [21, 20],
       "name": "Base",
       "world": "dark",
       "requires": []
     }
   ],
-  "nextStratId": 75
+  "nextStratId": 77
 }

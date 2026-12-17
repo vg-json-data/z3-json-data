@@ -228,6 +228,7 @@
       ]
     },
     {
+      "id": 19,
       "link": [1, 5],
       "name": "Base",
       "world": "any",
@@ -392,6 +393,7 @@
       ]
     },
     {
+      "id": 20,
       "link": [3, 5],
       "name": "Base",
       "world": "any",
@@ -401,23 +403,26 @@
       ]
     },
     {
+      "id": 21,
       "link": [4, 5],
       "name": "Base",
       "world": "dark",
       "requires": []
     },
     {
+      "id": 22,
       "link": [5, 3],
       "name": "Base",
       "world": "any",
       "requires": []
     },
     {
+      "id": 23,
       "link": [5, 4],
       "name": "Base",
       "world": "dark",
       "requires": []
     }
   ],
-  "nextStratId": 19
+  "nextStratId": 24
 }

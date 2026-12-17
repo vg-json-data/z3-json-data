@@ -34,6 +34,7 @@
   ],
   "strats": [
     {
+      "id": 2,
       "link": [1, 1],
       "name": "Ganon - Silver Arrows",
       "requires": [
@@ -49,6 +50,7 @@
       "devNote": ["FIXME: This is just a baseline minimum, this needs to be worked on."]
     },
     {
+      "id": 3,
       "link": [1, 1],
       "name": "Ganon - Silverless",
       "requires": [
@@ -91,5 +93,5 @@
     }
   ],
   "nextNotableId": 2,
-  "nextStratId": 2
+  "nextStratId": 4
 }
