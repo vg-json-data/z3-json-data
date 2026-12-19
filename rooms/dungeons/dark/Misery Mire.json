@@ -723,6 +723,7 @@
       "requires": []
     },
     {
+      "id": 77,
       "link": [6, 14],
       "name": "Base",
       "requires": []
@@ -913,6 +914,7 @@
       ]
     },
     {
+      "id": 78,
       "link": [14, 6],
       "name": "Base",
       "requires": []
@@ -1240,5 +1242,5 @@
       "devNote": ["FIXME: Consider a high-level hammer kill."]
     }
   ],
-  "nextStratId": 77
+  "nextStratId": 79
 }
