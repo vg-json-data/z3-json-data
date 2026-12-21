@@ -222,6 +222,7 @@
       "requires": []
     },
     {
+      "id": 9,
       "link": [4, 4],
       "name": "Fake Flippers",
       "world": "any",
@@ -233,5 +234,5 @@
       }
     }
   ],
-  "nextStratId": 9
+  "nextStratId": 10
 }
