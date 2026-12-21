@@ -27,8 +27,8 @@
     "east": [
       {
         "supported": {
-          "horizontal-water-land": [3, 2],
-          "horizontal-water-land-v2": [3, 2]
+          "horizontal-water-land": [4, 2],
+          "horizontal-water-land-v2": [4, 2]
         },
         "default": "horizontal-water-land-v2",
         "priority": ["horizontal-water-land-v2"]
@@ -113,12 +113,20 @@
     },
     {
       "id": 3,
-      "name": "River",
+      "name": "River West",
       "world": "both",
       "mirrorPoint": false,
       "transitions": [
-        {"edge": "east", "span": [5.5, 7], "terrain": "water"},
         {"edge": "west", "span": [8.5, 10], "terrain": "water"}
+      ]
+    },
+    {
+      "id": 4,
+      "name": "River East",
+      "world": "both",
+      "mirrorPoint": false,
+      "transitions": [
+        {"edge": "east", "span": [5.5, 7], "terrain": "water"}
       ]
     }
   ],
@@ -196,6 +204,17 @@
       ]
     },
     {
+      "link": [1, 3],
+      "name": "Fake Flippers",
+      "world": "any",
+      "requires": [
+        "canFakeFlippers"
+      ],
+      "exitState": {
+        "leaveNormally": {}
+      }
+    },
+    {
       "id": 7,
       "link": [2, 1],
       "name": "Base",
@@ -251,13 +270,36 @@
     },
     {
       "id": 11,
-      "link": [2, 3],
+      "link": [2, 4],
       "name": "Base",
       "world": "any",
       "requires": [
         "h_jumpOffLedge",
         "Flippers"
       ]
+    },
+    {
+      "link": [2, 4],
+      "name": "Fake Flippers",
+      "world": "any",
+      "requires": [
+        "canFakeFlippers"
+      ],
+      "exitState": {
+        "leaveNormally": {}
+      }
+    },
+    {
+      "link": [3, 4],
+      "name": "Base",
+      "world": "any",
+      "requires": []
+    },
+    {
+      "link": [4, 3],
+      "name": "Base",
+      "world": "any",
+      "requires": []
     }
   ],
   "nextStratId": 12

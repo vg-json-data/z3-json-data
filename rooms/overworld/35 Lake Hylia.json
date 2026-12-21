@@ -410,6 +410,17 @@
       ]
     },
     {
+      "link": [3, 6],
+      "name": "Fake Flippers",
+      "world": "any",
+      "requires": [
+        "canFakeFlippers"
+      ],
+      "exitState": {
+        "leaveNormally": {}
+      }
+    },
+    {
       "id": 10,
       "link": [4, 3],
       "name": "Base",

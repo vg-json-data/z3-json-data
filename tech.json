@@ -305,6 +305,25 @@
             "Use whirlpools to travel. There are three pairs in the Light World and one pair in the Dark World."
           ],
           "devNote": ["Whirlpool travel is a separate tech because it can be easy to overlook."]
+        },
+        {
+          "id": 16,
+          "name": "canFakeFlippers",
+          "techRequires": [],
+          "otherRequires": [
+            "h_jumpOffLedge"
+          ],
+          "note": [
+            "Position Link next to a transition, and hop into deep water while holding the direction to immediately trigger the transition.",
+            "This allow Link to swim without Flippers, by bypassing the splash which normally checks if Link has them.",
+            "If Link is damaged while in this state, Link will return to the position where he initially hopped into the water;",
+            "if this is outside the currently loaded area, it is safest to immediately Save-and-Quit,",
+            "to avoid the risk of touching a transition and triggering infinite scrolling."
+          ],
+          "detailNote": [
+            "To set up fake flippers, a Bomb, enemy damage, or bonk can be used to normalize Link's position against the transition, but is not required.",
+            "Transitioning right-to-left has a 2-pixel window, making it more lenient than left-to-right, which requires an exact pixel."
+          ]
         }
       ]
     }
