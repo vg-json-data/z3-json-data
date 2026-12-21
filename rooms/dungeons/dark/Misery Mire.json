@@ -993,6 +993,7 @@
       ]
     },
     {
+      "id": 79,
       "link": [17, 16],
       "name": "Base",
       "requires": [
@@ -1021,6 +1022,7 @@
       ]
     },
     {
+      "id": 80,
       "link": [18, 17],
       "name": "Spike Tank",
       "requires": [
@@ -1029,6 +1031,7 @@
       ]
     },
     {
+      "id": 81,
       "link": [18, 17],
       "name": "Spike Dodge",
       "requires": [
@@ -1087,6 +1090,7 @@
       ]
     },
     {
+      "id": 82,
       "link": [19, 18],
       "name": "Orange Pegs Down",
       "requires": [
@@ -1277,5 +1281,5 @@
       "devNote": ["FIXME: Consider a high-level hammer kill."]
     }
   ],
-  "nextStratId": 79
+  "nextStratId": 83
 }
