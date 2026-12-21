@@ -220,6 +220,17 @@
       "name": "Base",
       "world": "any",
       "requires": []
+    },
+    {
+      "link": [4, 4],
+      "name": "Fake Flippers",
+      "world": "any",
+      "requires": [
+        "canFakeFlippers"
+      ],
+      "exitState": {
+        "leaveNormally": {}
+      }
     }
   ],
   "nextStratId": 9

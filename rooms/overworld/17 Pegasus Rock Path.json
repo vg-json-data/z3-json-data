@@ -223,6 +223,17 @@
       ]
     },
     {
+      "link": [1, 3],
+      "name": "Fake Flippers",
+      "world": "any",
+      "requires": [
+        "canFakeFlippers"
+      ],
+      "exitState": {
+        "leaveNormally": {}
+      }
+    },
+    {
       "id": 8,
       "link": [2, 1],
       "name": "Base - Lure or Tank",

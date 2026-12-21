@@ -51,8 +51,8 @@
       },
       {
         "supported": {
-          "horizontal-water-land": [6, 3],
-          "horizontal-water-land-v3": [6, 3]
+          "horizontal-water-land": [9, 3],
+          "horizontal-water-land-v3": [9, 3]
         },
         "default": "horizontal-water-land-v3",
         "priority": ["horizontal-water-land-v3"]
@@ -248,8 +248,7 @@
       "world": "both",
       "mirrorPoint": false,
       "transitions": [
-        {"edge": "north", "span": [51.5, 54.5], "terrain": "water"},
-        {"edge": "east", "span": [50.5, 53.5], "terrain": "water"}
+        {"edge": "north", "span": [51.5, 54.5], "terrain": "water"}
       ],
       "whirlpools": [
         {
@@ -282,6 +281,15 @@
       "id": 8,
       "name": "Lake Hylia Small Island",
       "world": "both"
+    },
+    {
+      "id": 9,
+      "name": "Water Southeast",
+      "world": "both",
+      "mirrorPoint": false,
+      "transitions": [
+        {"edge": "east", "span": [50.5, 53.5], "terrain": "water"}
+      ]
     }
   ],
   "items": [
@@ -401,13 +409,24 @@
     },
     {
       "id": 9,
-      "link": [3, 6],
+      "link": [3, 9],
       "name": "Base",
       "world": "any",
       "requires": [
         "h_jumpOffLedge",
         "Flippers"
       ]
+    },
+    {
+      "link": [3, 9],
+      "name": "Fake Flippers",
+      "world": "any",
+      "requires": [
+        "canFakeFlippers"
+      ],
+      "exitState": {
+        "leaveNormally": {}
+      }
     },
     {
       "id": 10,
@@ -506,6 +525,12 @@
       ]
     },
     {
+      "link": [6, 9],
+      "name": "Base",
+      "world": "any",
+      "requires": []
+    },
+    {
       "id": 20,
       "link": [7, 6],
       "name": "Base",
@@ -551,6 +576,12 @@
       "world": "light",
       "requires": [],
       "collectsItems": [1]
+    },
+    {
+      "link": [9, 6],
+      "name": "Base",
+      "world": "any",
+      "requires": []
     }
   ],
   "nextStratId": 25

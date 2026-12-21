@@ -26,7 +26,7 @@
     "east": [
       {
         "supported": {
-          "horizontal-water-land": [3, 2]
+          "horizontal-water-land": [5, 2]
         },
         "default": "horizontal-water-land"
       }
@@ -112,24 +112,11 @@
     },
     {
       "id": 3,
-      "name": "River",
+      "name": "River South",
       "world": "both",
       "mirrorPoint": false,
       "transitions": [
-        {"edge": "east", "span": [8.5, 10], "terrain": "water"},
         {"edge": "south", "span": [18.5, 20.5], "terrain": "water"}
-      ],
-      "whirlpools": [
-        {
-          "id": 1,
-          "name": "Fairy's River Bend Whirlpool",
-          "world": "light"
-        },
-        {
-          "id": 2,
-          "name": "Dark River Bend Whirlpool",
-          "world": "dark"
-        }
       ]
     },
     {
@@ -142,6 +129,27 @@
           "id": 2,
           "name": "North Great Fairy Drop Entrance",
           "world": "light"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "River East",
+      "world": "both",
+      "mirrorPoint": false,
+      "transitions": [
+        {"edge": "east", "span": [8.5, 10], "terrain": "water"}
+      ],
+      "whirlpools": [
+        {
+          "id": 1,
+          "name": "Fairy's River Bend Whirlpool",
+          "world": "light"
+        },
+        {
+          "id": 2,
+          "name": "Dark River Bend Whirlpool",
+          "world": "dark"
         }
       ]
     }
@@ -214,6 +222,17 @@
       ]
     },
     {
+      "link": [2, 5],
+      "name": "Fake Flippers",
+      "world": "any",
+      "requires": [
+        "canFakeFlippers"
+      ],
+      "exitState": {
+        "leaveNormally": {}
+      }
+    },
+    {
       "id": 7,
       "link": [3, 1],
       "name": "Base",
@@ -272,6 +291,18 @@
       "link": [3, 2],
       "name": "Base",
       "world": "dark",
+      "requires": []
+    },
+    {
+      "link": [3, 5],
+      "name": "Base",
+      "world": "any",
+      "requires": []
+    },
+    {
+      "link": [5, 3],
+      "name": "Base",
+      "world": "any",
       "requires": []
     }
   ],
