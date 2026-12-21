@@ -222,6 +222,7 @@
       ]
     },
     {
+      "id": 12,
       "link": [2, 5],
       "name": "Fake Flippers",
       "world": "any",
@@ -294,17 +295,19 @@
       "requires": []
     },
     {
+      "id": 13,
       "link": [3, 5],
       "name": "Base",
       "world": "any",
       "requires": []
     },
     {
+      "id": 14,
       "link": [5, 3],
       "name": "Base",
       "world": "any",
       "requires": []
     }
   ],
-  "nextStratId": 12
+  "nextStratId": 15
 }

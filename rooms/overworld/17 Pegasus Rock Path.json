@@ -223,6 +223,7 @@
       ]
     },
     {
+      "id": 12,
       "link": [1, 3],
       "name": "Fake Flippers",
       "world": "any",
@@ -312,5 +313,5 @@
       ]
     }
   ],
-  "nextStratId": 12
+  "nextStratId": 13
 }
