@@ -598,7 +598,7 @@
     {
       "id": 13,
       "link": [3, 8],
-      "name": "Base",
+      "name": "Blue Pegs Down",
       "requires": [
         {"obstaclesCleared": ["Blue Pegs Down"]},
         {"unlockDoor": 3}
