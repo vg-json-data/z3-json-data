@@ -323,6 +323,32 @@
           "detailNote": [
             "To set up fake flippers, a Bomb, enemy damage, or bonk can be used to normalize Link's position against the transition, but is not required.",
             "Transitioning right-to-left has a 2-pixel window, making it more lenient than left-to-right, which requires an exact pixel."
+          ],
+          "extensionTechs": [
+            {
+              "id": 17,
+              "name": "canAncillaOverload",
+              "techRequires": [
+                "canFakeFlippers"
+              ],
+              "otherRequires": [],
+              "note": [
+                "Fire 3 arrows into a nearby wall, lay 2 bombs, then hop into deep water to swim without Flippers.",
+                "Having 5 ancilla slots filled bypasses the splash which normally checks if Link has Flippers."
+              ],
+              "detailNote": [
+                "If Red Cane is available, it can be used to create a block beforehand to make the trick easier.",
+                "Other items could be used instead of arrows or bombs, but are not expected in this tech.",
+                "In some cases the trick may fail due to the 'ancilla search index' being too high, allowing the splash to despawn an arrow.",
+                "Repeating the trick should make it eventually succeed;",
+                "alternatively the ancilla search index can be zeroed beforehand by pressing Y three times in rapid succession to place bombs in the water,",
+                "where the third placement will not consume a bomb."
+              ],
+              "devNote": [
+                "FIXME: Include other item combinations, possibly as a higher/separate tech.",
+                "Use of this tech should be paired with item requirements, usually through h_ancillaOverload helper."
+              ]
+            }
           ]
         }
       ]

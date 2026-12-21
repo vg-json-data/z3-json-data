@@ -78,7 +78,8 @@
       "name": "Base",
       "requires": [
         "Flippers"
-      ]
+      ],
+      "devNote": ["FIXME: an ancilla overload strat is possible here."]
     },
     {
       "id": 5,

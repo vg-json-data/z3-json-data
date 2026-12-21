@@ -142,7 +142,7 @@ The randomizer applies these rules automatically when traversing the correspondi
 | Exit Chris Houlihan Room (No Moon Pearl) | Keeps the current form. | `free` |
 | Exit Chris Houlihan Room (Moon Pearl) | Becomes Link. | `recheckLinkState` |
 
-Fake worlds, Fake Flippers, Dungeon Bunny Revival, and drops that land in deep water are deferred until a route needs them.
+Fake worlds, Dungeon Bunny Revival, and drops that land in deep water are deferred until a route needs them.
 
 Note that a "Damage Knockback" can deal zero damage, such as from a Thief, and it does not include damage that has no knockback, such as floor spikes.
 
