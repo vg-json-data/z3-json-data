@@ -600,6 +600,7 @@
       "link": [3, 8],
       "name": "Base",
       "requires": [
+        {"obstaclesCleared": ["Blue Pegs Down"]},
         {"unlockDoor": 3}
       ]
     },
@@ -992,6 +993,13 @@
       ]
     },
     {
+      "link": [17, 16],
+      "name": "Base",
+      "requires": [
+        "Lamp"
+      ]
+    },
+    {
       "id": 58,
       "link": [17, 18],
       "name": "Spike Tank",
@@ -1003,6 +1011,25 @@
     {
       "id": 59,
       "link": [17, 18],
+      "name": "Spike Dodge",
+      "requires": [
+        "Lamp",
+        {"combatProficiency": 3}
+      ],
+      "note": [
+        "Get in the second lane, when the spike moved right past Link, quickly move to the third or fourth lane."
+      ]
+    },
+    {
+      "link": [18, 17],
+      "name": "Spike Tank",
+      "requires": [
+        "Lamp",
+        {"damage": {"enemy": "Spike Block", "count": 1}}
+      ]
+    },
+    {
+      "link": [18, 17],
       "name": "Spike Dodge",
       "requires": [
         "Lamp",
@@ -1053,6 +1080,14 @@
     {
       "id": 63,
       "link": [18, 19],
+      "name": "Orange Pegs Down",
+      "requires": [
+        "Lamp",
+        {"obstaclesNotCleared": ["Blue Pegs Down"]}
+      ]
+    },
+    {
+      "link": [19, 18],
       "name": "Orange Pegs Down",
       "requires": [
         "Lamp",
