@@ -311,7 +311,7 @@
           "name": "canFakeFlippers",
           "techRequires": [],
           "otherRequires": [
-            "h_jumpOffLedge"
+            "useYItems"
           ],
           "note": [
             "Position Link next to a transition, and hop into deep water while holding the direction to immediately trigger the transition.",
@@ -323,6 +323,33 @@
           "detailNote": [
             "To set up fake flippers, a Bomb, enemy damage, or bonk can be used to normalize Link's position against the transition, but is not required.",
             "Transitioning right-to-left has a 2-pixel window, making it more lenient than left-to-right, which requires an exact pixel."
+          ],
+          "devNote": ["FIXME: Fake flippers is possible while bunny if there is no ledge to hop off, such as the Great Swamp Lake, which would be useful if whirlpool locations were randomized."],
+          "extensionTechs": [
+            {
+              "id": 17,
+              "name": "canAncillaOverloadFakeFlippers",
+              "techRequires": [
+                "canFakeFlippers"
+              ],
+              "otherRequires": [],
+              "note": [
+                "Fire 3 arrows into a nearby wall, lay 2 bombs, then hop into deep water to swim without Flippers.",
+                "Having 5 ancilla slots filled bypasses the splash which normally checks if Link has Flippers."
+              ],
+              "detailNote": [
+                "If Red Cane is available, it can be used to create a block beforehand to make the trick easier.",
+                "Other items could be used instead of arrows or bombs, but are not expected in this tech.",
+                "In some cases the trick may fail due to the 'ancilla search index' being too high, allowing the splash to despawn an arrow.",
+                "Various methods are possible to resolve this, including repeating the trick until it eventually succeeds,",
+                "or zeroing the ancilla search index beforehand by pressing Y three times in rapid succession to place bombs in the water,",
+                "where the third placement will not consume a bomb."
+              ],
+              "devNote": [
+                "FIXME: Include other item combinations, possibly as a higher/separate tech.",
+                "Use of this tech should be paired with item requirements, usually through h_ancillaOverload helper."
+              ]
+            }
           ]
         }
       ]

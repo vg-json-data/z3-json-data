@@ -195,6 +195,29 @@
       ]
     },
     {
+      "id": 9,
+      "link": [2, 4],
+      "name": "Fake Flippers",
+      "world": "any",
+      "requires": [
+        "canFakeFlippers"
+      ],
+      "exitState": {
+        "leaveNormally": {}
+      },
+      "devNote": [
+        "FIXME: Fake flippers is possible here while bunny, which would be useful if whirlpool locations were randomized."
+      ]
+    },
+    {
+      "link": [2, 4],
+      "name": "Ancilla Overload - Fake Flippers",
+      "world": "any",
+      "requires": [
+        "h_ancillaOverload"
+      ]
+    },
+    {
       "id": 6,
       "link": [3, 2],
       "name": "Base",
@@ -220,18 +243,6 @@
       "name": "Base",
       "world": "any",
       "requires": []
-    },
-    {
-      "id": 9,
-      "link": [4, 4],
-      "name": "Fake Flippers",
-      "world": "any",
-      "requires": [
-        "canFakeFlippers"
-      ],
-      "exitState": {
-        "leaveNormally": {}
-      }
     }
   ],
   "nextStratId": 10

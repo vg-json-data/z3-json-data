@@ -227,6 +227,14 @@
       ]
     },
     {
+      "link": [2, 3],
+      "name": "Ancilla Overload - Fake Flippers",
+      "world": "light",
+      "requires": [
+        "h_ancillaOverload"
+      ]
+    },
+    {
       "id": 7,
       "link": [2, 4],
       "name": "Base",
@@ -236,13 +244,22 @@
       ]
     },
     {
+      "link": [2, 4],
+      "name": "Ancilla Overload - Fake Flippers",
+      "world": "any",
+      "requires": [
+        "h_ancillaOverload"
+      ]
+    },
+    {
       "id": 8,
       "link": [3, 2],
       "name": "Base",
       "world": "light",
       "requires": [
         "Flippers"
-      ]
+      ],
+      "devNote": ["FIXME: Ancilla overload and/or waterwalking can be possible here."]
     },
     {
       "id": 9,

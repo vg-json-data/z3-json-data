@@ -286,6 +286,14 @@
       "note": [
         "In the vanilla game this requires Lamp. Randomizers may wish to remove that requirement."
       ]
+    },
+    {
+      "name": "h_ancillaOverload",
+      "requires": [
+        "canAncillaOverloadFakeFlippers",
+        {"arrows": 3},
+        {"bombs": 2}
+      ]
     }
   ]
 }

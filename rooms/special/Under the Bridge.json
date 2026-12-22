@@ -42,7 +42,8 @@
       "name": "Base",
       "requires": [
         "Flippers"
-      ]
+      ],
+      "devNote": ["FIXME: a fake flippers strat is possible here."]
     },
     {
       "id": 3,

@@ -145,10 +145,18 @@
     {
       "id": 2,
       "link": [1, 2],
-      "name": "Base - Swim",
+      "name": "Base",
       "world": "any",
       "requires": [
         "Flippers"
+      ]
+    },
+    {
+      "link": [1, 2],
+      "name": "Ancilla Overload - Fake Flippers",
+      "world": "any",
+      "requires": [
+        "h_ancillaOverload"
       ]
     },
     {

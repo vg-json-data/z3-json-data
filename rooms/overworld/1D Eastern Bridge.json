@@ -218,16 +218,6 @@
       "requires": []
     },
     {
-      "id": 7,
-      "link": [1, 4],
-      "name": "Base",
-      "world": "dark",
-      "requires": [
-        "h_jumpOffLedge",
-        "Flippers"
-      ]
-    },
-    {
       "id": 19,
       "link": [1, 5],
       "name": "Base",
@@ -235,6 +225,15 @@
       "requires": [
         "h_jumpOffLedge",
         "Flippers"
+      ]
+    },
+    {
+      "link": [1, 5],
+      "name": "Ancilla Overload - Fake Flippers",
+      "world": "any",
+      "requires": [
+        "h_jumpOffLedge",
+        "h_ancillaOverload"
       ]
     },
     {
@@ -304,6 +303,15 @@
       "requires": [
         "h_jumpOffLedge",
         "Flippers"
+      ]
+    },
+    {
+      "link": [2, 4],
+      "name": "Ancilla Overload - Fake Flippers",
+      "world": "any",
+      "requires": [
+        "h_jumpOffLedge",
+        "h_ancillaOverload"
       ]
     },
     {
@@ -393,13 +401,29 @@
       ]
     },
     {
-      "id": 20,
-      "link": [3, 5],
-      "name": "Base",
+      "link": [3, 4],
+      "name": "Ancilla Overload - Fake Flippers",
       "world": "any",
       "requires": [
         "h_jumpOffLedge",
+        "h_ancillaOverload"
+      ]
+    },
+    {
+      "id": 20,
+      "link": [3, 5],
+      "name": "Base",
+      "world": "light",
+      "requires": [
         "Flippers"
+      ]
+    },
+    {
+      "link": [3, 5],
+      "name": "Ancilla Overload - Fake Flippers",
+      "world": "light",
+      "requires": [
+        "h_ancillaOverload"
       ]
     },
     {
@@ -413,7 +437,7 @@
       "id": 22,
       "link": [5, 3],
       "name": "Base",
-      "world": "any",
+      "world": "light",
       "requires": []
     },
     {
