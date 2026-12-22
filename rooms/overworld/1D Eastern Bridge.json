@@ -228,6 +228,7 @@
       ]
     },
     {
+      "id": 24,
       "link": [1, 5],
       "name": "Ancilla Overload - Fake Flippers",
       "world": "any",
@@ -306,6 +307,7 @@
       ]
     },
     {
+      "id": 25,
       "link": [2, 4],
       "name": "Ancilla Overload - Fake Flippers",
       "world": "any",
@@ -401,6 +403,7 @@
       ]
     },
     {
+      "id": 26,
       "link": [3, 4],
       "name": "Ancilla Overload - Fake Flippers",
       "world": "any",
@@ -419,6 +422,7 @@
       ]
     },
     {
+      "id": 27,
       "link": [3, 5],
       "name": "Ancilla Overload - Fake Flippers",
       "world": "light",
@@ -448,5 +452,5 @@
       "requires": []
     }
   ],
-  "nextStratId": 24
+  "nextStratId": 28
 }
