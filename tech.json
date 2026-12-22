@@ -327,7 +327,7 @@
           "extensionTechs": [
             {
               "id": 17,
-              "name": "canAncillaOverload",
+              "name": "canAncillaOverloadFakeFlippers",
               "techRequires": [
                 "canFakeFlippers"
               ],

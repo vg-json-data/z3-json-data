@@ -290,7 +290,7 @@
     {
       "name": "h_ancillaOverload",
       "requires": [
-        "canAncillaOverload",
+        "canAncillaOverloadFakeFlippers",
         {"arrows": 3},
         {"bombs": 2}
       ]

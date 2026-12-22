@@ -228,7 +228,7 @@
     },
     {
       "link": [2, 3],
-      "name": "Ancilla Overload",
+      "name": "Ancilla Overload - Fake Flippers",
       "world": "light",
       "requires": [
         "h_ancillaOverload"
@@ -245,7 +245,7 @@
     },
     {
       "link": [2, 4],
-      "name": "Ancilla Overload",
+      "name": "Ancilla Overload - Fake Flippers",
       "world": "any",
       "requires": [
         "h_ancillaOverload"

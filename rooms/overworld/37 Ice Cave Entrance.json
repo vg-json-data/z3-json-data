@@ -283,7 +283,7 @@
     },
     {
       "link": [1, 2],
-      "name": "Ancilla Overload",
+      "name": "Ancilla Overload - Fake Flippers",
       "world": "any",
       "requires": [
         "h_ancillaOverload"

@@ -229,7 +229,7 @@
     },
     {
       "link": [1, 5],
-      "name": "Ancilla Overload",
+      "name": "Ancilla Overload - Fake Flippers",
       "world": "any",
       "requires": [
         "h_jumpOffLedge",
@@ -307,7 +307,7 @@
     },
     {
       "link": [2, 4],
-      "name": "Ancilla Overload",
+      "name": "Ancilla Overload - Fake Flippers",
       "world": "any",
       "requires": [
         "h_jumpOffLedge",
@@ -402,7 +402,7 @@
     },
     {
       "link": [3, 4],
-      "name": "Ancilla Overload",
+      "name": "Ancilla Overload - Fake Flippers",
       "world": "any",
       "requires": [
         "h_jumpOffLedge",
@@ -420,7 +420,7 @@
     },
     {
       "link": [3, 5],
-      "name": "Ancilla Overload",
+      "name": "Ancilla Overload - Fake Flippers",
       "world": "light",
       "requires": [
         "h_ancillaOverload"
