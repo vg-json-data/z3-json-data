@@ -204,6 +204,24 @@
       ]
     },
     {
+      "link": [1, 3],
+      "name": "Ancilla Overload",
+      "world": "light",
+      "requires": [
+        "h_ancillaOverload"
+      ]
+    },
+    {
+      "link": [1, 3],
+      "name": "Ancilla Overload",
+      "world": "dark",
+      "requires": [
+        "h_jumpOffLedge",
+        "h_ancillaOverload"
+      ],
+      "devNote": ["FIXME: a fake flippers strat is possible here with a bomb."]
+    },
+    {
       "id": 5,
       "link": [1, 4],
       "name": "Base - Bush",
@@ -222,11 +240,20 @@
       ]
     },
     {
+      "link": [2, 3],
+      "name": "Ancilla Overload",
+      "world": "any",
+      "requires": [
+        "h_ancillaOverload"
+      ]
+    },
+    {
       "id": 12,
       "link": [2, 5],
       "name": "Fake Flippers",
       "world": "any",
       "requires": [
+        "h_jumpOffLedge",
         "canFakeFlippers"
       ],
       "exitState": {

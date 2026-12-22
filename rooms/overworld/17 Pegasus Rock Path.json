@@ -228,6 +228,7 @@
       "name": "Fake Flippers",
       "world": "any",
       "requires": [
+        "h_jumpOffLedge",
         "canFakeFlippers"
       ],
       "exitState": {

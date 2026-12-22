@@ -361,7 +361,7 @@
       "id": 4,
       "link": [1, 6],
       "name": "Base",
-      "world": "any",
+      "world": "light",
       "requires": [
         "Flippers"
       ]
@@ -377,12 +377,37 @@
       ]
     },
     {
+      "link": [1, 6],
+      "name": "Ancilla Overload",
+      "world": "light",
+      "requires": [
+        "h_ancillaOverload"
+      ]
+    },
+    {
+      "link": [1, 6],
+      "name": "Ancilla Overload",
+      "world": "dark",
+      "requires": [
+        "h_jumpOffLedge",
+        "h_ancillaOverload"
+      ]
+    },
+    {
       "id": 6,
       "link": [2, 6],
       "name": "Base",
       "world": "any",
       "requires": [
         "Flippers"
+      ]
+    },
+    {
+      "link": [2, 6],
+      "name": "Ancilla Overload",
+      "world": "any",
+      "requires": [
+        "h_ancillaOverload"
       ]
     },
     {
@@ -423,11 +448,21 @@
       "name": "Fake Flippers",
       "world": "any",
       "requires": [
+        "h_jumpOffLedge",
         "canFakeFlippers"
       ],
       "exitState": {
         "leaveNormally": {}
       }
+    },
+    {
+      "link": [3, 9],
+      "name": "Ancilla Overload",
+      "world": "any",
+      "requires": [
+        "h_jumpOffLedge",
+        "h_ancillaOverload"
+      ]
     },
     {
       "id": 10,
@@ -481,6 +516,15 @@
       ]
     },
     {
+      "link": [4, 6],
+      "name": "Ancilla Overload",
+      "world": "any",
+      "requires": [
+        "h_jumpOffLedge",
+        "h_ancillaOverload"
+      ]
+    },
+    {
       "id": 15,
       "link": [5, 4],
       "name": "Base",
@@ -521,8 +565,7 @@
         ]}
       ],
       "devNote": [
-        "FIXME: It looks like fake flippers wont let Link stand on the shallow water to teleport. Double check this.",
-        "If that's not the case, then the whirlpool logic needs to be checked, since its surrounded by shallow water."
+        "This requires Flippers, since fake flippers won't let Link stand on the shallow water to teleport."
       ]
     },
     {
@@ -539,6 +582,14 @@
       "world": "light",
       "requires": [
         "Flippers"
+      ]
+    },
+    {
+      "link": [7, 6],
+      "name": "Ancilla Overload",
+      "world": "light",
+      "requires": [
+        "h_ancillaOverload"
       ]
     },
     {

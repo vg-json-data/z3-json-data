@@ -282,6 +282,14 @@
       ]
     },
     {
+      "link": [1, 2],
+      "name": "Ancilla Overload",
+      "world": "any",
+      "requires": [
+        "h_ancillaOverload"
+      ]
+    },
+    {
       "id": 7,
       "link": [1, 3],
       "name": "Base - Already Bombed",

@@ -195,6 +195,26 @@
       ]
     },
     {
+      "id": 9,
+      "link": [2, 4],
+      "name": "Fake Flippers",
+      "world": "any",
+      "requires": [
+        "canFakeFlippers"
+      ],
+      "exitState": {
+        "leaveNormally": {}
+      }
+    },
+    {
+      "link": [2, 4],
+      "name": "Ancilla Overload",
+      "world": "any",
+      "requires": [
+        "h_ancillaOverload"
+      ]
+    },
+    {
       "id": 6,
       "link": [3, 2],
       "name": "Base",
@@ -220,18 +240,6 @@
       "name": "Base",
       "world": "any",
       "requires": []
-    },
-    {
-      "id": 9,
-      "link": [4, 4],
-      "name": "Fake Flippers",
-      "world": "any",
-      "requires": [
-        "canFakeFlippers"
-      ],
-      "exitState": {
-        "leaveNormally": {}
-      }
     }
   ],
   "nextStratId": 10
