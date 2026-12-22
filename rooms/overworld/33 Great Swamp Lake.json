@@ -204,7 +204,10 @@
       ],
       "exitState": {
         "leaveNormally": {}
-      }
+      },
+      "devNote": [
+        "FIXME: Fake flippers is possible here while bunny, which would be useful if whirlpool locations were randomized."
+      ]
     },
     {
       "link": [2, 4],

@@ -311,7 +311,7 @@
           "name": "canFakeFlippers",
           "techRequires": [],
           "otherRequires": [
-            "h_jumpOffLedge"
+            "useYItems"
           ],
           "note": [
             "Position Link next to a transition, and hop into deep water while holding the direction to immediately trigger the transition.",
@@ -324,6 +324,7 @@
             "To set up fake flippers, a Bomb, enemy damage, or bonk can be used to normalize Link's position against the transition, but is not required.",
             "Transitioning right-to-left has a 2-pixel window, making it more lenient than left-to-right, which requires an exact pixel."
           ],
+          "devNote": ["FIXME: Fake flippers is possible while bunny if there is no ledge to hop off, such as the Great Swamp Lake, which would be useful if whirlpool locations were randomized."],
           "extensionTechs": [
             {
               "id": 17,
