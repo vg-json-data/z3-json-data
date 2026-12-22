@@ -210,6 +210,7 @@
       ]
     },
     {
+      "id": 10,
       "link": [2, 4],
       "name": "Ancilla Overload - Fake Flippers",
       "world": "any",
@@ -245,5 +246,5 @@
       "requires": []
     }
   ],
-  "nextStratId": 10
+  "nextStratId": 11
 }
