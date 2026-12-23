@@ -395,9 +395,7 @@
           "entranceID": 12
         }
       },
-      "note": [
-        "Use an enemy to knock Link into the entrance."
-      ]
+      "note": ["Use an enemy to knock Link into the entrance."]
     },
     {
       "link": [1, 1],
@@ -407,16 +405,14 @@
         {"or": [
           {"damage": {"enemy": "Thief", "count": 1}},
           {"damage": {"enemy": "Taros (Blue)", "count": 1}}
-        ]}        
+        ]}
       ],
       "exitState": {
         "recoil": {
           "entranceID": 13
         }
       },
-      "note": [
-        "Use an enemy to knock Link into the entrance."
-      ]
+      "note": ["Use an enemy to knock Link into the entrance."]
     },
     {
       "id": 4,
@@ -452,16 +448,14 @@
         {"or": [
           {"damage": {"enemy": "Thief", "count": 1}},
           {"damage": {"enemy": "Taros (Blue)", "count": 1}}
-        ]}        
+        ]}
       ],
       "exitState": {
         "recoil": {
           "entranceID": 14
         }
       },
-      "note": [
-        "Use an enemy to knock Link into the entrance."
-      ]
+      "note": ["Use an enemy to knock Link into the entrance."]
     },
     {
       "id": 7,

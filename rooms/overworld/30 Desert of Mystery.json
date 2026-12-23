@@ -803,11 +803,11 @@
         {"damage": {"enemy": "Dacto", "count": 1}}
       ],
       "exitState": {
-        "recoil": {"entranceID": 6}
+        "recoil": {
+          "entranceID": 6
+        }
       },
-      "note": [
-        "Lure a Dacto and use it to knock Link into the entrance."
-      ]
+      "note": ["Lure a Dacto and use it to knock Link into the entrance."]
     }
   ],
   "nextStratId": 41

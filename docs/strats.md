@@ -302,7 +302,11 @@ The connection used depends on the state. For an `event` state, an `entranceStat
 Use a `recoil` exit state when a strat uses an overworld entrance while Link is taking recoil. The strat includes whatever is needed to take the recoil and reach the entrance, and `entranceID` identifies an entrance on the `"to"` node of its `link`:
 
 ```json
-"exitState": {"recoil": {"entranceID": 1}}
+"exitState": {
+  "recoil": {
+    "entranceID": 1
+  }
+}
 ```
 
 `recoil` is only an `exitState`, and only for overworld rooms. It requires no paired `entranceState`. Instead, the randomizer implicitly applies `"bunnyToSuperbunny"` on arrival if the destination [door](rooms.md#door) has `"recoilSuperbunny": true` and the `canRecoilSuperbunny` tech is enabled. Otherwise, the entrance behaves normally. The strat does not need to list the tech in its `requires`.

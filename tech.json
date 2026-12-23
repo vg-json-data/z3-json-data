@@ -276,7 +276,9 @@
             {
               "id": 18,
               "name": "canRecoilSuperbunny",
-              "techRequires": ["canSuperbunny"],
+              "techRequires": [
+                "canSuperbunny"
+              ],
               "otherRequires": [],
               "note": [
                 "Using an enemy to knock Link into an entrance, while in Bunny form, which may cause him to become Superbunny on the other side."
