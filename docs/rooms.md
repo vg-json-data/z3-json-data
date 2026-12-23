@@ -188,9 +188,12 @@ A `door` is an endpoint of a two-way connection between the underworld and overw
 {
   "id": 1,
   "name": "Entrance",
-  "nodeType": "door"
+  "nodeType": "door",
+  "recoilSuperbunny": true
 }
 ```
+
+Every door has `recoilSuperbunny`, which indicates whether entering through it while taking recoil converts normal bunny to Superbunny. See [Strats: Recoil](strats.md#recoil). The value is `true` if the starting horizontal camera scroll in the door's ROM entrance record has a low byte of zero. It is `false` for doors that are not reached through a ROM entrance record.
 
 ### Drop
 

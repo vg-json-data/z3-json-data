@@ -794,6 +794,20 @@
       "name": "Base",
       "world": "dark",
       "requires": []
+    },
+    {
+      "link": [11, 11],
+      "name": "Enter Mire Shed with Recoil",
+      "world": "dark",
+      "requires": [
+        {"damage": {"enemy": "Dacto", "count": 1}}
+      ],
+      "exitState": {
+        "recoil": {
+          "entranceID": 6
+        }
+      },
+      "note": ["Lure a Dacto and use it to knock Link into the entrance."]
     }
   ],
   "nextStratId": 41

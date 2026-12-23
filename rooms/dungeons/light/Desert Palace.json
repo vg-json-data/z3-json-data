@@ -36,19 +36,22 @@
       "id": 1,
       "name": "Main Entrance",
       "subArea": "First Section",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": false
     },
     {
       "id": 2,
       "name": "West Exit",
       "subArea": "First Section",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": true
     },
     {
       "id": 3,
       "name": "East Exit",
       "subArea": "First Section",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": true
     },
     {
       "id": 4,
@@ -60,7 +63,8 @@
       "id": 5,
       "name": "Dungeon's Second Half Entrance",
       "subArea": "Second Section - First Floor",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": true
     },
     {
       "id": 6,

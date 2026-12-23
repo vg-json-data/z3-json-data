@@ -42,7 +42,8 @@
       "id": 1,
       "name": "First Section Main Entrance",
       "subArea": "First Section",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": true
     },
     {
       "id": 2,
@@ -84,7 +85,8 @@
       "id": 8,
       "name": "Second Section East Entrance",
       "subArea": "Second Section",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": true
     },
     {
       "id": 9,
@@ -102,7 +104,8 @@
       "id": 11,
       "name": "Second Section West Entrance",
       "subArea": "Second Section",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": true
     },
     {
       "id": 12,
@@ -114,7 +117,8 @@
       "id": 13,
       "name": "Final Section Entrance",
       "subArea": "Final Section",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": true
     },
     {
       "id": 14,

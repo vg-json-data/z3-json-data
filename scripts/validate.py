@@ -500,11 +500,11 @@ def validate_room(path, document, references, errors):
             if node is not None and state["entranceID"] in indices["entrances"]:
                 if not any(entrance["id"] == state["entranceID"] for entrance in node[2].get("entrances", [])):
                     _record(errors, path, display_path(document, entrance_location),
-                            "event entrance does not belong to the strat endpoint node")
+                            f"{kind} entrance does not belong to the strat endpoint node")
                 world = strat.get("fromWorld" if link_index == 0 else "toWorld", strat.get("world"))
                 if world in {"light", "dark"} and indices["entrances"][state["entranceID"]][2]["world"] != world:
                     _record(errors, path, display_path(document, entrance_location),
-                            f"event entrance is not in {world} world")
+                            f"{kind} entrance is not in {world} world")
 
 
 def validate_definitions(path, document, references, errors):
@@ -519,11 +519,15 @@ def validate_definitions(path, document, references, errors):
         for i, helper in enumerate(document["helpers"]):
             validate_requirements(path, document, helper["requires"], ["helpers", i, "requires"], references, errors)
     elif path == ROOT / "tech.json":
+        tech_ids = {}
         for i, category in enumerate(document["techCategories"]):
             for tech, location in walk_techs(category["techs"], ["techCategories", i, "techs"]):
+                index_definition(tech_ids, tech["id"], tech, path, document, location + ["id"], errors)
                 for field in ["techRequires", "otherRequires"]:
                     validate_requirements(path, document, tech.get(field, []),
                                           location + [field], references, errors)
+        if document["nextTechId"] <= max(tech_ids, default=0):
+            _record(errors, path, "/nextTechId", "must be greater than all existing tech IDs")
     elif path.parent == ROOT / "enemies":
         for i, enemy in enumerate(document["enemies"]):
             for j, attack in enumerate(enemy.get("attacks", [])):

@@ -16,12 +16,14 @@
       "id": 1,
       "name": "Front Entrance",
       "spawnPoint": "mountainCave",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": true
     },
     {
       "id": 2,
       "name": "Back Entrance",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": false
     }
   ],
   "strats": [

@@ -32,7 +32,8 @@
       "id": 1,
       "name": "Main Entrance",
       "subArea": "Lower Section",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": false
     },
     {
       "id": 2,

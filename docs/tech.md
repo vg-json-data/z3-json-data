@@ -32,6 +32,8 @@ The top-level `techCategories` array groups related techs for organization and p
 - `description`: The purpose of the category.
 - `techs`: The tech definitions in the category.
 
+The top-level `nextTechId` is the next tech ID to assign, greater than every existing tech ID. When adding a tech, use this value as its `id` and then increment `nextTechId`. IDs are never reused, even when techs are deleted.
+
 Every tech has an integer `id` unique within `tech.json` and a `name` used by logical requirements. Optional `note` and `detailNote` arrays provide player-facing explanations, while `devNote` provides contributor-facing implementation details.
 
 ## Tiered Techs

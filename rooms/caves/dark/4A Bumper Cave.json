@@ -15,12 +15,14 @@
     {
       "id": 1,
       "name": "Lower Entrance",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": false
     },
     {
       "id": 2,
       "name": "Upper Exit",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": true
     }
   ],
   "strats": [

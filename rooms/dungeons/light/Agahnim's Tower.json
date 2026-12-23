@@ -31,6 +31,7 @@
       "name": "Main Entrance",
       "subArea": "Lower Section",
       "nodeType": "door",
+      "recoilSuperbunny": true,
       "note": ["Note that this dungeon's entrance is on floor 2F"]
     },
     {

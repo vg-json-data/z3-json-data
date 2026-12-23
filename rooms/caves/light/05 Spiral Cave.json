@@ -19,12 +19,14 @@
     {
       "id": 1,
       "name": "Spiral Cave (Top)",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": true
     },
     {
       "id": 2,
       "name": "Spiral Cave (Bottom)",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": true
     },
     {
       "id": 3,

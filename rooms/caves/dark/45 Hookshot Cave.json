@@ -19,12 +19,14 @@
     {
       "id": 1,
       "name": "Hookshot Cave Exit (South)",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": true
     },
     {
       "id": 2,
       "name": "Hookshot Cave Exit (North)",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": true
     },
     {
       "id": 3,
