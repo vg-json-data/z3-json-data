@@ -3,7 +3,7 @@
   "$id": "z3-tech.schema.json",
   "type": "object",
   "description": "Techniques and proficiency tiers used by Link to the Past logic.",
-  "required": ["techCategories"],
+  "required": ["techCategories", "nextTechId"],
   "additionalProperties": false,
   "properties": {
     "$schema": {
@@ -122,6 +122,11 @@
           }
         }
       }
+    },
+    "nextTechId": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Next tech ID to assign; must be greater than all existing tech IDs."
     }
   }
 }

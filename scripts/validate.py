@@ -519,11 +519,15 @@ def validate_definitions(path, document, references, errors):
         for i, helper in enumerate(document["helpers"]):
             validate_requirements(path, document, helper["requires"], ["helpers", i, "requires"], references, errors)
     elif path == ROOT / "tech.json":
+        tech_ids = {}
         for i, category in enumerate(document["techCategories"]):
             for tech, location in walk_techs(category["techs"], ["techCategories", i, "techs"]):
+                index_definition(tech_ids, tech["id"], tech, path, document, location + ["id"], errors)
                 for field in ["techRequires", "otherRequires"]:
                     validate_requirements(path, document, tech.get(field, []),
                                           location + [field], references, errors)
+        if document["nextTechId"] <= max(tech_ids, default=0):
+            _record(errors, path, "/nextTechId", "must be greater than all existing tech IDs")
     elif path.parent == ROOT / "enemies":
         for i, enemy in enumerate(document["enemies"]):
             for j, attack in enumerate(enemy.get("attacks", [])):
