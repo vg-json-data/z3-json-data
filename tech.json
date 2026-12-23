@@ -255,18 +255,15 @@
           "techRequires": [],
           "otherRequires": [],
           "note": [
-            "Become a Superbunny in one of several possible ways:",
-            "1) buying an item from a shop,",
-            "2) falling through a hole that leads you to the underworld or from the underworld to a lower floor, or",
-            "3) depending on the destination, using an overworld entrance while taking recoil.",
+            "Become a Superbunny using basic methods:",
+            "1) falling through a hole into the underworld or within the underworld,",
+            "2) collecting an item overhead, e.g. from an NPC or shop purchase.",
             "Superbunny is a fairly fragile character state which has more abilities than a normal bunny.",
             "Superbunny can swing the sword, dash, lift and throw objects, pull levers, and open chests.",
             "Superbunny cannot keep objects held overhead, swim normally, or use Y-items that ordinary bunny cannot use."
           ],
           "detailNote": [
-            "Superbunny becomes normal bunny after ordinary knockback recovery, including a Thief's shove, or after landing from a ledge hop.",
-            "A Pegasus Boots bonk also ends Superbunny, but dashing without bonking preserves it.",
-            "Ordinary underworld exits in the Dark World will lose Superbunny and recheck Link's form.",
+            "Superbunny is lost by taking enemy knockback, jumping off a ledge, bonking with Pegasus Boots, or exiting from underworld to overworld.",
             "A bottled Fairy revival converts to Bunny if the saved Bunny flag is set; otherwise, it converts to Link.",
             "A damaging pit converts to Bunny if the saved Bunny flag is set; otherwise, it preserves Superbunny."
           ],
@@ -274,6 +271,21 @@
             "The tech description assumes that Link has no Moon Pearl and is in the Dark World.",
             "With Moon Pearl or in the Light World, it is assumed that Link's form is available, which is considered strictly superior.",
             "FIXME: Fairy revival while swimming converts you to Link."
+          ],
+          "extensionTechs": [
+            {
+              "id": 18,
+              "name": "canRecoilSuperbunny",
+              "techRequires": ["canSuperbunny"],
+              "otherRequires": [],
+              "note": [
+                "Using an enemy to knock Link into an entrance, while in Bunny form, which may cause him to become Superbunny on the other side."
+              ],
+              "detailNote": [
+                "This works for most underworld entrances, but not all.",
+                "To work, the initial camera in the underworld room must be horizontally aligned with a screen boundary."
+              ]
+            }
           ]
         },
         {

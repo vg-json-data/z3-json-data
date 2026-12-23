@@ -305,7 +305,7 @@ Use a `recoil` exit state when a strat uses an overworld entrance while Link is 
 "exitState": {"recoil": {"entranceID": 1}}
 ```
 
-`recoil` is only an `exitState`, and only for overworld rooms. It requires no paired `entranceState`. Instead, the randomizer implicitly applies `"bunnyToSuperbunny"` on arrival if the destination [door](rooms.md#door) has `"recoilSuperbunny": true`. Otherwise, the entrance behaves normally.
+`recoil` is only an `exitState`, and only for overworld rooms. It requires no paired `entranceState`. Instead, the randomizer implicitly applies `"bunnyToSuperbunny"` on arrival if the destination [door](rooms.md#door) has `"recoilSuperbunny": true` and the `canRecoilSuperbunny` tech is enabled. Otherwise, the entrance behaves normally. The strat does not need to list the tech in its `requires`.
 
 ### Forced Normal Exit
 
