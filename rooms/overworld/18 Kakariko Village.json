@@ -381,6 +381,7 @@
       ]
     },
     {
+      "id": 23,
       "link": [1, 1],
       "name": "Enter Chest Game with Recoil",
       "world": "dark",
@@ -398,6 +399,7 @@
       "note": ["Use an enemy to knock Link into the entrance."]
     },
     {
+      "id": 24,
       "link": [1, 1],
       "name": "Enter C-Shaped House with Recoil",
       "world": "dark",
@@ -441,6 +443,7 @@
       ]
     },
     {
+      "id": 25,
       "link": [1, 2],
       "name": "Enter Thieves' Town with Recoil",
       "world": "dark",
@@ -606,5 +609,5 @@
       "requires": []
     }
   ],
-  "nextStratId": 23
+  "nextStratId": 26
 }

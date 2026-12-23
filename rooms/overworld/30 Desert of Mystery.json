@@ -796,6 +796,7 @@
       "requires": []
     },
     {
+      "id": 41,
       "link": [11, 11],
       "name": "Enter Mire Shed with Recoil",
       "world": "dark",
@@ -810,5 +811,5 @@
       "note": ["Lure a Dacto and use it to knock Link into the entrance."]
     }
   ],
-  "nextStratId": 41
+  "nextStratId": 42
 }
