@@ -445,6 +445,7 @@
       "name": "Enter Thieves' Town with Recoil",
       "world": "dark",
       "requires": [
+        {"flag": "OpenedThievesTown"},
         {"or": [
           {"damage": {"enemy": "Thief", "count": 1}},
           {"damage": {"enemy": "Taros (Blue)", "count": 1}}
