@@ -500,11 +500,11 @@ def validate_room(path, document, references, errors):
             if node is not None and state["entranceID"] in indices["entrances"]:
                 if not any(entrance["id"] == state["entranceID"] for entrance in node[2].get("entrances", [])):
                     _record(errors, path, display_path(document, entrance_location),
-                            "event entrance does not belong to the strat endpoint node")
+                            f"{kind} entrance does not belong to the strat endpoint node")
                 world = strat.get("fromWorld" if link_index == 0 else "toWorld", strat.get("world"))
                 if world in {"light", "dark"} and indices["entrances"][state["entranceID"]][2]["world"] != world:
                     _record(errors, path, display_path(document, entrance_location),
-                            f"event entrance is not in {world} world")
+                            f"{kind} entrance is not in {world} world")
 
 
 def validate_definitions(path, document, references, errors):

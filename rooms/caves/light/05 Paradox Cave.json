@@ -15,7 +15,8 @@
     {
       "id": 1,
       "name": "Entrance South of Push Block",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": true
     },
     {
       "id": 2,
@@ -40,12 +41,14 @@
     {
       "id": 6,
       "name": "Entrance South of Pit",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": false
     },
     {
       "id": 7,
       "name": "Top Entrance",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": false
     }
   ],
   "items": [

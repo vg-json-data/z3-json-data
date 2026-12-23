@@ -29,7 +29,8 @@
       "id": 2,
       "name": "Collapsed Floor Drop",
       "subArea": "Ganon Fail",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": true
     }
   ],
   "strats": [

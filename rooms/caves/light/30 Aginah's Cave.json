@@ -10,7 +10,8 @@
     {
       "id": 1,
       "name": "Entrance",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": true
     },
     {
       "id": 2,

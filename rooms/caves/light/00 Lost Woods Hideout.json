@@ -15,7 +15,8 @@
     {
       "id": 2,
       "name": "South Entrance",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": true
     }
   ],
   "items": [

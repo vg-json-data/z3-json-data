@@ -62,7 +62,8 @@
       "id": 1,
       "name": "Main Entrance",
       "subArea": "Main Entrance",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": true
     },
     {
       "id": 2,
@@ -170,13 +171,15 @@
       "id": 19,
       "name": "West Ledge Exit",
       "subArea": "Lava Tubes",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": true
     },
     {
       "id": 20,
       "name": "East Ledge Exit",
       "subArea": "Lava Tubes",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": true
     },
     {
       "id": 21,
@@ -266,7 +269,8 @@
       "id": 35,
       "name": "Outdoor Isolated Ledge",
       "subArea": "Dark Room and Bridges",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": true
     },
     {
       "id": 36,

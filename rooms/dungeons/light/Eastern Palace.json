@@ -33,7 +33,8 @@
       "id": 1,
       "name": "Main Entrance",
       "subArea": "First Floor",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": false
     },
     {
       "id": 2,

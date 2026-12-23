@@ -15,7 +15,8 @@
     {
       "id": 2,
       "name": "Blocked Entrance",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": true
     }
   ],
   "strats": [

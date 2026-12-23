@@ -381,6 +381,44 @@
       ]
     },
     {
+      "link": [1, 1],
+      "name": "Enter Chest Game with Recoil",
+      "world": "dark",
+      "requires": [
+        {"or": [
+          {"damage": {"enemy": "Thief", "count": 1}},
+          {"damage": {"enemy": "Taros (Blue)", "count": 1}}
+        ]}
+      ],
+      "exitState": {
+        "recoil": {
+          "entranceID": 12
+        }
+      },
+      "note": [
+        "Use an enemy to knock Link into the entrance."
+      ]
+    },
+    {
+      "link": [1, 1],
+      "name": "Enter C-Shaped House with Recoil",
+      "world": "dark",
+      "requires": [
+        {"or": [
+          {"damage": {"enemy": "Thief", "count": 1}},
+          {"damage": {"enemy": "Taros (Blue)", "count": 1}}
+        ]}        
+      ],
+      "exitState": {
+        "recoil": {
+          "entranceID": 13
+        }
+      },
+      "note": [
+        "Use an enemy to knock Link into the entrance."
+      ]
+    },
+    {
       "id": 4,
       "link": [1, 2],
       "name": "Base",
@@ -404,6 +442,25 @@
       "world": "dark",
       "requires": [
         {"flag": "OpenedThievesTown"}
+      ]
+    },
+    {
+      "link": [1, 2],
+      "name": "Enter Thieves' Town with Recoil",
+      "world": "dark",
+      "requires": [
+        {"or": [
+          {"damage": {"enemy": "Thief", "count": 1}},
+          {"damage": {"enemy": "Taros (Blue)", "count": 1}}
+        ]}        
+      ],
+      "exitState": {
+        "recoil": {
+          "entranceID": 14
+        }
+      },
+      "note": [
+        "Use an enemy to knock Link into the entrance."
       ]
     },
     {

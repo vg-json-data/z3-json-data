@@ -262,7 +262,7 @@ class ScreenTransitionStateTests(unittest.TestCase):
                 self.assertFalse(self.validator.is_valid(self.room))
         interior = {
             "id": 1, "name": "Interior", "roomType": "Cave",
-            "nodes": [{"id": 1, "name": "Door", "nodeType": "door"}],
+            "nodes": [{"id": 1, "name": "Door", "nodeType": "door", "recoilSuperbunny": True}],
             "strats": [{"link": [1, 1], "name": "Leave", "requires": [],
                         "exitState": {"leaveNormally": {}}}],
             "nextStratId": 1,
@@ -293,7 +293,7 @@ class ScreenTransitionStateTests(unittest.TestCase):
             self.assertFalse(self.validator.is_valid(self.room))
             interior = {
                 "id": 1, "name": "Interior", "roomType": "Cave",
-                "nodes": [{"id": 1, "name": "Door", "nodeType": "door"}],
+                "nodes": [{"id": 1, "name": "Door", "nodeType": "door", "recoilSuperbunny": True}],
                 "strats": [{"link": [1, 1], "name": "Carry", "requires": [], field: state}],
                 "nextStratId": 1,
             }

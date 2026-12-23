@@ -19,12 +19,14 @@
     {
       "id": 1,
       "name": "Top Entrance",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": true
     },
     {
       "id": 2,
       "name": "Bottom Entrance",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": false
     },
     {
       "id": 3,

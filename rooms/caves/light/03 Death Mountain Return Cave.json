@@ -15,12 +15,14 @@
     {
       "id": 1,
       "name": "Death Mountain Side",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": true
     },
     {
       "id": 2,
       "name": "Mountain Entrance Side",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": true
     }
   ],
   "strats": [

@@ -267,7 +267,7 @@ Blind and the Super Bomb are also lost on death or save-and-quit.
 
 ## Entrance and Exit State
 
-The `exitState` and `entranceState` properties describe special behavior across room-file boundaries, through either an overworld-underworld entrance or an overworld-overworld screen transition. For temporary states such as `event` and `overhead`, an exit-state strat leaves through an entrance or transition on the `"to"` node of its `link` with a named temporary state. A compatible entrance-state strat receives that state through an entrance or transition on the `"from"` node of its `link` in the next room. The exit-only `leaveNormally` state instead forces a normal screen transition without requiring a matching entrance state. Each state is an object with exactly one property, named for the state: `event`, `overhead`, or `leaveNormally`. Its value holds that state's details. The state determines which kind of connection it uses, as described below.
+The `exitState` and `entranceState` properties describe special behavior across room-file boundaries, through either an overworld-underworld entrance or an overworld-overworld screen transition. For temporary states such as `event` and `overhead`, an exit-state strat leaves through an entrance or transition on the `"to"` node of its `link` with a named temporary state. A compatible entrance-state strat receives that state through an entrance or transition on the `"from"` node of its `link` in the next room. The exit-only `recoil` and `leaveNormally` states do not require a matching entrance state: `recoil` uses an entrance while taking recoil, and `leaveNormally` forces a normal screen transition. Each state is an object with exactly one property, named for the state: `event`, `recoil`, `overhead`, or `leaveNormally`. Its value holds that state's details. The state determines which kind of connection it uses, as described below.
 
 For example, the Dam can be left with the floodgate drained:
 
@@ -295,7 +295,17 @@ The matching entrance-state strat in Swamp Ruins recreates the effect as room-lo
 }
 ```
 
-The connection used depends on the state. For an `event` state, an `entranceState` uses an entrance on the `"from"` node of the strat's `link`, and an `exitState` uses an entrance on the `"to"` node. On the overworld side, these event states require `entranceID` to identify that entrance. For an `overhead` state, the corresponding endpoints are overworld screen transitions on those nodes, and no `entranceID` is used; see below.
+The connection used depends on the state. For an `event` state, an `entranceState` uses an entrance on the `"from"` node of the strat's `link`, and an `exitState` uses an entrance on the `"to"` node. On the overworld side, these event states require `entranceID` to identify that entrance. A `recoil` state also uses an entrance on the `"to"` node, identified by `entranceID`; see below. For an `overhead` state, the corresponding endpoints are overworld screen transitions on those nodes, and no `entranceID` is used; see below.
+
+### Recoil
+
+Use a `recoil` exit state when a strat uses an overworld entrance while Link is taking recoil. The strat includes whatever is needed to take the recoil and reach the entrance, and `entranceID` identifies an entrance on the `"to"` node of its `link`:
+
+```json
+"exitState": {"recoil": {"entranceID": 1}}
+```
+
+`recoil` is only an `exitState`, and only for overworld rooms. It requires no paired `entranceState`. Instead, the randomizer implicitly applies `"bunnyToSuperbunny"` on arrival if the destination [door](rooms.md#door) has `"recoilSuperbunny": true`. Otherwise, the entrance behaves normally.
 
 ### Forced Normal Exit
 

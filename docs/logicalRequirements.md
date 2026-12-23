@@ -128,6 +128,7 @@ The randomizer applies these rules automatically when traversing the correspondi
 | Transition | Resulting form | Equivalent form effect |
 | --- | --- | --- |
 | Enter the underworld through a normal entrance | Keeps the current form. | `free` |
+| Enter the underworld with [recoil](strats.md#recoil) through a door with `"recoilSuperbunny": true` | Normal bunny becomes superbunny. | `bunnyToSuperbunny` |
 | Enter the underworld through a drop entrance | Normal bunny becomes superbunny and Lonk becomes Link. | `h_fallToLowerFloor` |
 | Exit the underworld (Dark World) | Rechecks Link's state. | `recheckLinkState` |
 | Exit the underworld (Light World, Moon Pearl) | Becomes Link. | `recheckLinkState` |

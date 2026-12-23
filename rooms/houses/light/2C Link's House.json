@@ -12,7 +12,8 @@
       "name": "Entrance",
       "spawnPoint": "house",
       "rememberedSpawnPoint": "house",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": true
     }
   ],
   "items": [

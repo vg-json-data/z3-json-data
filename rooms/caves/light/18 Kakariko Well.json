@@ -20,7 +20,8 @@
     {
       "id": 3,
       "name": "Cave Entrance",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": true
     }
   ],
   "items": [

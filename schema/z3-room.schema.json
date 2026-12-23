@@ -144,6 +144,10 @@
               "shop"
             ]
           },
+          "recoilSuperbunny": {
+            "type": "boolean",
+            "description": "Whether entering through this underworld door while taking recoil converts normal bunny to Superbunny."
+          },
           "world": {
             "type": "string",
             "enum": ["light", "dark", "both"]
@@ -636,6 +640,18 @@
         "event": {
           "$ref": "#/definitions/eventState"
         },
+        "recoil": {
+          "type": "object",
+          "description": "Using an overworld entrance on the to node while taking recoil.",
+          "required": ["entranceID"],
+          "additionalProperties": false,
+          "properties": {
+            "entranceID": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        },
         "overhead": {
           "$ref": "#/definitions/overheadState"
         },
@@ -915,7 +931,10 @@
         "properties": {
           "nodes": {
             "items": {
-              "required": ["world"]
+              "required": ["world"],
+              "properties": {
+                "recoilSuperbunny": false
+              }
             }
           },
           "strats": {
@@ -988,7 +1007,22 @@
           },
           "nodes": {
             "items": {
-              "required": ["nodeType"]
+              "required": ["nodeType"],
+              "if": {
+                "properties": {
+                  "nodeType": {
+                    "const": "door"
+                  }
+                }
+              },
+              "then": {
+                "required": ["recoilSuperbunny"]
+              },
+              "else": {
+                "properties": {
+                  "recoilSuperbunny": false
+                }
+              }
             }
           }
         }

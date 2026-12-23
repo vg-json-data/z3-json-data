@@ -255,10 +255,13 @@
           "techRequires": [],
           "otherRequires": [],
           "note": [
-            "Become a Superbunny by buying an item from a shop or by falling through a hole that leads you to the underworld or from the underworld to a lower floor.",
+            "Become a Superbunny in one of several possible ways:",
+            "1) buying an item from a shop,",
+            "2) falling through a hole that leads you to the underworld or from the underworld to a lower floor, or",
+            "3) depending on the destination, using an overworld entrance while taking recoil.",
             "Superbunny is a fairly fragile character state which has more abilities than a normal bunny.",
-            "It is generally only considered useful in the Dark World with no Moon Pearl.",
-            "Superbunny can swing the sword, dash, lift and throw objects, pull levers, and open chests. Superbunny cannot keep objects held overhead, swim normally, or use Y-items that ordinary bunny cannot use."
+            "Superbunny can swing the sword, dash, lift and throw objects, pull levers, and open chests.",
+            "Superbunny cannot keep objects held overhead, swim normally, or use Y-items that ordinary bunny cannot use."
           ],
           "detailNote": [
             "Superbunny becomes normal bunny after ordinary knockback recovery, including a Thief's shove, or after landing from a ledge hop.",

@@ -16,6 +16,7 @@
       "id": 2,
       "name": "Exit",
       "nodeType": "door",
+      "recoilSuperbunny": false,
       "note": [
         "This room is not accessible by normal means, exiting it takes Link outside of his house."
       ]

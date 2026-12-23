@@ -41,19 +41,22 @@
       "id": 1,
       "name": "Upper East Exit",
       "subArea": "Hyrule Castle",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": true
     },
     {
       "id": 2,
       "name": "Upper West Exit",
       "subArea": "Hyrule Castle",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": true
     },
     {
       "id": 3,
       "name": "Main Entrance",
       "subArea": "Hyrule Castle",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": false
     },
     {
       "id": 4,
@@ -112,7 +115,8 @@
       "spawnPoint": "sanctuary",
       "rememberedSpawnPoint": "sanctuary",
       "subArea": "Sanctuary",
-      "nodeType": "door"
+      "nodeType": "door",
+      "recoilSuperbunny": false
     },
     {
       "id": 13,
