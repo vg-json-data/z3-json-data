@@ -132,7 +132,7 @@ For a strat that begins and ends in the same world, `world` has one of the follo
 }
 ```
 
-For every overworld node with `"world": "both"`, the randomizer generates a Magic Mirror strat from the Dark World to the Light World unless the node has `"mirrorPoint": false`. The generated strat requires `MagicMirror` followed by `recheckLinkState`, as in the example above. A strat that models a blocked Mirror crossing returning to the Dark World also uses `recheckLinkState`, with the Dark World as the resulting world.
+For every overworld node with `"world": "both"`, there is an implicit Magic Mirror strat from the Dark World to the Light World unless the node has `"mirrorPoint": false`. The generated strat requires `MagicMirror` followed by `recheckLinkState`, as in the example above. A strat that models a blocked Mirror crossing returning to the Dark World also uses `recheckLinkState`, with the Dark World as the resulting world.
 
 Entering the Dark World without the Moon Pearl implicitly requires `canEnterDarkWorldPearlless`. The Tower of Hera hop is valid without the tech, but it uses a Light World to Light World link.
 
@@ -309,7 +309,7 @@ Use a `recoil` exit state when a strat uses an overworld entrance while Link is 
 }
 ```
 
-`recoil` is only an `exitState`, and only for overworld rooms. It requires no paired `entranceState`. Instead, the randomizer implicitly applies `"bunnyToSuperbunny"` on arrival if the destination [door](rooms.md#door) has `"recoilSuperbunny": true` and the `canRecoilSuperbunny` tech is enabled. Otherwise, the entrance behaves normally. The strat does not need to list the tech in its `requires`.
+`recoil` is only an `exitState`, and only for overworld rooms. It requires no paired `entranceState`. Instead, there is an implicit `"bunnyToSuperbunny"` on arrival if the destination [door](rooms.md#door) has `"recoilSuperbunny": true` and the `canRecoilSuperbunny` tech is enabled. Otherwise, the entrance behaves normally. The strat does not need to list the tech in its `requires`.
 
 ### Forced Normal Exit
 
@@ -357,9 +357,9 @@ At every overworld screen transition, consumers must include an implicit same-no
 
 ### Implicit Fake Flute Strats
 
-At every overworld screen transition, in either world, the randomizer implicitly applies a strat which travels to any of the eight [flute destinations](rooms.md#flute-locations). It requires `canFakeFlute` and uses up a Blue Potion, without restoring health or magic. Room data does not need to include these strats. Fake Flute crashes the game during a mosaic transition, so transitions that can be mosaic must be excluded, such as those of the Lost Woods and Skull Woods.
+At every overworld screen transition, in either world, there is an implicit strat which travels to any of the eight [flute destinations](rooms.md#flute-locations). It requires `canFakeFlute` and uses up a Blue Potion, without restoring health or magic. Room data does not need to include these strats. Fake Flute crashes the game during a mosaic transition, so transitions that can be mosaic must be excluded, such as those of the Lost Woods and Skull Woods.
 
-Link always lands in the Light World, with the [form change](logicalRequirements.md#implicit-form-changes) of falling to a lower floor. The game's world flag is unchanged, so using Fake Flute from the Dark World leaves Link in a fake Light World. An overworld screen transition from there leads to the Dark World side of the neighboring room, where the world flag matches again. The randomizer applies this to transitions which are open in both worlds. Save and Quit also ends the fake world. While in a fake world, the randomizer does not consider entrances, whirlpools, portals to the Dark World, the Flute, or another Fake Flute.
+Link always lands in the Light World, with the [form change](logicalRequirements.md#implicit-form-changes) of falling to a lower floor. The game's world flag is unchanged, so using Fake Flute from the Dark World leaves Link in a fake Light World. An overworld screen transition from there leads to the Dark World side of the neighboring room, where the world flag matches again. This applies to transitions which are open in both worlds. Save and Quit also ends the fake world.
 
 ## Notes
 
