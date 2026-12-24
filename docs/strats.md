@@ -359,7 +359,7 @@ At every overworld screen transition, consumers must include an implicit same-no
 
 At every overworld screen transition, in either world, there is an implicit strat which travels to any of the eight [flute destinations](rooms.md#flute-locations). It requires `canFakeFlute` and uses up a Blue Potion, without restoring health or magic. Room data does not need to include these strats. Fake Flute crashes the game during a mosaic transition, so transitions that can be mosaic must be excluded, such as those of the Lost Woods and Skull Woods.
 
-Link always lands in the Light World, with the [form change](logicalRequirements.md#implicit-form-changes) of falling to a lower floor. The game's world flag is unchanged, so using Fake Flute from the Dark World leaves Link in a fake Light World. An overworld screen transition from there leads to the Dark World side of the neighboring room, where the world flag matches again. This applies to transitions which are open in both worlds. Save and Quit also ends the fake world.
+Link always lands in the Light World, with a [form change](logicalRequirements.md#implicit-form-changes) of Bunny to Superbunny, or Lonk to Link. The game's world flag is unchanged, so using Fake Flute from the Dark World leaves Link in a fake Light World. An overworld screen transition from there leads to the Dark World side of the neighboring room, where the world flag matches again. This applies to transitions which are open in both worlds; it can be possible for it to work in transitions only open in one world, such as from Desert to Lockpicker's Corridor, but this is not currently modeled. In fake Light World, Save and Quit results in spawn behavior corresponding to Dark World.
 
 ## Notes
 
