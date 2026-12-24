@@ -287,6 +287,19 @@
                 "This works for most underworld entrances, but not all.",
                 "To work, the initial camera in the underworld room must be horizontally aligned with a screen boundary."
               ]
+            },
+            {
+              "id": 19,
+              "name": "canMirrorSuperbunny",
+              "techRequires": [
+                "canSuperbunny"
+              ],
+              "otherRequires": [
+                "MagicMirror"
+              ],
+              "note": [
+                "Using the Magic Mirror on the same frame as touching an entrance transition, while in Bunny form, to become Superbunny on the other side."
+              ]
             }
           ]
         },
@@ -374,5 +387,5 @@
       ]
     }
   ],
-  "nextTechId": 19
+  "nextTechId": 20
 }
