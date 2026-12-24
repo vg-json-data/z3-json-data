@@ -606,7 +606,7 @@
       "toWorld": "dark",
       "requires": [
         {"lift": 2},
-        "recheckLinkState"
+        "worldWarp"
       ]
     },
     {

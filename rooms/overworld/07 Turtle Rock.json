@@ -242,7 +242,7 @@
       "toWorld": "dark",
       "requires": [
         "Hammer",
-        "recheckLinkState"
+        "worldWarp"
       ]
     },
     {

@@ -596,7 +596,7 @@
       "toWorld": "dark",
       "requires": [
         {"lift": 2},
-        "recheckLinkState"
+        "worldWarp"
       ]
     },
     {
@@ -784,7 +784,7 @@
       "toWorld": "light",
       "requires": [
         "MagicMirror",
-        "recheckLinkState"
+        "worldWarp"
       ],
       "note": ["Mirror onto the upper ledge."]
     },
