@@ -118,6 +118,10 @@
       "required": ["enemy", "count"],
       "additionalProperties": false,
       "properties": {
+        "allowFairyRevival": {
+          "type": "boolean",
+          "default": true
+        },
         "enemy": {
           "type": "string"
         },

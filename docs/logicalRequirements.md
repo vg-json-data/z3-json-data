@@ -99,7 +99,7 @@ A tech's `techRequires` contains other required techs, while `otherRequires` con
 
 Note that some items can be used in bunny form, such as the Magic Mirror, Book of Mudora, and bottles, so they omit `useYItems`.
 
-The randomizer applies these tech requirements implicitly to form changes. Strats can omit the tech name when the form change already checks it.
+These tech requirements apply implicitly to form changes:
 
 | Form change | Required tech | Effect when the tech is disabled |
 | --- | --- | --- |
@@ -110,7 +110,7 @@ The randomizer applies these tech requirements implicitly to form changes. Strat
 | Apply `"bunnyToLink"` | `canPearllessLink` | Remain in normal bunny form. |
 | Apply `"superbunnyToLink"` | `canPearllessLink` | Remain in Superbunny form. |
 
-The randomizer tracks Link's current form along each route and uses it to evaluate form-dependent requirements. The requirements below always succeed, and their effects apply to subsequent requirements and strats. Each `*To*` requirement changes the form only if it matches the listed starting form.
+The requirements below always succeed, and their effects apply to subsequent requirements and strats. Each `*To*` requirement changes the form only if it matches the listed starting form.
 
 | Requirement | Effect |
 | --- | --- |
@@ -125,7 +125,7 @@ The randomizer tracks Link's current form along each route and uses it to evalua
 
 #### Implicit Form Changes
 
-The randomizer applies these rules automatically when traversing the corresponding transition. Room and connection data can rely on these rules without listing a form-change requirement for each transition.
+These rules apply automatically when traversing the corresponding transition. Room and connection data can rely on these rules without listing a form-change requirement for each transition.
 
 | Transition | Resulting form | Equivalent form effect |
 | --- | --- | --- |
@@ -345,7 +345,9 @@ If `attack` is present, each hit uses that attack's `dmgToLink` value. Otherwise
 
 Hits are applied one at a time. If a hit reduces Link to zero health or below, a bottled Fairy may be consumed to revive him with 7 hearts before the next hit is applied.
 
-The randomizer implicitly applies the form change from ordinary knockback recovery after a surviving hit that causes it. Form changes depend on the attack or hazard. For example, walking over `Ground Spikes` queues damage without ordinary knockback. It preserves pearlless superbunny and Lonk on a nonlethal hit. With the Moon Pearl, the spike floor clears the Bunny flag, which turns superbunny into Link; it does not itself run Lonk's knockback recovery. Attacks with special transitions and hits that trigger a Fairy revival use their own recovery behavior.
+The optional `allowFairyRevival` field defaults to `true`. If set to `false`, it indicates that Link must survive each hit without a Fairy revival. Regardless, drinking a potion before a hit is always permitted when available.
+
+A `damage` requirement implicitly comes with a form change associated with its knockback recovery. Form changes depend on the attack or hazard. For example, walking over `Ground Spikes` queues damage without ordinary knockback. It preserves pearlless superbunny and Lonk on a nonlethal hit. With the Moon Pearl, the spike floor clears the Bunny flag, which turns superbunny into Link; it does not itself run Lonk's knockback recovery. Attacks with special transitions and hits that trigger a Fairy revival use their own recovery behavior.
 
 For example, suppose Link has 1 heart and takes two 2-heart hits. The first hit reduces him to zero, a bottled Fairy revives him to 7 hearts, and the second hit leaves him with 5 hearts. Treating the two hits as one combined 4-heart damage event would produce the wrong result.
 
