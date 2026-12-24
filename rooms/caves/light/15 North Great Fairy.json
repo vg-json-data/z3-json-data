@@ -25,7 +25,7 @@
       "link": [1, 1],
       "name": "Great Fairy Refill",
       "requires": [
-        {"refill": {"type": "Health", "limit": 20}}
+        "h_greatFairyRefill"
       ]
     },
     {
