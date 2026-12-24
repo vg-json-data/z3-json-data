@@ -413,7 +413,8 @@
             {"follower": "Super Bomb"}            
           ],
           "note": [
-            "The ability to use the Super Bomb at locations other than the Pyramid Fairy."
+            "The ability to use the Super Bomb at locations other than the Pyramid Fairy.",
+            "It can be used to break bombable walls."
           ]
         }
       ]
