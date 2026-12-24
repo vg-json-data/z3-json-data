@@ -127,14 +127,14 @@ For a strat that begins and ends in the same world, `world` has one of the follo
   "name": "Base",
   "requires": [
     "MagicMirror",
-    "recheckLinkState"
+    "worldWarp"
   ]
 }
 ```
 
-For every overworld node with `"world": "both"`, there is an implicit Magic Mirror strat from the Dark World to the Light World unless the node has `"mirrorPoint": false`. The generated strat requires `MagicMirror` followed by `recheckLinkState`, as in the example above. A strat that models a blocked Mirror crossing returning to the Dark World also uses `recheckLinkState`, with the Dark World as the resulting world.
+For every overworld node with `"world": "both"`, there is an implicit Magic Mirror strat from the Dark World to the Light World unless the node has `"mirrorPoint": false`. The generated strat requires `MagicMirror` followed by [`worldWarp`](logicalRequirements.md#world-warp), as in the example above. A strat that models a blocked Mirror crossing returning to the Dark World also uses both requirements, with the Dark World as the resulting world.
 
-Entering the Dark World without the Moon Pearl implicitly requires `canEnterDarkWorldPearlless`. The Tower of Hera hop is valid without the tech, but it uses a Light World to Light World link.
+Portal strats use `worldWarp` without requiring `MagicMirror`. Entering the Dark World without the Moon Pearl implicitly requires `canEnterDarkWorldPearlless`. The Tower of Hera hop is valid without the tech, but it uses a Light World to Light World link.
 
 The underworld is represented differently from the two overworlds. Cave, house, dungeon, and special-room strats do not use `world`, `fromWorld`, or `toWorld`; these properties are incompatible with underworld strats.
 

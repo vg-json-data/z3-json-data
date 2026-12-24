@@ -123,6 +123,10 @@ The requirements below always succeed, and their effects apply to subsequent req
 | `"lonkToLink"` | Changes Lonk to normal Link. |
 | `"lonkToBunny"` | Changes Lonk to normal bunny. |
 
+### World Warp
+
+`"worldWarp"` represents using a portal or completing a Magic Mirror warp. This ends any [fake world state](strats.md#implicit-fake-flute-strats). The warp implicitly applies [`"recheckLinkState"`](#item-use-and-bunny-forms) using the destination world.
+
 #### Implicit Form Changes
 
 These rules apply automatically when traversing the corresponding transition. Room and connection data can rely on these rules without listing a form-change requirement for each transition.

@@ -259,7 +259,7 @@ def validate_requirements(path, document, requirements, location, references, er
                     _record(errors, path, display_path(document, current),
                             "dungeonDeath requires a dungeon self-loop with comeInNormally")
             elif requirement not in {
-                "free", "never", "useYItems", "useABItems", "recheckLinkState",
+                "free", "never", "useYItems", "useABItems", "recheckLinkState", "worldWarp",
                 "bunnyToSuperbunny", "bunnyToLink", "bunnyToLonk", "superbunnyToBunny", "superbunnyToLink",
                 "lonkToLink", "lonkToBunny",
             }:

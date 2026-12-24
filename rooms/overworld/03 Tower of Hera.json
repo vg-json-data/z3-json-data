@@ -631,7 +631,7 @@
       "fromWorld": "light",
       "toWorld": "dark",
       "requires": [
-        "recheckLinkState"
+        "worldWarp"
       ]
     },
     {
@@ -641,7 +641,7 @@
       "world": "light",
       "requires": [
         "MagicMirror",
-        "recheckLinkState"
+        "worldWarp"
       ],
       "devNote": [
         "This strat goes from Light World to Light World in order to bypass the canEnterDarkWorldPearlless tech."

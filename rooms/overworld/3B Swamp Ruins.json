@@ -252,7 +252,7 @@
       "toWorld": "light",
       "requires": [
         "MagicMirror",
-        "recheckLinkState"
+        "worldWarp"
       ],
       "clearsObstacles": ["Dark World Portal"]
     },
@@ -307,7 +307,7 @@
       "toWorld": "dark",
       "requires": [
         {"obstaclesCleared": ["Dark World Portal"]},
-        "recheckLinkState"
+        "worldWarp"
       ]
     },
     {
