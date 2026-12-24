@@ -596,8 +596,12 @@
         "comeInNormally": {}
       },
       "requires": [
-        "superbunnyToLink"
+        {"or": [
+          "superbunnyToLink",
+          "bunnyToLink"
+        ]}
       ],
+      "devNote": ["Link will be in the superbunny state after falling, but this should not depend on the canSuperbunny tech."],
       "isBunny": "any"
     },
     {
