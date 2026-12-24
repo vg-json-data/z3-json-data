@@ -313,7 +313,7 @@ An entrance connects an overworld node to an underworld `door` or `drop`. Door c
 }
 ```
 
-Using a flute destination requires an active flute and must begin on a Light World overworld screen.
+Using a flute destination requires an active flute and must begin on a Light World overworld screen. The `canFakeFlute` tech also reaches these destinations, without a flute and from either world; see [Implicit Fake Flute Strats](strats.md#implicit-fake-flute-strats).
 
 Entrance, whirlpool, and teleport IDs each use their own room-local namespace. For example, `entranceId: 1` and `teleportId: 1` may coexist in the same overworld room.
 

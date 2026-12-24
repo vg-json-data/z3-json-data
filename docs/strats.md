@@ -355,6 +355,12 @@ At every overworld screen transition, consumers must include an implicit same-no
 ]
 ```
 
+### Implicit Fake Flute Strats
+
+At every overworld screen transition, in either world, the randomizer implicitly applies a strat which travels to any of the eight [flute destinations](rooms.md#flute-locations). It requires `canFakeFlute` and uses up a Blue Potion, without restoring health or magic. Room data does not need to include these strats. Fake Flute crashes the game during a mosaic transition, so transitions that can be mosaic must be excluded, such as those of the Lost Woods and Skull Woods.
+
+Link always lands in the Light World, with the [form change](logicalRequirements.md#implicit-form-changes) of falling to a lower floor. The game's world flag is unchanged, so using Fake Flute from the Dark World leaves Link in a fake Light World. An overworld screen transition from there leads to the Dark World side of the neighboring room, where the world flag matches again. The randomizer applies this to transitions which are open in both worlds. Save and Quit also ends the fake world. While in a fake world, the randomizer does not consider entrances, whirlpools, portals to the Dark World, the Flute, or another Fake Flute.
+
 ## Notes
 
 `note` contains information useful to consumers or players interpreting the strat. `devNote` contains implementation details, known limitations, or unfinished modeling work that is primarily relevant to contributors.
