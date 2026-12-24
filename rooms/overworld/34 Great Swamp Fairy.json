@@ -191,6 +191,7 @@
       "unlocksDoor": [2]
     },
     {
+      "id": 11,
       "link": [1, 1],
       "name": "Super Bomb",
       "world": "dark",
@@ -198,7 +199,7 @@
         "canUseSuperBombAsBomb"
       ],
       "unlocksDoor": [2],
-      "followerComplete": "Super Bomb"      
+      "followerComplete": "Super Bomb"
     },
     {
       "id": 3,
@@ -273,5 +274,5 @@
       "requires": []
     }
   ],
-  "nextStratId": 11
+  "nextStratId": 12
 }
