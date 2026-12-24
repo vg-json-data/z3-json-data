@@ -137,6 +137,7 @@ The randomizer applies these rules automatically when traversing the correspondi
 | Exit the underworld (Light World, Moon Pearl) | Becomes Link. | `recheckLinkState` |
 | Exit the underworld (Light World, No Moon Pearl) | Keeps the current form. | `free` |
 | Travel with the Flute | Becomes Link (assumes all Flute destinations are in the Light World). | `recheckLinkState` |
+| Travel with [Fake Flute](strats.md#implicit-fake-flute-strats) | Normal bunny becomes superbunny and Lonk becomes Link. | `h_fallToLowerFloor` |
 | Travel through a whirlpool | Keeps the current form. | `free` |
 | Damage knockback (No Moon Pearl) | Superbunny becomes normal bunny and Lonk becomes Link. | `superbunnyToBunny`, `lonkToLink` |
 | Damage knockback (Moon Pearl) | Becomes Link. | `recheckLinkState` |
@@ -146,7 +147,7 @@ The randomizer applies these rules automatically when traversing the correspondi
 | Exit Chris Houlihan Room (No Moon Pearl) | Keeps the current form. | `free` |
 | Exit Chris Houlihan Room (Moon Pearl) | Becomes Link. | `recheckLinkState` |
 
-Fake worlds, Dungeon Bunny Revival, and drops that land in deep water are deferred until a route needs them.
+Dungeon Bunny Revival and drops that land in deep water are deferred.
 
 Note that a "Damage Knockback" can deal zero damage, such as from a Thief, and it does not include damage that has no knockback, such as floor spikes.
 

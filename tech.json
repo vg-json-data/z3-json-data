@@ -383,9 +383,30 @@
               ]
             }
           ]
+        },
+        {
+          "id": 20,
+          "name": "canFakeFlute",
+          "techRequires": [],
+          "otherRequires": [],
+          "note": [
+            "Drink a Blue Potion on the same frame that Link touches an overworld transition, to do a flute warp without using the Flute.",
+            "The potion is used up without restoring health or magic.",
+            "This works from either world and always lands in the Light World.",
+            "When done from the Dark World, Link arrives in a fake Light World:",
+            "crossing any overworld transition from there leads to the Dark World."
+          ],
+          "detailNote": [
+            "Link must be missing some health or magic to be able to drink the potion.",
+            "This can be done as a bunny. Without the Moon Pearl, a bunny lands as a Superbunny.",
+            "Do not attempt this at a transition with a mosaic effect, as the game will crash."
+          ],
+          "devNote": [
+            "This tech is applied implicitly at overworld transitions, so strats do not need to reference it."
+          ]
         }
       ]
     }
   ],
-  "nextTechId": 20
+  "nextTechId": 21
 }
