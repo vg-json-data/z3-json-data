@@ -24,7 +24,7 @@ A `strat` can have the following properties:
 - `setsFollower`: Sets Link's current follower.
 - `FollowerComplete`: Completes the current follower interaction and removes that follower.
 - `exitState`: Carries a temporary state out of the room or forces an immediate normal screen transition with `leaveNormally`.
-- `entranceState`: Requires a matching temporary state when entering the room.
+- `entranceState`: Specifies how Link must enter the room.
 - `note`: Information useful to someone interpreting or performing the strat.
 - `detailNote`: An array of strings with additional player-facing detail, such as setup steps, beyond the summary in `note`.
 - `devNote`: Information primarily useful while developing the data.
@@ -267,7 +267,7 @@ Blind and the Super Bomb are also lost on death or save-and-quit.
 
 ## Entrance and Exit State
 
-The `exitState` and `entranceState` properties describe special behavior across room-file boundaries, through either an overworld-underworld entrance or an overworld-overworld screen transition. For temporary states such as `event` and `overhead`, an exit-state strat leaves through an entrance or transition on the `"to"` node of its `link` with a named temporary state. A compatible entrance-state strat receives that state through an entrance or transition on the `"from"` node of its `link` in the next room. The exit-only `recoil` and `leaveNormally` states do not require a matching entrance state: `recoil` uses an entrance while taking recoil, and `leaveNormally` forces a normal screen transition. Each state is an object with exactly one property, named for the state: `event`, `recoil`, `overhead`, or `leaveNormally`. Its value holds that state's details. The state determines which kind of connection it uses, as described below.
+The `exitState` and `entranceState` properties describe special behavior across room-file boundaries, through either an overworld-underworld entrance or an overworld-overworld screen transition. For temporary states such as `event` and `overhead`, an exit-state strat leaves through an entrance or transition on the `"to"` node of its `link` with a named temporary state. A compatible entrance-state strat receives that state through an entrance or transition on the `"from"` node of its `link` in the next room. The exit-only `recoil` and `leaveNormally` states do not require a matching entrance state: `recoil` uses an entrance while taking recoil, and `leaveNormally` forces a normal screen transition. The entrance-only `comeInNormally` state requires no matching exit state. Each state is an object with exactly one property named for the state. Its value holds that state's details. The state determines which kind of connection it uses, as described below.
 
 For example, the Dam can be left with the floodgate drained:
 
@@ -316,6 +316,22 @@ Use a `recoil` exit state when a strat uses an overworld entrance while Link is 
 Use `"exitState": {"leaveNormally": {}}` when a strat must immediately leave the overworld room at the `"to"` node of its `link`. The strat cannot finish at that node and continue with another strat inside the same room; completing it requires an outgoing screen transition.
 
 `leaveNormally` is only an `exitState`. It requires no paired `entranceState` in the next room and carries no temporary state across the transition. Its value is an empty object, with no `type` or `entranceID`.
+
+### Come In Normally
+
+Use `"entranceState": {"comeInNormally": {}}` when a strat must start immediately upon entering from the overworld through a [door](rooms.md#door) or [drop](rooms.md#drop) at the `"from"` node. Recoil and Magic Mirror entries also qualify. Reaching the same node from inside the room does not qualify.
+
+For example, a [Dungeon Death](logicalRequirements.md#dungeon-death) strat at entrance node 1 can use the following fields:
+
+```json
+{
+  "link": [1, 1],
+  "name": "Dungeon Death",
+  "entranceState": {"comeInNormally": {}},
+  "isBunny": "any",
+  "requires": ["dungeonDeath"]
+}
+```
 
 ### Objects Held Overhead
 

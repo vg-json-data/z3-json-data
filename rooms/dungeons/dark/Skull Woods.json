@@ -343,6 +343,17 @@
       "collectsItems": [1]
     },
     {
+      "link": [1, 1],
+      "name": "Dungeon Death",
+      "entranceState": {
+        "comeInNormally": {}
+      },
+      "requires": [
+        "dungeonDeath"
+      ],
+      "isBunny": "any"
+    },
+    {
       "id": 2,
       "link": [1, 2],
       "name": "Hookshot",
@@ -417,6 +428,18 @@
       "unlocksDoor": [1]
     },
     {
+      "link": [2, 2],
+      "name": "Dungeon Death",
+      "entranceState": {
+        "comeInNormally": {}
+      },
+      "requires": [
+        {"lift": 0},
+        "dungeonDeath"
+      ],
+      "isBunny": "any"
+    },
+    {
       "id": 8,
       "link": [2, 3],
       "name": "Base",
@@ -467,6 +490,17 @@
         "BigKey"
       ],
       "collectsItems": [2]
+    },
+    {
+      "link": [4, 4],
+      "name": "Dungeon Death",
+      "entranceState": {
+        "comeInNormally": {}
+      },
+      "requires": [
+        "dungeonDeath"
+      ],
+      "isBunny": "any"
     },
     {
       "id": 14,
@@ -543,6 +577,50 @@
         ]}
       ],
       "collectsItems": [5]
+    },
+    {
+      "link": [7, 7],
+      "name": "Dungeon Death",
+      "entranceState": {
+        "comeInNormally": {}
+      },
+      "requires": [
+        "dungeonDeath"
+      ],
+      "isBunny": "any"
+    },
+    {
+      "link": [7, 7],
+      "name": "Wallmaster Grab",
+      "entranceState": {
+        "comeInNormally": {}
+      },
+      "requires": [
+        "superbunnyToLink"
+      ],
+      "isBunny": "any"
+    },
+    {
+      "link": [8, 8],
+      "name": "Dungeon Death",
+      "entranceState": {
+        "comeInNormally": {}
+      },
+      "requires": [
+        "dungeonDeath"
+      ],
+      "isBunny": "any"
+    },
+    {
+      "link": [8, 8],
+      "name": "Wallmaster Grab",
+      "entranceState": {
+        "comeInNormally": {}
+      },
+      "requires": [
+        "bunnyToLink"
+      ],
+      "isBunny": "any"
     },
     {
       "id": 23,
@@ -681,10 +759,54 @@
       "collectsItems": [7]
     },
     {
+      "link": [11, 11],
+      "name": "Dungeon Death",
+      "entranceState": {
+        "comeInNormally": {}
+      },
+      "requires": [
+        "dungeonDeath"
+      ],
+      "isBunny": "any"
+    },
+    {
+      "link": [11, 11],
+      "name": "Wallmaster Grab",
+      "entranceState": {
+        "comeInNormally": {}
+      },
+      "requires": [
+        "bunnyToLink"
+      ],
+      "isBunny": "any"
+    },
+    {
       "id": 36,
       "link": [12, 10],
       "name": "Base",
       "requires": []
+    },
+    {
+      "link": [12, 12],
+      "name": "Dungeon Death",
+      "entranceState": {
+        "comeInNormally": {}
+      },
+      "requires": [
+        "dungeonDeath"
+      ],
+      "isBunny": "any"
+    },
+    {
+      "link": [12, 12],
+      "name": "Wallmaster Grab",
+      "entranceState": {
+        "comeInNormally": {}
+      },
+      "requires": [
+        "superbunnyToLink"
+      ],
+      "isBunny": "any"
     },
     {
       "id": 37,
@@ -697,6 +819,17 @@
         ]}
       ],
       "collectsItems": [8]
+    },
+    {
+      "link": [13, 13],
+      "name": "Dungeon Death",
+      "entranceState": {
+        "comeInNormally": {}
+      },
+      "requires": [
+        "dungeonDeath"
+      ],
+      "isBunny": "any"
     },
     {
       "id": 38,
