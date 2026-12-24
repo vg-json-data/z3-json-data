@@ -617,7 +617,7 @@
   "definitions": {
     "entranceState": {
       "type": "object",
-      "description": "A temporary state received on entering through the strat's from node. Exactly one property names the state.",
+      "description": "A condition on entering through the strat's from node. Exactly one property names the state.",
       "minProperties": 1,
       "maxProperties": 1,
       "additionalProperties": false,
@@ -627,6 +627,11 @@
         },
         "overhead": {
           "$ref": "#/definitions/overheadState"
+        },
+        "comeInNormally": {
+          "type": "object",
+          "description": "Requires arrival from the overworld through a door or drop at the strat's from node. No matching exitState is required.",
+          "additionalProperties": false
         }
       }
     },
@@ -979,6 +984,7 @@
                   },
                   "entranceState": {
                     "properties": {
+                      "comeInNormally": false,
                       "event": {
                         "required": ["entranceID"]
                       }
@@ -1000,7 +1006,9 @@
                   "required": ["event"]
                 },
                 "entranceState": {
-                  "required": ["event"]
+                  "properties": {
+                    "overhead": false
+                  }
                 }
               }
             }

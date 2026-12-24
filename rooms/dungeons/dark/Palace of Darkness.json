@@ -528,6 +528,18 @@
       ]
     },
     {
+      "link": [1, 1],
+      "name": "Dungeon Death",
+      "entranceState": {
+        "comeInNormally": {}
+      },
+      "requires": [
+        "dungeonDeath"
+      ],
+      "isBunny": "any",
+      "note": ["A Helmasaur can be used to take damage."]
+    },
+    {
       "id": 2,
       "link": [1, 2],
       "name": "Base",

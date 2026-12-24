@@ -141,13 +141,14 @@ These rules apply automatically when traversing the corresponding transition. Ro
 | Travel through a whirlpool | Keeps the current form. | `free` |
 | Damage knockback (No Moon Pearl) | Superbunny becomes normal bunny and Lonk becomes Link. | `superbunnyToBunny`, `lonkToLink` |
 | Damage knockback (Moon Pearl) | Becomes Link. | `recheckLinkState` |
-| Continue or Save and Quit | Rechecks Link's state. | `recheckLinkState` |
+| [Dungeon death](#dungeon-death) | Becomes Link. Without the Moon Pearl, normal bunny and Superbunny require `canPearllessLink` for this change. | Set form to Link |
+| Other Continue or Save and Quit | Rechecks Link's state. | `recheckLinkState` |
 | Defeat Agahnim 1 and warp to the Pyramid | Rechecks Link's state. | `recheckLinkState` |
 | Defeat Agahnim 2 and warp to the Pyramid | Becomes Link regardless of Moon Pearl ownership. | Set form to Link |
 | Exit Chris Houlihan Room (No Moon Pearl) | Keeps the current form. | `free` |
 | Exit Chris Houlihan Room (Moon Pearl) | Becomes Link. | `recheckLinkState` |
 
-Dungeon Bunny Revival and drops that land in deep water are deferred.
+Drops that land in deep water are deferred.
 
 Note that a "Damage Knockback" can deal zero damage, such as from a Thief, and it does not include damage that has no knockback, such as floor spikes.
 
@@ -352,6 +353,12 @@ A `damage` requirement implicitly comes with a form change associated with its k
 For example, suppose Link has 1 heart and takes two 2-heart hits. The first hit reduces him to zero, a bottled Fairy revives him to 7 hearts, and the second hit leaves him with 5 hearts. Treating the two hits as one combined 4-heart damage event would produce the wrong result.
 
 The requirement fails if Link cannot survive all hits, including any available Fairy revivals.
+
+## Dungeon Death
+
+`"dungeonDeath"` represents taking lethal damage within a dungeon and continuing without a bottled Fairy reviving Link. As dungeon spawn points are not yet modeled, it should only be used on a dungeon strat that loops from an entrance node to itself with [`comeInNormally`](strats.md#come-in-normally). The strat must provide a way to die from that entrance and [restart there](respawn-points.md#death). The node stays the same, but health, followers, and room state follow the normal rules for continuing after death.
+
+Continuing after a dungeon death restores normal Link form. If Link lacks the Moon Pearl and `canPearllessLink` is disabled, the current form (e.g. bunny) is logically retained.
 
 ## Refills
 

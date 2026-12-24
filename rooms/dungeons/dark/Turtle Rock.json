@@ -596,6 +596,18 @@
       ]
     },
     {
+      "link": [1, 1],
+      "name": "Dungeon Death",
+      "entranceState": {
+        "comeInNormally": {}
+      },
+      "requires": [
+        {"lift": 0},
+        "dungeonDeath"
+      ],
+      "isBunny": "any"
+    },
+    {
       "id": 2,
       "link": [1, 2],
       "name": "Base",

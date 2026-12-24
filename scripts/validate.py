@@ -248,11 +248,17 @@ def damage_enemy_populations(document, strat):
 
 
 def validate_requirements(path, document, requirements, location, references, errors, room=None,
-                          enemy_populations=()):
+                          enemy_populations=(), strat=None):
     for i, requirement in enumerate(requirements):
         current = location + [i]
         if isinstance(requirement, str):
-            if requirement not in {
+            if requirement == "dungeonDeath":
+                if (strat is None or document["roomType"] != "Dungeon"
+                        or strat["link"][0] != strat["link"][1]
+                        or "comeInNormally" not in strat.get("entranceState", {})):
+                    _record(errors, path, display_path(document, current),
+                            "dungeonDeath requires a dungeon self-loop with comeInNormally")
+            elif requirement not in {
                 "free", "never", "useYItems", "useABItems", "recheckLinkState",
                 "bunnyToSuperbunny", "bunnyToLink", "bunnyToLonk", "superbunnyToBunny", "superbunnyToLink",
                 "lonkToLink", "lonkToBunny",
@@ -264,7 +270,7 @@ def validate_requirements(path, document, requirements, location, references, er
         current += [kind]
         if kind in {"and", "or"}:
             validate_requirements(path, document, value, current, references, errors, room,
-                                  enemy_populations)
+                                  enemy_populations, strat)
         elif kind == "blueCane":
             if value < 20 or value % 4 != 0:
                 _record(errors, path, display_path(document, current),
@@ -472,11 +478,17 @@ def validate_room(path, document, references, errors):
                 validate_reference(path, document, location + [field, j], value, definitions, kind, errors)
         validate_requirements(path, document, strat["requires"],
                               location + ["requires"], references, errors, indices,
-                              damage_enemy_populations(document, strat))
+                              damage_enemy_populations(document, strat), strat)
         for field, link_index in [("entranceState", 0), ("exitState", 1)]:
             if field not in strat:
                 continue
             kind, state = next(iter(strat[field].items()))
+            if kind == "comeInNormally":
+                node = indices["nodes"].get(strat["link"][0])
+                if node is not None and node[2]["nodeType"] not in {"door", "drop"}:
+                    _record(errors, path, display_path(document, location + [field]),
+                            "comeInNormally requires a door or drop at the start of the strat")
+                continue
             if kind in {"overhead", "leaveNormally"}:
                 node_id = strat["link"][link_index]
                 node = indices["nodes"].get(node_id)
