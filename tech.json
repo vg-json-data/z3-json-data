@@ -410,7 +410,7 @@
           "name": "canUseSuperBombAsBomb",
           "techRequires": [],
           "otherRequires": [
-            {"follower": "Super Bomb"}            
+            {"follower": "Super Bomb"}
           ],
           "note": [
             "The ability to use the Super Bomb at locations other than the Pyramid Fairy.",
