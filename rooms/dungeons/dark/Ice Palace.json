@@ -441,6 +441,7 @@
   ],
   "strats": [
     {
+      "id": 79,
       "link": [1, 1],
       "name": "Dungeon Death",
       "entranceState": {
@@ -1432,5 +1433,5 @@
     }
   ],
   "nextNotableId": 3,
-  "nextStratId": 79
+  "nextStratId": 80
 }

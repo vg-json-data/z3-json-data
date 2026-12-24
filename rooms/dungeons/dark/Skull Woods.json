@@ -343,6 +343,7 @@
       "collectsItems": [1]
     },
     {
+      "id": 53,
       "link": [1, 1],
       "name": "Dungeon Death",
       "entranceState": {
@@ -428,6 +429,7 @@
       "unlocksDoor": [1]
     },
     {
+      "id": 54,
       "link": [2, 2],
       "name": "Dungeon Death",
       "entranceState": {
@@ -492,6 +494,7 @@
       "collectsItems": [2]
     },
     {
+      "id": 55,
       "link": [4, 4],
       "name": "Dungeon Death",
       "entranceState": {
@@ -579,6 +582,7 @@
       "collectsItems": [5]
     },
     {
+      "id": 56,
       "link": [7, 7],
       "name": "Dungeon Death",
       "entranceState": {
@@ -590,6 +594,7 @@
       "isBunny": "any"
     },
     {
+      "id": 57,
       "link": [7, 7],
       "name": "Wallmaster Grab",
       "entranceState": {
@@ -601,10 +606,13 @@
           "bunnyToLink"
         ]}
       ],
-      "devNote": ["Link will be in the superbunny state after falling, but this should not depend on the canSuperbunny tech."],
-      "isBunny": "any"
+      "isBunny": "any",
+      "devNote": [
+        "Link will be in the superbunny state after falling, but this should not depend on the canSuperbunny tech."
+      ]
     },
     {
+      "id": 58,
       "link": [8, 8],
       "name": "Dungeon Death",
       "entranceState": {
@@ -616,6 +624,7 @@
       "isBunny": "any"
     },
     {
+      "id": 59,
       "link": [8, 8],
       "name": "Wallmaster Grab",
       "entranceState": {
@@ -763,6 +772,7 @@
       "collectsItems": [7]
     },
     {
+      "id": 60,
       "link": [11, 11],
       "name": "Dungeon Death",
       "entranceState": {
@@ -774,6 +784,7 @@
       "isBunny": "any"
     },
     {
+      "id": 61,
       "link": [11, 11],
       "name": "Wallmaster Grab",
       "entranceState": {
@@ -791,6 +802,7 @@
       "requires": []
     },
     {
+      "id": 62,
       "link": [12, 12],
       "name": "Dungeon Death",
       "entranceState": {
@@ -802,6 +814,7 @@
       "isBunny": "any"
     },
     {
+      "id": 63,
       "link": [12, 12],
       "name": "Wallmaster Grab",
       "entranceState": {
@@ -813,8 +826,10 @@
           "bunnyToLink"
         ]}
       ],
-      "devNote": ["Link will be in the superbunny state after falling, but this should not depend on the canSuperbunny tech."],
-      "isBunny": "any"
+      "isBunny": "any",
+      "devNote": [
+        "Link will be in the superbunny state after falling, but this should not depend on the canSuperbunny tech."
+      ]
     },
     {
       "id": 37,
@@ -829,6 +844,7 @@
       "collectsItems": [8]
     },
     {
+      "id": 64,
       "link": [13, 13],
       "name": "Dungeon Death",
       "entranceState": {
@@ -840,6 +856,7 @@
       "isBunny": "any"
     },
     {
+      "id": 65,
       "link": [13, 13],
       "name": "Wallmaster Grab",
       "entranceState": {
@@ -1159,5 +1176,5 @@
       "collectsItems": [10, 11]
     }
   ],
-  "nextStratId": 53
+  "nextStratId": 66
 }

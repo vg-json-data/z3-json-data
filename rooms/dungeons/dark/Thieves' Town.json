@@ -399,6 +399,7 @@
       "unlocksDoor": [2]
     },
     {
+      "id": 43,
       "link": [1, 1],
       "name": "Dungeon Death",
       "entranceState": {
@@ -829,5 +830,5 @@
       "collectsItems": [10, 11]
     }
   ],
-  "nextStratId": 43
+  "nextStratId": 44
 }
