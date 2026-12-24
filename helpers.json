@@ -53,6 +53,16 @@
       ]
     },
     {
+      "name": "h_greatFairyRefill",
+      "requires": [
+        {"refill": {"type": "Health", "limit": 20}}
+      ],
+      "note": [
+        "Represents the refill that a Great Fairy gives.",
+        "In the vanilla game this refills only health; randomizers may override it to also refill magic."
+      ]
+    },
+    {
       "name": "h_SahasrahlasRequest",
       "requires": [
         "PendantOfCourage"
