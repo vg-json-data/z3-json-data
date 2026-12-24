@@ -443,25 +443,6 @@
       ]
     },
     {
-      "id": 25,
-      "link": [1, 2],
-      "name": "Enter Thieves' Town with Recoil",
-      "world": "dark",
-      "requires": [
-        {"flag": "OpenedThievesTown"},
-        {"or": [
-          {"damage": {"enemy": "Thief", "count": 1}},
-          {"damage": {"enemy": "Taros (Blue)", "count": 1}}
-        ]}
-      ],
-      "exitState": {
-        "recoil": {
-          "entranceID": 14
-        }
-      },
-      "note": ["Use an enemy to knock Link into the entrance."]
-    },
-    {
       "id": 7,
       "link": [1, 3],
       "name": "Base - Bush",
