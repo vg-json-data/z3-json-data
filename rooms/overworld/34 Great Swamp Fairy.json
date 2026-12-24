@@ -191,6 +191,16 @@
       "unlocksDoor": [2]
     },
     {
+      "link": [1, 1],
+      "name": "Super Bomb",
+      "world": "dark",
+      "requires": [
+        "canUseSuperBombAsBomb"
+      ],
+      "unlocksDoor": [2],
+      "followerComplete": "Super Bomb"      
+    },
+    {
       "id": 3,
       "link": [1, 1],
       "name": "Exit with Bush Overhead",

@@ -496,6 +496,16 @@
       ]
     },
     {
+      "link": [1, 5],
+      "name": "Super Bomb",
+      "world": "dark",
+      "requires": [
+        "canUseSuperBombAsBomb"
+      ],
+      "unlocksDoor": [2],
+      "followerComplete": "Super Bomb"      
+    },    
+    {
       "id": 13,
       "link": [2, 1],
       "name": "Base",
