@@ -404,9 +404,20 @@
           "devNote": [
             "This tech is applied implicitly at overworld transitions, so strats do not need to reference it."
           ]
+        },
+        {
+          "id": 21,
+          "name": "canUseSuperBombAsBomb",
+          "techRequires": [],
+          "otherRequires": [
+            {"follower": "Super Bomb"}            
+          ],
+          "note": [
+            "The ability to use the Super Bomb at locations other than the Pyramid Fairy."
+          ]
         }
       ]
     }
   ],
-  "nextTechId": 21
+  "nextTechId": 22
 }
