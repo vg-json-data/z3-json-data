@@ -596,6 +596,7 @@
       ]
     },
     {
+      "id": 129,
       "link": [1, 1],
       "name": "Dungeon Death",
       "entranceState": {
@@ -2135,5 +2136,5 @@
       "collectsItems": [14, 15]
     }
   ],
-  "nextStratId": 129
+  "nextStratId": 130
 }
