@@ -840,6 +840,18 @@
       "isBunny": "any"
     },
     {
+      "link": [13, 13],
+      "name": "Wallmaster Grab",
+      "entranceState": {
+        "comeInNormally": {}
+      },
+      "requires": [
+        "bunnyToLink",
+        {"unlockDoor": 6}
+      ],
+      "isBunny": "any"
+    },
+    {
       "id": 38,
       "link": [13, 14],
       "name": "Base",
