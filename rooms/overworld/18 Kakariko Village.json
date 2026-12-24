@@ -387,8 +387,8 @@
       "world": "dark",
       "requires": [
         {"or": [
-          {"damage": {"enemy": "Thief", "count": 1}},
-          {"damage": {"enemy": "Taros (Blue)", "count": 1}}
+          {"damage": {"enemy": "Thief", "count": 1, "allowFairyRevival": false}},
+          {"damage": {"enemy": "Taros (Blue)", "count": 1, "allowFairyRevival": false}}
         ]}
       ],
       "exitState": {
@@ -405,8 +405,8 @@
       "world": "dark",
       "requires": [
         {"or": [
-          {"damage": {"enemy": "Thief", "count": 1}},
-          {"damage": {"enemy": "Taros (Blue)", "count": 1}}
+          {"damage": {"enemy": "Thief", "count": 1, "allowFairyRevival": false}},
+          {"damage": {"enemy": "Taros (Blue)", "count": 1, "allowFairyRevival": false}}
         ]}
       ],
       "exitState": {

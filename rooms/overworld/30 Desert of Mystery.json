@@ -801,7 +801,7 @@
       "name": "Enter Mire Shed with Recoil",
       "world": "dark",
       "requires": [
-        {"damage": {"enemy": "Dacto", "count": 1}}
+        {"damage": {"enemy": "Dacto", "count": 1, "allowFairyRevival": false}}
       ],
       "exitState": {
         "recoil": {
