@@ -263,9 +263,7 @@
             "Superbunny cannot keep objects held overhead, swim normally, or use Y-items that ordinary bunny cannot use."
           ],
           "detailNote": [
-            "Superbunny is lost by taking enemy knockback, jumping off a ledge, bonking with Pegasus Boots, or exiting from underworld to overworld.",
-            "A bottled Fairy revival converts to Bunny if the saved Bunny flag is set; otherwise, it converts to Link.",
-            "A damaging pit converts to Bunny if the saved Bunny flag is set; otherwise, it preserves Superbunny."
+            "Superbunny is lost by taking enemy knockback, jumping off a ledge, bonking with Pegasus Boots, or exiting from underworld to overworld."
           ],
           "devNote": [
             "The tech description assumes that Link has no Moon Pearl and is in the Dark World.",
