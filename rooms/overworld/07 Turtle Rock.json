@@ -390,8 +390,7 @@
       "name": "Superbunny to Link - Rupee Pull Turtle Rock's Right Foot",
       "world": "dark",
       "requires": [
-        "useABItems",
-        "superbunnyToLink"
+        "canSuperbunnyTreePull"
       ]
     }
   ],

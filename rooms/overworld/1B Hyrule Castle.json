@@ -796,8 +796,7 @@
       "name": "Superbunny to Link - Rupee Pull Westmost Statue",
       "world": "dark",
       "requires": [
-        "useABItems",
-        "superbunnyToLink"
+        "canSuperbunnyTreePull"
       ]
     },
     {
