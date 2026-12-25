@@ -371,10 +371,9 @@
       "name": "Grab Thieves' Town Gate - Convert Superbunny to Link (Loss of Access)",
       "world": "dark",
       "requires": [
-        "useABItems",
         "canRiskPermanentLossOfAccess",
         {"notFlag": "OpenedThievesTown"},
-        "superbunnyToLink"
+        "canSuperbunnyTreePull"
       ],
       "note": [
         "Grabbing the gate converts superbunny to Link and can be done an unlimited number of times until the dungeon is opened."

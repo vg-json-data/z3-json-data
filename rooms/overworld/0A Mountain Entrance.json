@@ -184,8 +184,7 @@
       "name": "Superbunny to Link - Rupee Pull Northern Tree",
       "world": "dark",
       "requires": [
-        "useABItems",
-        "superbunnyToLink"
+        "canSuperbunnyTreePull"
       ]
     },
     {

@@ -107,8 +107,8 @@ These tech requirements apply implicitly to form changes:
 | Enter Superbunny form | `canSuperbunny` | Remain in normal bunny form. |
 | Enter Superbunny form through a [`recoil` entrance](strats.md#recoil) | `canRecoilSuperbunny` | Remain in normal bunny form. |
 | Enter Superbunny form by using the Magic Mirror at an entrance | `canMirrorSuperbunny` | Remain in normal bunny form. |
-| Apply `"bunnyToLink"` | `canPearllessLink` | Remain in normal bunny form. |
-| Apply `"superbunnyToLink"` | `canPearllessLink` | Remain in Superbunny form. |
+
+`canDungeonBunnyRevival` and `canSuperbunnyTreePull` include their respective form-change effects in `otherRequires`, so strats and helpers only need to reference the appropriate tech.
 
 The requirements below always succeed, and their effects apply to subsequent requirements and strats. Each `*To*` requirement changes the form only if it matches the listed starting form.
 
@@ -145,7 +145,7 @@ These rules apply automatically when traversing the corresponding transition. Ro
 | Travel through a whirlpool | Keeps the current form. | `free` |
 | Damage knockback (No Moon Pearl) | Superbunny becomes normal bunny and Lonk becomes Link. | `superbunnyToBunny`, `lonkToLink` |
 | Damage knockback (Moon Pearl) | Becomes Link. | `recheckLinkState` |
-| [Dungeon death](#dungeon-death) | Becomes Link. Without the Moon Pearl, normal bunny and Superbunny require `canPearllessLink` for this change. | Set form to Link |
+| [Dungeon death](#dungeon-death) | Becomes Link. Without the Moon Pearl, normal bunny and Superbunny require `canDungeonBunnyRevival` for this change. | Set form to Link |
 | Other Continue or Save and Quit | Rechecks Link's state. | `recheckLinkState` |
 | Defeat Agahnim 1 and warp to the Pyramid | Rechecks Link's state. | `recheckLinkState` |
 | Defeat Agahnim 2 and warp to the Pyramid | Becomes Link regardless of Moon Pearl ownership. | Set form to Link |
@@ -362,7 +362,7 @@ The requirement fails if Link cannot survive all hits, including any available F
 
 `"dungeonDeath"` represents taking lethal damage within a dungeon and continuing without a bottled Fairy reviving Link. As dungeon spawn points are not yet modeled, it should only be used on a dungeon strat that loops from an entrance node to itself with [`comeInNormally`](strats.md#come-in-normally). The strat must provide a way to die from that entrance and [restart there](respawn-points.md#death). The node stays the same, but health, followers, and room state follow the normal rules for continuing after death.
 
-Continuing after a dungeon death restores normal Link form. If Link lacks the Moon Pearl and `canPearllessLink` is disabled, the current form (e.g. bunny) is logically retained.
+Continuing after a dungeon death restores normal Link form. If Link lacks the Moon Pearl and `canDungeonBunnyRevival` is disabled, the current form (e.g. bunny) is logically retained.
 
 ## Refills
 

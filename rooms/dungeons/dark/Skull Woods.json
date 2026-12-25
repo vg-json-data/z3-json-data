@@ -601,10 +601,7 @@
         "comeInNormally": {}
       },
       "requires": [
-        {"or": [
-          "superbunnyToLink",
-          "bunnyToLink"
-        ]}
+        "canDungeonBunnyRevival"
       ],
       "isBunny": "any",
       "devNote": [
@@ -631,7 +628,7 @@
         "comeInNormally": {}
       },
       "requires": [
-        "bunnyToLink"
+        "canDungeonBunnyRevival"
       ],
       "isBunny": "any"
     },
@@ -791,7 +788,7 @@
         "comeInNormally": {}
       },
       "requires": [
-        "bunnyToLink"
+        "canDungeonBunnyRevival"
       ],
       "isBunny": "any"
     },
@@ -821,10 +818,7 @@
         "comeInNormally": {}
       },
       "requires": [
-        {"or": [
-          "superbunnyToLink",
-          "bunnyToLink"
-        ]}
+        "canDungeonBunnyRevival"
       ],
       "isBunny": "any",
       "devNote": [
@@ -863,7 +857,7 @@
         "comeInNormally": {}
       },
       "requires": [
-        "bunnyToLink",
+        "canDungeonBunnyRevival",
         {"unlockDoor": 6}
       ],
       "isBunny": "any"

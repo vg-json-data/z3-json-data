@@ -221,8 +221,7 @@
       "name": "Rupee Pull - Northeast Totem",
       "world": "dark",
       "requires": [
-        "useABItems",
-        "superbunnyToLink"
+        "canSuperbunnyTreePull"
       ]
     },
     {

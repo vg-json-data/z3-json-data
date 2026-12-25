@@ -170,8 +170,7 @@
       "name": "Superbunny to Link - Rupee Pull Middle Totem",
       "world": "dark",
       "requires": [
-        "useABItems",
-        "superbunnyToLink"
+        "canSuperbunnyTreePull"
       ]
     }
   ],
