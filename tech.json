@@ -448,7 +448,7 @@
             ]}
           ],
           "note": [
-            "The ability to use Red Cane to use Magic Powder without needing magic or the Magic Powder item.",
+            "The ability to use Red Cane to activate Magic Powder without needing magic or the Magic Powder item.",
             "Begin with empty or low magic, use Red Cane to trigger the 'Not enough magic' message box,",
             "then immediately pause and switch to either Mushroom or Magic Powder.",
             "If successful, Link will use Magic Powder after unpausing."

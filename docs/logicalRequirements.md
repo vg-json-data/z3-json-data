@@ -416,7 +416,7 @@ For each ammunition type, the first six upgrades add 5 capacity each; the sevent
 
 ## Resource Limits and Checks
 
-`resourceAtMost` reduces the current amount of each listed resource to its `count` if it exceeds that amount. A resource already at or below the limit stays unchanged. The limit applies only when the requirement is evaluated and does not change capacity.
+`resourceAtMost` reduces the current amount of each listed resource to its `count` if it exceeds that amount. A resource already at or below the limit stays unchanged.
 
 ```json
 {"resourceAtMost": [
