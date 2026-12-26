@@ -414,7 +414,17 @@ The requirement fails if Link does not have enough rupees.
 
 For each ammunition type, the first six upgrades add 5 capacity each; the seventh adds 10. It is possible to make a partial payment and return later; this is not modeled.
 
-## Resource-State Checks
+## Resource Limits and Checks
+
+`resourceAtMost` reduces the current amount of each listed resource to its `count` if it exceeds that amount. A resource already at or below the limit stays unchanged. The limit applies only when the requirement is evaluated and does not change capacity.
+
+```json
+{"resourceAtMost": [
+  {"type": "Magic", "count": 0}
+]}
+```
+
+This example empties Link's magic meter regardless of how much magic he has left.
 
 `resourceMissingAtMost` checks how much of one or more resources Link is missing relative to their current maximum. It does not consume or restore anything.
 

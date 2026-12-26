@@ -63,8 +63,20 @@
       ],
       "collectsItems": [1],
       "devNote": [
-        "FIXME: Add fake powder method.",
         "FIXME: It is not clear if this removes Lonk state, as the practice hack regularly crashes when obtaining this item location."
+      ]
+    },
+    {
+      "link": [3, 3],
+      "name": "Fake Powder",
+      "requires": [
+        "canFakePowder"
+      ],
+      "collectsItems": [1],
+      "note": [
+        "Begin with empty or low magic, use Red Cane to trigger the 'Not enough magic' message box,",
+        "then immediately pause and switch to either Mushroom or Magic Powder.",
+        "If successful, Link will use Magic Powder after unpausing."        
       ]
     }
   ],

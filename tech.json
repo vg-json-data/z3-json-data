@@ -434,9 +434,28 @@
             "The ability to use the Super Bomb at locations other than the Pyramid Fairy.",
             "It can be used to break bombable walls."
           ]
+        },
+        {
+          "id": 23,
+          "name": "canFakePowder",
+          "techRequires": [],
+          "otherRequires": [
+            "CaneOfSomaria",
+            {"resourceAtMost": [{"type": "Magic", "count": 0}]},
+            {"or": [
+              "Mushroom",
+              "MagicPowder"
+            ]}
+          ],
+          "note": [
+            "The ability to use Red Cane to use Magic Powder without needing magic or the Magic Powder item.",
+            "Begin with empty or low magic, use Red Cane to trigger the 'Not enough magic' message box,",
+            "then immediately pause and switch to either Mushroom or Magic Powder.",
+            "If successful, Link will use Magic Powder after unpausing."
+          ]
         }
       ]
     }
   ],
-  "nextTechId": 23
+  "nextTechId": 24
 }
