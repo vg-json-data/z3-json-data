@@ -224,7 +224,15 @@
         "type": "string"
       }
     },
+    "resourceAtMost": {
+      "$ref": "#/definitions/resourceCounts"
+    },
     "resourceMissingAtMost": {
+      "$ref": "#/definitions/resourceCounts"
+    }
+  },
+  "definitions": {
+    "resourceCounts": {
       "type": "array",
       "minItems": 1,
       "items": {
