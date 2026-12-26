@@ -67,6 +67,7 @@
       ]
     },
     {
+      "id": 5,
       "link": [3, 3],
       "name": "Fake Powder",
       "requires": [
@@ -76,9 +77,9 @@
       "note": [
         "Begin with empty or low magic, use Red Cane to trigger the 'Not enough magic' message box,",
         "then immediately pause and switch to either Mushroom or Magic Powder.",
-        "If successful, Link will use Magic Powder after unpausing."        
+        "If successful, Link will use Magic Powder after unpausing."
       ]
     }
   ],
-  "nextStratId": 5
+  "nextStratId": 6
 }
