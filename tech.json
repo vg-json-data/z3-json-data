@@ -388,7 +388,8 @@
                 "Having 5 ancilla slots filled bypasses the splash which normally checks if Link has Flippers."
               ],
               "detailNote": [
-                "If Red Cane is available, it can be used to create a block beforehand to make the trick easier.",
+                "If Red Cane is available, it can be used to create a block beforehand to make the trick easier,",
+                "by making it only necessary to fire 2 arrows.",
                 "Other items could be used instead of arrows or bombs, but are not expected in this tech.",
                 "In some cases the trick may fail due to the 'ancilla search index' being too high, allowing the splash to despawn an arrow.",
                 "Various methods are possible to resolve this, including repeating the trick until it eventually succeeds,",
@@ -396,8 +397,22 @@
                 "where the third placement will not consume a bomb."
               ],
               "devNote": [
-                "FIXME: Include other item combinations, possibly as a higher/separate tech.",
                 "Use of this tech should be paired with item requirements, usually through h_ancillaOverload helper."
+              ],
+              "extensionTechs": [
+                {
+                  "id": 24,
+                  "name": "canTrickyAncillaOverloadFakeFlippers",
+                  "techRequires": [
+                    "canAncillaOverloadFakeFlippers"
+                  ],
+                  "otherRequires": [],
+                  "note": [
+                    "Performing fake flippers using an ancilla overload involving either greater precision",
+                    "or different items than the standard 3 arrows + 2 bombs setup."
+                  ],
+                  "devNote": ["Use of this tech should be paired with item requirements."]
+                }
               ]
             }
           ]
@@ -457,5 +472,5 @@
       ]
     }
   ],
-  "nextTechId": 24
+  "nextTechId": 25
 }

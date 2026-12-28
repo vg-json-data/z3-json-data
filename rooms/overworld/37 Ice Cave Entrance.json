@@ -291,6 +291,39 @@
       ]
     },
     {
+      "link": [1, 2],
+      "name": "Tricky Ancilla Overload - Fake Flippers (Red Boomerang)",
+      "world": "any",
+      "requires": [
+        "canTrickyAncillaOverloadFakeFlippers",
+        {"bombs": 2},
+        "RedBoomerang"
+      ]
+    },
+    {
+      "link": [1, 2],
+      "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Blue Boomerang)",
+      "world": "any",
+      "requires": [
+        "canTrickyAncillaOverloadFakeFlippers",
+        {"redCane": 1},
+        {"bombs": 2},
+        "BlueBoomerang",
+        {"damage": {"enemy": "Bomb", "count": 1}}
+      ]
+    },
+    {
+      "link": [1, 2],
+      "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Ice Rod)",
+      "world": "any",
+      "requires": [
+        "canTrickyAncillaOverloadFakeFlippers",
+        {"redCane": 1},
+        {"bombs": 2},
+        {"iceRod": 2}
+      ]
+    },
+    {
       "id": 7,
       "link": [1, 3],
       "name": "Base - Already Bombed",

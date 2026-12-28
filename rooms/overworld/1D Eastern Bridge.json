@@ -238,6 +238,30 @@
       ]
     },
     {
+      "link": [1, 5],
+      "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Red Boomerang)",
+      "world": "any",
+      "requires": [
+        "h_jumpOffLedge",
+        "canTrickyAncillaOverloadFakeFlippers",
+        {"redCane": 1},
+        {"bombs": 2},
+        "RedBoomerang"
+      ]
+    },
+    {
+      "link": [1, 5],
+      "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Ice Rod)",
+      "world": "any",
+      "requires": [
+        "h_jumpOffLedge",
+        "canTrickyAncillaOverloadFakeFlippers",
+        {"redCane": 1},
+        {"bombs": 2},
+        {"iceRod": 2}
+      ]
+    },
+    {
       "id": 8,
       "link": [2, 1],
       "name": "Base",
@@ -314,6 +338,35 @@
       "requires": [
         "h_jumpOffLedge",
         "h_ancillaOverload"
+      ]
+    },
+    {
+      "link": [2, 4],
+      "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Red Boomerang)",
+      "world": "any",
+      "requires": [
+        "h_jumpOffLedge",
+        "canTrickyAncillaOverloadFakeFlippers",
+        {"redCane": 1},
+        {"bombs": 2},
+        "RedBoomerang"
+      ]
+    },
+    {
+      "link": [2, 4],
+      "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Ice Rod)",
+      "world": "any",
+      "requires": [
+        "h_jumpOffLedge",
+        "canTrickyAncillaOverloadFakeFlippers",
+        {"redCane": 1},
+        {"bombs": 2},
+        {"iceRod": 2}
+      ],
+      "note": [
+        "This is made easier by jumping off the ledge twice:",
+        "After setting up Red Cane and two bombs, press left against the ledge and use Ice Rod before jumping off.",
+        "The Ice Rod particles should wrap around. Use Ice Rod again before jumping off the ledge a second time."
       ]
     },
     {
@@ -403,16 +456,6 @@
       ]
     },
     {
-      "id": 26,
-      "link": [3, 4],
-      "name": "Ancilla Overload - Fake Flippers",
-      "world": "any",
-      "requires": [
-        "h_jumpOffLedge",
-        "h_ancillaOverload"
-      ]
-    },
-    {
       "id": 20,
       "link": [3, 5],
       "name": "Base",
@@ -428,6 +471,38 @@
       "world": "light",
       "requires": [
         "h_ancillaOverload"
+      ]
+    },
+    {
+      "link": [3, 5],
+      "name": "Tricky Ancilla Overload - Fake Flippers (Red Boomerang)",
+      "world": "light",
+      "requires": [
+        "canTrickyAncillaOverloadFakeFlippers",
+        {"bombs": 2},
+        "RedBoomerang"
+      ]
+    },
+    {
+      "link": [3, 5],
+      "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Blue Boomerang)",
+      "world": "light",
+      "requires": [
+        "canTrickyAncillaOverloadFakeFlippers",
+        {"redCane": 1},
+        {"bombs": 2},
+        "BlueBoomerang"
+      ]
+    },
+    {
+      "link": [3, 5],
+      "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Ice Rod)",
+      "world": "light",
+      "requires": [
+        "canTrickyAncillaOverloadFakeFlippers",
+        {"redCane": 1},
+        {"bombs": 2},
+        {"iceRod": 2}
       ]
     },
     {

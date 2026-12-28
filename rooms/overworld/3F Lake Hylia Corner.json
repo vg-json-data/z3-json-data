@@ -195,6 +195,27 @@
       ]
     },
     {
+      "link": [1, 2],
+      "name": "Tricky Ancilla Overload - Fake Flippers (Red Boomerang)",
+      "world": "any",
+      "requires": [
+        "canTrickyAncillaOverloadFakeFlippers",
+        {"bombs": 2},
+        "RedBoomerang"
+      ]
+    },
+    {
+      "link": [1, 2],
+      "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Blue Boomerang)",
+      "world": "any",
+      "requires": [
+        "canTrickyAncillaOverloadFakeFlippers",
+        {"redCane": 1},
+        {"bombs": 2},
+        "BlueBoomerang"
+      ]
+    },
+    {
       "id": 3,
       "link": [2, 1],
       "name": "Base",
