@@ -239,18 +239,6 @@
     },
     {
       "link": [1, 5],
-      "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Red Boomerang)",
-      "world": "any",
-      "requires": [
-        "h_jumpOffLedge",
-        "canTrickyAncillaOverloadFakeFlippers",
-        {"redCane": 1},
-        {"bombs": 2},
-        "RedBoomerang"
-      ]
-    },
-    {
-      "link": [1, 5],
       "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Ice Rod)",
       "world": "any",
       "requires": [
@@ -338,18 +326,6 @@
       "requires": [
         "h_jumpOffLedge",
         "h_ancillaOverload"
-      ]
-    },
-    {
-      "link": [2, 4],
-      "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Red Boomerang)",
-      "world": "any",
-      "requires": [
-        "h_jumpOffLedge",
-        "canTrickyAncillaOverloadFakeFlippers",
-        {"redCane": 1},
-        {"bombs": 2},
-        "RedBoomerang"
       ]
     },
     {

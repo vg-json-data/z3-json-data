@@ -429,18 +429,6 @@
     },
     {
       "link": [1, 6],
-      "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Red Boomerang)",
-      "world": "dark",
-      "requires": [
-        "h_jumpOffLedge",
-        "canTrickyAncillaOverloadFakeFlippers",
-        {"redCane": 1},
-        {"bombs": 2},
-        "RedBoomerang"
-      ]
-    },
-    {
-      "link": [1, 6],
       "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Blue Boomerang, Ice Rod)",
       "world": "dark",
       "requires": [
@@ -560,18 +548,6 @@
     },
     {
       "link": [3, 9],
-      "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Red Boomerang)",
-      "world": "any",
-      "requires": [
-        "h_jumpOffLedge",
-        "canTrickyAncillaOverloadFakeFlippers",
-        {"redCane": 1},
-        {"bombs": 2},
-        "RedBoomerang"
-      ]
-    },
-    {
-      "link": [3, 9],
       "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Blue Boomerang, Ice Rod)",
       "world": "any",
       "requires": [
@@ -646,20 +622,8 @@
     },
     {
       "link": [4, 6],
-      "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Red Boomerang)",
-      "world": "light",
-      "requires": [
-        "h_jumpOffLedge",
-        "canTrickyAncillaOverloadFakeFlippers",
-        {"redCane": 1},
-        {"bombs": 2},
-        "RedBoomerang"
-      ]
-    },
-    {
-      "link": [4, 6],
       "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Ice Rod)",
-      "world": "light",
+      "world": "any",
       "requires": [
         "h_jumpOffLedge",
         "canTrickyAncillaOverloadFakeFlippers",
@@ -739,17 +703,6 @@
       "world": "light",
       "requires": [
         "h_ancillaOverload"
-      ]
-    },
-    {
-      "link": [7, 6],
-      "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Red Boomerang)",
-      "world": "light",
-      "requires": [
-        "canTrickyAncillaOverloadFakeFlippers",
-        {"redCane": 1},
-        {"bombs": 2},
-        "RedBoomerang"
       ]
     },
     {
