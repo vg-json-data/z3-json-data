@@ -20,7 +20,11 @@
   },
   "subAreas": [
     {
-      "name": "First Floor",
+      "name": "First Section",
+      "entranceNodeId": 1
+    },
+    {
+      "name": "Big Key Section",
       "entranceNodeId": 1
     },
     {
@@ -32,44 +36,44 @@
     {
       "id": 1,
       "name": "Main Entrance",
-      "subArea": "First Floor",
+      "subArea": "First Section",
       "nodeType": "door",
       "recoilSuperbunny": false
     },
     {
       "id": 2,
       "name": "Big Chest Room (Upper Ledge)",
-      "subArea": "First Floor",
+      "subArea": "First Section",
       "nodeType": "junction"
     },
     {
       "id": 3,
       "name": "Stalfos Graveyard",
-      "subArea": "First Floor",
+      "subArea": "First Section",
       "nodeType": "junction"
     },
     {
       "id": 4,
       "name": "Big Chest Room (Lower)",
-      "subArea": "First Floor",
+      "subArea": "First Section",
       "nodeType": "junction"
     },
     {
       "id": 5,
       "name": "Darkness Entrance",
-      "subArea": "First Floor",
+      "subArea": "Big Key Section",
       "nodeType": "junction"
     },
     {
       "id": 6,
       "name": "Dark Pot Room",
-      "subArea": "First Floor",
+      "subArea": "Big Key Section",
       "nodeType": "junction"
     },
     {
       "id": 7,
       "name": "Chest with Big Key Room",
-      "subArea": "First Floor",
+      "subArea": "Big Key Section",
       "nodeType": "junction"
     },
     {
@@ -89,7 +93,7 @@
   "items": [
     {
       "id": 1,
-      "subArea": "First Floor",
+      "subArea": "First Section",
       "locationName": "Cannonball Chest",
       "pickupType": "chest",
       "itemLocation": 2,
@@ -99,7 +103,7 @@
     },
     {
       "id": 2,
-      "subArea": "First Floor",
+      "subArea": "First Section",
       "locationName": "Map Chest",
       "pickupType": "chest",
       "itemLocation": 2,
@@ -109,7 +113,7 @@
     },
     {
       "id": 3,
-      "subArea": "First Floor",
+      "subArea": "First Section",
       "locationName": "Compass Chest",
       "pickupType": "chest",
       "itemLocation": 4,
@@ -119,7 +123,7 @@
     },
     {
       "id": 4,
-      "subArea": "First Floor",
+      "subArea": "Big Key Section",
       "locationName": "Dark Pot Room",
       "pickupType": "pot",
       "itemLocation": 6,
@@ -128,7 +132,7 @@
     },
     {
       "id": 5,
-      "subArea": "First Floor",
+      "subArea": "Big Key Section",
       "locationName": "Chest with Big Key",
       "pickupType": "chest",
       "itemLocation": 7,
@@ -138,7 +142,7 @@
     },
     {
       "id": 6,
-      "subArea": "First Floor",
+      "subArea": "Big Key Section",
       "locationName": "Big Chest",
       "pickupType": "bigChest",
       "itemLocation": 4,
@@ -148,7 +152,7 @@
     },
     {
       "id": 7,
-      "subArea": "First Floor",
+      "subArea": "Final Section",
       "locationName": "Dark Eyegore Room",
       "pickupType": "enemyDrop",
       "itemLocation": 4,
@@ -178,7 +182,7 @@
   "lockedDoors": [
     {
       "id": 1,
-      "subArea": "First Floor",
+      "subArea": "Big Key Section",
       "locationName": "Dark Circular Room",
       "shortName": "Dark Circular Room",
       "doorPosition": "west",
@@ -191,7 +195,7 @@
     },
     {
       "id": 2,
-      "subArea": "First Floor",
+      "subArea": "Big Key Section",
       "locationName": "Chest with Big Key Room",
       "doorPosition": "north",
       "doorLocation": 7,
@@ -206,7 +210,7 @@
     },
     {
       "id": 3,
-      "subArea": "First Floor",
+      "subArea": "First Section",
       "locationName": "Big Chest Room",
       "doorPosition": "north",
       "doorLocation": 4,
@@ -221,7 +225,7 @@
     },
     {
       "id": 4,
-      "subArea": "First Floor",
+      "subArea": "Final Section",
       "locationName": "Dark Eyegore Room",
       "shortName": "Dark Eyegore Room",
       "doorPosition": "north",
