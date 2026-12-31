@@ -79,8 +79,24 @@
       "name": "Base",
       "requires": [
         "Flippers"
+      ]
+    },
+    {
+      "link": [2, 3],
+      "name": "Tricky Ancilla Overload - Fake Flippers",
+      "requires": [
+        "canTrickyAncillaOverloadFakeFlippers",
+        {"arrows": 3},
+        {"bombs": 2}
       ],
-      "devNote": ["FIXME: an ancilla overload strat is possible here."]
+      "note": [
+        "The ancilla overload must still be active by the time Link lands at the bottom of the waterfall.",
+        "It helps to press A when reaching the waterfall ledge to jump off more quickly."
+      ],
+      "detailNote": [
+        "This is made easier if Link can enter in a waterwalking state, e.g. from entering and exiting the Waterfall of Wishing fairy room."
+      ],
+      "devNote": ["FIXME: with a waterwalking entry, more item combinations could work."]
     },
     {
       "id": 5,

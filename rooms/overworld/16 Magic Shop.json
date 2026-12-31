@@ -217,6 +217,22 @@
       }
     },
     {
+      "link": [1, 3],
+      "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Ice Rod)",
+      "world": "any",
+      "requires": [
+        "h_jumpOffLedge",
+        "canTrickyAncillaOverloadFakeFlippers",
+        {"redCane": 1},
+        {"bombs": 2},
+        {"iceRod": 2}
+      ],
+      "note": [
+        "Lay two bombs, then use Ice Rod upward before jumping off the ledge, to get a wraparound shot.",
+        "Then use Ice Rod again and jump off the ledge a second time."
+      ]
+    },
+    {
       "id": 16,
       "link": [1, 3],
       "name": "Ancilla Overload - Fake Flippers",
@@ -311,6 +327,18 @@
       "requires": [
         "h_jumpOffLedge",
         "h_ancillaOverload"
+      ]
+    },
+    {
+      "link": [2, 4],
+      "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Ice Rod)",
+      "world": "any",
+      "requires": [
+        "h_jumpOffLedge",
+        "canTrickyAncillaOverloadFakeFlippers",
+        {"redCane": 1},
+        {"bombs": 2},
+        {"iceRod": 2}
       ]
     },
     {

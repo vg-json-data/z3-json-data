@@ -301,8 +301,17 @@
       "name": "h_ancillaOverload",
       "requires": [
         "canAncillaOverloadFakeFlippers",
-        {"arrows": 3},
-        {"bombs": 2}
+        {"or": [
+          {"and": [
+            {"arrows": 3},
+            {"bombs": 2}
+          ]},
+          {"and": [
+            {"redCane": 1},
+            {"bombs": 2},
+            "RedBoomerang"
+          ]}
+        ]}
       ]
     }
   ]
