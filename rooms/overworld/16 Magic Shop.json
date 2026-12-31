@@ -217,6 +217,7 @@
       }
     },
     {
+      "id": 18,
       "link": [1, 3],
       "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Ice Rod)",
       "world": "any",
@@ -330,6 +331,7 @@
       ]
     },
     {
+      "id": 19,
       "link": [2, 4],
       "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Ice Rod)",
       "world": "any",
@@ -356,5 +358,5 @@
       "requires": []
     }
   ],
-  "nextStratId": 18
+  "nextStratId": 20
 }
