@@ -390,7 +390,7 @@
                 "2) Use Red Cane, lay 2 bombs, then fire Red Boomerang and jump in the water before it returns to Link."
               ],
               "detailNote": [
-                "When using arrows, the trick could fail due to the 'ancilla search index' being too high, allowing the splash to despawn an arrow.",
+                "The trick could fail due to the 'ancilla search index' being too high, allowing the splash to despawn an arrow or Red Boomerang sparkle.",
                 "Various methods are possible to resolve this, including repeating the trick until it eventually succeeds,",
                 "or zeroing the ancilla search index beforehand by pressing Y three times in rapid succession to place bombs in the water,",
                 "where the third placement will not consume a bomb."

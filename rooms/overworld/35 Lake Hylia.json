@@ -403,7 +403,8 @@
         "canTrickyAncillaOverloadFakeFlippers",
         {"redCane": 1},
         {"bombs": 2},
-        "BlueBoomerang"
+        "BlueBoomerang",
+        {"damage": {"enemy": "Bomb", "count": 1}}
       ]
     },
     {
@@ -411,10 +412,15 @@
       "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Ice Rod)",
       "world": "light",
       "requires": [
+        "h_jumpOffLedge",
         "canTrickyAncillaOverloadFakeFlippers",
         {"redCane": 1},
         {"bombs": 2},
         {"iceRod": 2}
+      ],
+      "note": [
+        "Use Red Cane, lay two bombs, press right against the ledge, and use Ice Rod as late as possible before jumping off.",
+        "The Ice Rod particles should wrap around. Use Ice Rod against just before jumping off the ledge a second time."
       ]
     },
     {

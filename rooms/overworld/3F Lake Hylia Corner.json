@@ -202,7 +202,8 @@
         "canTrickyAncillaOverloadFakeFlippers",
         {"bombs": 2},
         "RedBoomerang"
-      ]
+      ],
+      "note": ["Throw the Red Boomerang down-left."]
     },
     {
       "link": [1, 2],
