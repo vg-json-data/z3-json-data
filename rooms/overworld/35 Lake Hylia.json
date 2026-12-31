@@ -386,6 +386,7 @@
       ]
     },
     {
+      "id": 34,
       "link": [1, 6],
       "name": "Tricky Ancilla Overload - Fake Flippers (Red Boomerang)",
       "world": "light",
@@ -396,6 +397,7 @@
       ]
     },
     {
+      "id": 35,
       "link": [1, 6],
       "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Blue Boomerang)",
       "world": "light",
@@ -408,6 +410,7 @@
       ]
     },
     {
+      "id": 36,
       "link": [1, 6],
       "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Ice Rod)",
       "world": "light",
@@ -434,6 +437,7 @@
       ]
     },
     {
+      "id": 37,
       "link": [1, 6],
       "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Blue Boomerang, Ice Rod)",
       "world": "dark",
@@ -465,6 +469,7 @@
       ]
     },
     {
+      "id": 38,
       "link": [2, 6],
       "name": "Tricky Ancilla Overload - Fake Flippers (Red Boomerang)",
       "world": "any",
@@ -475,6 +480,7 @@
       ]
     },
     {
+      "id": 39,
       "link": [2, 6],
       "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Ice Rod)",
       "world": "any",
@@ -486,6 +492,7 @@
       ]
     },
     {
+      "id": 40,
       "link": [2, 6],
       "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Blue Boomerang, Fire Rod)",
       "world": "any",
@@ -553,6 +560,7 @@
       ]
     },
     {
+      "id": 41,
       "link": [3, 9],
       "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Blue Boomerang, Ice Rod)",
       "world": "any",
@@ -627,6 +635,7 @@
       ]
     },
     {
+      "id": 42,
       "link": [4, 6],
       "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Ice Rod)",
       "world": "any",
@@ -712,6 +721,7 @@
       ]
     },
     {
+      "id": 43,
       "link": [7, 6],
       "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Ice Rod)",
       "world": "light",
@@ -768,5 +778,5 @@
       "requires": []
     }
   ],
-  "nextStratId": 34
+  "nextStratId": 44
 }

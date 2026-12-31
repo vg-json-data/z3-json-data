@@ -195,6 +195,7 @@
       ]
     },
     {
+      "id": 7,
       "link": [1, 2],
       "name": "Tricky Ancilla Overload - Fake Flippers (Red Boomerang)",
       "world": "any",
@@ -206,6 +207,7 @@
       "note": ["Throw the Red Boomerang down-left."]
     },
     {
+      "id": 8,
       "link": [1, 2],
       "name": "Tricky Ancilla Overload - Fake Flippers (Red Cane, Blue Boomerang)",
       "world": "any",
@@ -233,5 +235,5 @@
       ]
     }
   ],
-  "nextStratId": 7
+  "nextStratId": 9
 }

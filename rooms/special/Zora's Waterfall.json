@@ -82,6 +82,7 @@
       ]
     },
     {
+      "id": 7,
       "link": [2, 3],
       "name": "Tricky Ancilla Overload - Fake Flippers",
       "requires": [
@@ -114,5 +115,5 @@
       "collectsItems": [2]
     }
   ],
-  "nextStratId": 7
+  "nextStratId": 8
 }
